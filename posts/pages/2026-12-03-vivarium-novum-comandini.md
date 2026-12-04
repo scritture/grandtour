@@ -8,8 +8,10 @@ categories:
   - storia
   - economia
   - sessualità
+  - musica
   - Frascati
   - Accademia Vivarium Novum
+  - Felix Mendelssohn-Bartholdy
   - Giovanni Punzo
   - Claudio Comandini
 ---
@@ -50,7 +52,7 @@ Il 5 marzo 2020 Alessandro Agus - docente di lingua e letteratura latina dell'Is
 
 L'intervento faceva seguito al reportage pubblicato dalla giornalista il 4 febbraio 2020, intitolato *In collegio con i nerd dell’umanesimo che parlano in latino da mattina a sera*, dedicato all'Accademia e alla sua attività nella Villa Falconieri di Frascati. Il servizio, di taglio decisamente celebrativo, presentava il *Vivarium* come un'esperienza d'eccellenza nella formazione umanistica, raccontando il metodo didattico di Miraglia, l'impiego del latino come lingua viva e le regole di convivenza del collegio residenziale, allora esclusivamente maschile.
 
-Nel ripercorrere la genesi del proprio progetto educativo, Miraglia richiamava in particolare Giorgio Punzo (1911-2005), figura che riuniva le competenze di naturalista, biologo e filosofo, già fondatore nel 1965 della LENACDU, poi divenuta nel 1974 la LIPU dedicata alla salvaguardia degli uccelli. Miraglia lo indicava come suo maestro fin dagli anni del ginnasio, ricordando gli incontri sull'isolotto di Vivara - dove Punzo viveva in ritiro e da cui l'Accademia stessa ha tratto il nome - e declinando a suo modo l'idea punziana di una «*scuola della natura libera, dell'"essere in sé" non ancora schiavizzato a nessun "per" calcolatore*». A lui attribuiva dunque l'origine della propria concezione dell'insegnamento del latino come lingua viva, da parlare e praticare direttamente.
+Nel ripercorrere la genesi del proprio progetto educativo, Miraglia richiamava in particolare Giorgio Punzo (1911-2005), figura che riuniva le competenze di naturalista, biologo e filosofo, già fondatore nel 1965 della LENACDU, poi divenuta nel 1974 la LIPU dedicata alla salvaguardia degli uccelli. Miraglia lo indicava come suo maestro fin dagli anni del ginnasio, ricordando gli incontri sull'isolotto disabitato di Vivara, nel golfo di Napoli, dove Punzo viveva in ritiro e da cui l'Accademia stessa ha tratto il nome, e declinando a suo modo l'idea punziana di una «*scuola della natura libera, dell'"essere in sé" non ancora schiavizzato a nessun "per" calcolatore*». A lui attribuiva dunque l'origine della propria concezione dell'insegnamento del latino come lingua viva, da parlare e praticare direttamente. Ed esplicitamente affermava che *Vivarium Novum* fosse un omaggio alla sua esperienza a Vivara.
 
 Richiamandosi a «*una coscienza critica a favore di una equilibrata e seria ricostruzione dei fatti*», nella sua lettera Agus prendeva le mosse proprio da questo rivendicato rapporto di discepolato, individuando nella figura di Punzo una genealogia intellettuale che, a suo giudizio, non poteva essere rimossa nella valutazione pubblica dell'esperienza del *Vivarium*.
 
@@ -58,9 +60,9 @@ Punzo, infatti, non era stato soltanto un naturalista e un pedagogo, ma anche l'
 
 ## **3. Giorgio Punzo: l’invenzione dell’olarrenismo e la rottura della polarità sessuale** 
 
-La dottrina olarrenica è esposta soprattutto in due pubblicazioni: *Prolegomeni erotologici* (Edizioni Carlo Martello, Napoli 1961, 314 pagine) e *Dialoghi dell'amore olarrenico* (Carlo Martello, Napoli 1964, 480 pagine). Altre opere sviluppano l’idea di un superamento dei tradizionali schemi sessuologici, mentre già una precedente pubblicazione (dedicata al canto XV dell’*Inferno* dantesco) affrontava il significato della figura di Brunetto Latini in relazione all’omosessualità. Si tratta di testi di difficile reperimento, consultabili presso la Biblioteca Nazionale di Roma, catalogati sotto il soggetto "pervertimenti sessuali". 
+La dottrina olarrenica è esposta in testi che sviluppano l’idea di un superamento dei tradizionali schemi sessuologici, e soprattutto in *Prolegomeni erotologici* (Edizioni Carlo Martello, Napoli 1961, 314 pagine) e *Dialoghi dell'amore olarrenico* (Carlo Martello, Napoli 1964, 480 pagine). In esergo a questo si trova la citazione dantesca «*Sì si conserva il seme d'ogne giusto*», *Purgatorio* XXXII: 48. In un opera precedente dedicata al canto XV dell’*Inferno* Punzo affrontava il significato della figura di Brunetto Latini in relazione all’omosessualità. Si tratta di testi di difficile reperimento, consultabili presso la Biblioteca Nazionale di Roma, catalogati sotto il soggetto "pervertimenti sessuali".
 
-Il termine *olarrenismo* è un neologismo costruito, secondo la spiegazione riportata da Agus, sulle parole greche *holos* (tutto, intero) e *arrēn* (maschio): «*l'interamente virile*». La concezione di Punzo si fonda sull'esclusione della dimensione femminile dalla forma superiore dell'amore. Agus analizza il pensiero di Punzo ed evidenzia nelle citazioni a cui fa diretto riferimento come la relazione fra uomo e donna venga descritta attraverso categorie di possesso, usufruizione e offerta, con una rappresentazione della donna come essere ontologicamente inferiore che degrada l’uomo e l’intelletto. 
+Il termine *olarrenismo* è un neologismo costruito, secondo la spiegazione riportata da Agus, sulle parole greche *holos* (tutto, intero) e *arrēn* (maschio): «*l'interamente virile*». La concezione di Punzo si fonda sull'esclusione della dimensione femminile dalla forma superiore dell'amore. Agus analizza il pensiero di Punzo ed evidenzia nelle citazioni a cui fa diretto riferimento come la relazione fra uomo e donna venga descritta attraverso categorie di possesso, usufruizione e offerta, con una rappresentazione della donna come essere ontologicamente inferiore che degrada l’uomo e l’intelletto.
 
 La donna viene concepita da Punzo come un essere subordinato, destinato alla sfera biologica e incapace di accedere alle forme più elevate dell'amore spirituale e intellettuale. Questa negazione della sua dignità comporta l'avvilimento della relazione eterosessuale, privandola delle dinamiche filosofiche e metafisiche che anche una parte importante della tradizione platonica, a cui lui stesso si richiama, riconosce all'esperienza amorosa.
 
@@ -70,7 +72,7 @@ Diverso è il discorso di Aristofane, sempre nel *Simposio*, con il mito dell'An
 
 Forme di pensiero simbolico che attribuiscono significato eminente alla polarità maschile-femminile si ritrovano, con modalità molto diverse, anche in altre tradizioni. In alcune correnti del *Tantra* l'unione viene ritualizzata e assunta come figura di una ricomposizione spirituale; nel *Taoismo* la relazione fra *yin* e *yang* rappresenta una dinamica cosmica di complementarità; nella *Cabala* ricorrono simbolismi di polarità maschile e femminile nella stessa manifestazione del divino; nel *Cristianesimo*, attraverso la relazione coniugale, si compie il genere umano creato a immagine di Dio; nell'*Islam* il matrimonio è segno divino associato alla quiete, all'affetto e alla misericordia fra i coniugi. Non sono dottrine equivalenti, né possono essere ricondotte a un unico schema, ma mostrano come la polarità sessuata sia stata interpretata in diversi contesti come figura di relazione, complementarità e reciprocità.
 
-![Isola di Vivara](/images/2026/12/vivarium/isola-di-vivara.jpeg){fig-align="center"}
+![*Isola di Vivara*](/images/2026/12/vivarium/isola-di-vivara.jpeg){fig-align="center"}
 
 È proprio rispetto a questo orizzonte che l'olarrenismo presenta una rottura peculiare. Punzo, infatti, non si limita a negare la superiorità del rapporto fra uomo e donna, ma respinge con altrettanta nettezza l'amore omosessuale fra adulti: trasferisce così il valore erotico e spirituale su una relazione verticale tra uomo adulto e giovane maschio. La polarità non viene semplicemente negata, bensì sostituita da una gerarchia: non due soggetti complementari, ma una guida adulta e un giovane allievo. Nelle pagine dedicate ai cosiddetti *pseudandrici*, il suo linguaggio assume toni marcatamente denigratori nei confronti degli uomini omosessuali adulti, ai quali attribuisce frivolezza, effeminatezza e indegnità, riconducendo la loro concupiscenza a una dimensione ancora più degradata e puramente animale.
 
@@ -82,11 +84,35 @@ La questione più delicata risiede proprio nell’applicazione di questa costruz
 
 Poiché l’oggetto di questa dottrina non va confuso né con l'omosessualità né con le relazioni consensuali fra persone adulte, va ribadito che il nodo riguarda precisamente l'idealizzazione di un rapporto erotico asimmetrico e verticale fra un adulto e un giovane, ricondotto a una funzione educativa e spirituale.
 
-L’aspetto più esoterico emerge, secondo quanto *la Repubblica* 2.12.2026 riporta delle carte investigative e anche in relazione all'audizione di giovanissimi allievi allontanati dalla sede di Frascati, in pratiche sessuali imposte e giustificate richiamando una cosiddetta «*teoria del serpente*», finalizzata a «*non disperdere il seme*» e scandite secondo l'andamento delle fasi lunari. Riferimenti di impronta tantrica vengono sganciati dalla polarità e, nella traduzione rituale e coercitiva dell'olarrenismo, il ripudio della generazione biologica e della sfera femminile si salda con l'idealizzazione di una comunità chiusa di maschi «*eletti*» intenta in una solenne masturbazione di gruppo: il che è un po’ come parlare latino nel chiuso di un circoletto di nerd dal classicismo artefatto sforzandosi di essere speciali.
+## 4. «*Il seme d’ogne giusto*» e la teoria del serpente
 
-Punzo insiste quindi sul rigore etico richiesto all'uomo olarrenico, chiamato a vivere questa inclinazione non come cedimento agli istinti, ma come missione formativa e sacrificio di sé a favore della crescita morale del giovane. Ma fino a che punto il richiamo al rigore e al sacrificio non rischia di diventare una giustificazione per pulsioni e affezioni disordinate che la stessa dottrina pretenderebbe di superare, nonché per rapporti di potere sostanzialmente squilibrati e potenzialmente dannosi? Siamo sicuri che l’olarrenismo non reintroduca dalla finestra la libidine, la bestialità e la sopraffazione che tenta di cacciare dalla porta?
+C'è anche un aspetto più esoterico, che sembra ricollegarsi ai versi che Dante affida al grifone nel *Purgatorio* (XXXII: 48): «*Sì si conserva il seme d'ogne giusto*». La battuta è pronunciata dopo che i personaggi della processione hanno lodato l'astensione dal frutto dell’Albero della Conoscenza da parte del grifone, l’«*animal binato*», figura tradizionalmente interpretata come Cristo nella sua duplice natura, umana e divina. Il verso allude alla conservazione del principio della giustizia attraverso l'obbedienza al divieto divino, in opposizione alla disobbedienza di Adamo. La sua formulazione riprende un'espressione biblica, «*semen iustorum salvabitur*» (*Proverbi* 11:21). La parola «*seme*», che nella costruzione dantesca assume soprattutto un significato morale e teologico, offre tuttavia anche una risonanza generativa che, collocata da Punzo come epigrafe dei *Dialoghi dell'amore olarrenico* (1964), non può non suscitare qualche interrogativo.
 
-## **4. I dubbi sul modello educativo e sul ruolo pubblico**
+![*Anonimo, Commedia Paradiso Canto XXXI con commento di Cristoforo Landino (Bonino de Boninis, Brescia 1487)*](/images/2026/12/vivarium/grifo.jpg){fig-align="center"}
+
+La coincidenza non è soltanto con il motto «*Profusum sapientiae semen iustitiae alere flamma»*, che il *Vivarium* riprende come immagine del seme della sapienza alimentato dalla fiamma della giustizia. La ricorrenza lessicale e simbolica che mantiene la continuità intellettuale fra Punzo e Miraglia trova anche un aggancio rituale.
+
+Secondo quanto riporta *la Repubblica* il 2 dicembre 2026, sulla base delle carte investigative e delle audizioni di giovanissimi allievi allontanati dalla sede di Frascati, questo aspetto emergerebbe anche in pratiche sessuali imposte e giustificate attraverso il richiamo a una cosiddetta «*teoria del serpente*», finalizzata a «*non disperdere il seme*» e scandita secondo l'andamento delle fasi lunari. La ricostruzione giornalistica riferisce inoltre di rapporti non voluti fra discepoli e insegnanti, studenti e studenti, insegnanti e insegnanti. Si tratta di circostanze ancora da accertare giudiziariamente, ma che, se confermate, conferirebbero alla costruzione simbolica un significato ben diverso da quello di una semplice speculazione filosofica.
+
+L'articolo di Laura Toribio, *Rastrean en su maestro Giorgio Punzo el origen formativo de Luigi Miraglia* (*Excélsior*, 3 dicembre 2026), riporta che alcuni ex allievi del Vivarium avrebbero descritto una formazione parallela a quella ufficiale, nella quale circolavano riferimenti a Mercurio, fluidi corporei, principi maschile e femminile, immortalità, Pitagora e Platone. Le conoscenze sarebbero state presentate come riservate, patrimonio di una catena di pensatori e maestri, e il loro accesso avrebbe potuto rappresentare per alcuni giovani un segno di riconoscimento e appartenenza a un gruppo speciale. Come accade in determinate forme di insegnamento esoterico, la trasmissione del sapere appare così legata alla selezione degli iniziati e alla relazione personale con chi ne detiene l'autorità.
+
+Toribio precisa tuttavia che le esperienze degli ex allievi non erano uniformi: alcuni hanno dichiarato di non aver osservato comportamenti sessualmente inappropriati durante la loro permanenza. Il suo articolo coglie inoltre un elemento importante: l'educazione non trasmette soltanto conoscenze, ma anche ammirazione, fiducia, identificazione e desiderio di appartenenza. Sono componenti essenziali della relazione formativa, ma possono trasformarsi in fattori di vulnerabilità quando l'autorità intellettuale si confonde con l'intimità e l'affetto. Da qui la necessità di stabilire limiti rigorosi nel rapporto fra maestro e allievo.
+
+Il confronto con alcune tradizioni tantriche, purché non venga scambiato per una derivazione storica dimostrata, offre un'ulteriore chiave interpretativa. In determinati repertori, il serpente-Kundalini, i fluidi vitali, la conservazione del seme e la trasformazione dell'energia sessuale appartengono a una simbologia di rigenerazione e di superamento della condizione ordinaria. Nelle tradizioni *Kaula*, in particolare, la potenza femminile *Śakti* si ricongiunge al principio maschile *Śiva*, mentre alcune pratiche di yoga sessuale buddhista tantrico valorizzano la continenza e la ritenzione dei fluidi. Si tratta di sistemi complessi, non riducibili a una generica ritualizzazione dell'eros.
+
+![*Tantra Kundalini (Rajasthan XVIII secolo)*](/images/2026/12/vivarium/Kundalini.png){fig-align="center"}
+
+Nella possibile trasposizione operata dall'olarrenismo, tuttavia, questi riferimenti sembrerebbero perdere la loro originaria cornice cosmologica e la loro articolazione polare. Il ripudio della generazione biologica e la svalutazione della sfera femminile si salderebbero con l'idealizzazione di un rapporto gerarchico fra maschi, nel quale la trasmissione del sapere e la relazione erotica vengono ricondotte alla medesima autorità del maestro. Non è tanto un tantrismo in senso proprio, quanto l'eventuale indebita appropriazione e rielaborazione di alcuni suoi simboli entro una costruzione pedagogica ed erotica dove la presunta iniziazione si riduce a una specie di solenne masturbazione di gruppo.
+
+La comunità dei discepoli "eletti", nella quale l'appartenenza al gruppo e l'accesso a conoscenze riservate assumerebbero una funzione di distinzione, rischierebbe così di trasformare la disciplina spirituale in uno strumento di assoggettamento. Il che è un po' come parlare latino nel chiuso di un circoletto di nerd dal classicismo artefatto, sforzandosi di essere speciali.
+
+Non serve essere il Dottor Strange per capire che, quando il linguaggio rituale si chiude su se stesso e perde ogni riferimento a una relazione autenticamente libera e reciproca, il cortocircuito, oltre che energetico, diventa anche psicologico, simbolico e relazionale. La presunta elevazione spirituale può diventare il rivestimento di una struttura di potere che, oltre a sottrarre i propri comportamenti al giudizio comune, li offusca anche al proprio stesso discernimento.
+
+Pulzo insiste nel perseguire una «*vita che consiste tutta nel suo stesso svolgersi*», vita integrale, e quindi principalmente intellettuale e morale, che tende a «*conoscere ed amare il vero, il bene ed il bello*. Proprio per questo, «tale *amore deve essere senza scopo*» (*Prolegomeni*, p. 32), e l'uomo olarrenico è chiamato a vivere la sua inclinazione non come cedimento agli istinti, ma come missione formativa e sacrificio di sé a favore della crescita morale del giovane.
+
+Tuttavia, fino a che punto il richiamo al rigore e al sacrificio non rischia di diventare una giustificazione per pulsioni e affezioni disordinate che la stessa dottrina pretenderebbe di superare, nonché per rapporti di potere sostanzialmente squilibrati e potenzialmente dannosi? Siamo sicuri che l'olarrenismo non reintroduca dalla finestra la libidine, la bestialità e la sopraffazione che tenta di cacciare dalla porta?
+
+## **5. I dubbi sul modello educativo e sul ruolo pubblico**
 
 La lettera del 2020 non si limitava alla ricostruzione del pensiero di Punzo. Agus ne individuava la possibile continuità con l'esperienza del *Vivarium* attraverso tre elementi, tutti apertamente dichiarati nell’intervista a *L'Espresso*: il rapporto personale e intellettuale fra Punzo e Miraglia, la rivendicata derivazione dell'Accademia dall'esperienza educativa di Vivara e il carattere maschile e residenziale del collegio, che ospitava giovani borsisti di età compresa, secondo il bando richiamato nella lettera, fra 16 e 24 anni.
 
@@ -100,7 +126,7 @@ Occorre tuttavia distinguere i piani. La lettera di Agus non documentava episodi
 
 ![*Pittore di Pedieus - Scena erotica. Orlo di una kylix attica a figure rosse (510 a.C. ca.)*](/images/2026/12/vivarium/Erotic_scenes_Louvre.jpg "Pittore di Pedieus, Erotic scene. Rim of an Attic red-figure kylix, c. 510 BC."){fig-align="center"}
 
-## **5. Cronache dal territorio**
+## **6. Cronache dal territorio**
 
 C'è anche un elemento di esperienza diretta che ritengo opportuno esplicitare. 
 
@@ -116,7 +142,7 @@ Oggi non mi interessa trasformare le mie impressioni di ieri in affermazioni su 
 
 L'Accademia continuava comunque a mantenere elevato il decoro istituzionale, ospitando iniziative a cui avrei partecipato volentieri, quali il corso di filosofia islamica del maggio 2022 - in particolare la conferenza di Alberto Ventura su *Ibn Arabi e la metafisica del sufismo* - e la *Mostra delle incisioni di Giovanni Battista Piranesi, Bartolomeo Pinelli e Luigi Rossini*, curata da Claudio Tosti nell'autunno 2026, di poco precedente gli eventi. Intanto, continuava a svilupparsi anche un circuito di relazioni e frequentazioni nel quale non mancavano quanti cercavano di ottenere visibilità e legittimazione attraverso la prossimità alla struttura e al suo fondatore. La ricerca di uno spazio nell'orbita del *Vivarium* sembrava talvolta prevalere su una valutazione autonoma e consapevole della sua reale consistenza, delle sue caratteristiche effettive e di dove stesse andando a parare. Ma questo, del resto, se non conviene non si fa quasi mai.
 
-## **6. La storia dei giorni passati**
+## **7. La storia dei giorni passati**
 
 Tra i dati storici più rilevanti di quella che diventerà Villa Falconieri spicca la sua edificazione, intorno alla metà del Cinquecento, sui ruderi di una dimora romana per volere di monsignor Alessandro Rufini, vescovo di Melfi, protetto di papa Paolo III Farnese e imparentato con Silvia Ruffini, la nobildonna romana amante del pontefice e madre dei suoi quattro figli riconosciuti. L'edificio fu ampliato intorno al 1546 nell'ambito del piano di rinnovamento di Frascati promosso da Paolo III, che del centro già era stato vescovo e che nel 1538 elevò al rango di *Civitas* e sede vescovile.
 
@@ -124,9 +150,11 @@ Le nuove mura fortificate e la villa compaiono sul rovescio della medaglia conia
 
 ![*Medaglia di Paolo III con veduta di Frascati e Villa Rufina, coniata dal Grechetto (1549)*](/images/2026/12/vivarium/Medaglia.jpg){fig-align="center"}
 
-Dopo vari passaggi di mano, nel 1628 la proprietà fu acquisita da Orazio Falconieri, che ne avviò la ristrutturazione barocca tradizionalmente attribuita a Francesco Borromini: l'ampliamento del nucleo cinquecentesco e il nuovo assetto monumentale della facciata furono poi sviluppati da Camillo Arcucci e portati a compimento da Alessandro Specchi.
+Dopo vari passaggi di mano, nel 1628 la proprietà fu acquisita da Orazio Falconieri, che ne avviò la ristrutturazione barocca tradizionalmente attribuita a Francesco Borromini. Un documento del primo luglio 1667 descriveva i lavori di scalpellino fatti nella Villa Falconieri dal *“maestro Francesco Massari”*, aiuto del Borromini anche in San Giovanni dei Fiorentini, dove l’architetto era impegnato nella costruzione della Cappella Falconieri.
 
-La famiglia Falconieri è legata anche alla Basilica di San Giovanni Battista dei Fiorentini a Roma, dove lo stesso Borromini progettò la cappella maggiore; a questa chiesa furono legate figure come san Filippo Neri, presbitero celebre per il suo approccio gioioso alla spiritualità e la cura dei giovani e dei poveri, e il cardinale Cesare Baronio, suo discepolo e padre della storiografia ecclesiastica moderna, entrambi attivi anche a Frascati.
+Paolo Portoghesi (*Roma* *Barocca,* 1966) sulla base di questo documento e dei disegni depositati a Berlino presso il Kunstgewerbe Museum, ricostruì interventi e fasi costruttive: «*Il Borromini inglobò il vecchio edificio cinquecentesco nella nuova fabbrica. Aggiunse due ali lunghe e strette al nucleo primitivo. I particolari decorativi del corpo centrale, tranne le mostre alle finestre, furono eseguiti dopo la morte di Borromini*.» L'ampliamento del nucleo originario e il nuovo assetto monumentale della facciata furono poi sviluppati da Camillo Arcucci, mentre l'aspetto definitivo del prospetto venne documentato nel 1699 da una celebre incisione di Alessandro Specchi. Sul soffitto della sala d'ingresso Carlo Maratta e Niccolò Berrettoni dipinsero la *Nascita di Venere.*
+
+La famiglia Falconieri è legata anche alla Basilica di San Giovanni Battista dei Fiorentini a Roma, dove incontriamo figure come san Filippo Neri, presbitero celebre per il suo approccio gioioso alla spiritualità e la cura dei giovani e dei poveri, e il cardinale Cesare Baronio, suo discepolo e padre della storiografia ecclesiastica moderna, entrambi attivi anche a Frascati. Il primo vi affittò nel 1578 una casa per gli oratoriani convalescenti presso l'attuale Villa Lancellotti; vi soggiornò a lungo presso il medesimo complesso scrivendo proprio lì parte dei suoi *Annales Ecclesiastici.*
 
 Tra i secoli XVIII e XIX Villa Falconieri rientrava nella topografia spirituale che i tedeschi cercavano a Roma, da dove si diffondeva come *koinè* cattolica un gusto d’ispirazione classica. In questo quadro si inserisce Paul Heyse (futuro premio Nobel per la letteratura), maestro della forma breve della *Novelle*, che apre i racconti di *Geschichten aus Italien* (1888) proprio con *Villa Falconieri*, la cui quiete malinconica diventa luogo ideale di rifugio e pacificazione per un'anima stanca. Su questa linea, Richard Voß scrive il dramma sentimentale *Villa Falconieri: Die Geschichte einer Leidenschaft* (1896); anche altre sue opere sono ambientate tra le sale e i giardini della dimora tuscolana, da lui definita «*la mia casa splendente*». Questa corrente culturale pose le basi per l'operazione con cui, nel 1907, il banchiere Ernst von Mendelssohn-Bartholdy acquistò la villa e la tenuta per donarla all’imperatore Guglielmo II di Prussia. Un'iniziativa di mecenatismo culturale carica di forti risvolti diplomatici.
 
@@ -138,7 +166,9 @@ Anche Guglielmo II aveva un carattere contraddittorio, impulsivo, teatrale e nar
 
 Confiscata dopo la Grande Guerra e acquisita dal Demanio dello Stato, Villa Falconieri rappresenta, nella storia di Frascati e delle Ville Tuscolane, un bene pubblico di straordinario valore, la cui tutela e destinazione d'uso meritano cura adeguata.
 
-**7. I conti del giorno dopo**
+![*Villa Falconieri, Quercia del Portale del Falco (tra gli anni '50 e gli anni '80)*](/images/2026/12/vivarium/albero.jpg){fig-align="center"}
+
+## **8. I conti del giorno dopo**
 
 Il bello degli atti pubblici e delle dichiarazioni contabili di un ente è che anche i suoi conti, almeno per la parte che riguarda risorse e interessi pubblici, sono di dominio pubblico. Possiamo pertanto fare i conti della serva anche per affari che non sono propriamente quelli che passano per le nostre mani, ma che, proprio perché riguardano risorse pubbliche, ci interessano inevitabilmente.
 
@@ -178,7 +208,7 @@ La relazione presentata dall'Accademia parla esplicitamente di un modello di amm
 
 E sono anche altri conti da fare.
 
-## **8. Una responsabilità che non può più essere elusa**
+## **9. Una responsabilità che non può più essere elusa**
 
 Non si tratta di attribuire automaticamente responsabilità penali o amministrative agli enti che hanno sostenuto il progetto, né a quanti hanno collaborato con l'Accademia. Quello che occorre è ricostruire con attenzione le modalità attraverso le quali sono stati concessi finanziamenti, assegnati spazi pubblici, instaurati rapporti istituzionali e svolti eventuali controlli.
 
@@ -190,7 +220,9 @@ Quando la notorietà di un'istituzione viene assunta come garanzia sufficiente d
 
 È alla luce di tutto questo che la lettera di Alessandro Agus del 5 marzo 2020 merita oggi di essere riletta. Non perché possa essere considerata una denuncia anticipata dei fatti oggetto dell'indagine, ma perché aveva posto questioni precise sul rapporto fra autorità educativa, dipendenza degli allievi, isolamento e possibile sovrapposizione fra dimensione pedagogica ed erotica.
 
-Quelle domande non possono essere liquidate come una semplice polemica fra istituti concorrenti. Avevano un contenuto culturale e civile che avrebbe meritato un'attenzione ben maggiore.
+Così concludeva, con parole che oggi rivelano tutto il loro significato: «*Abbiamo osato scrivere, perché il* Vivarium Novum *sembra godere, come voi scrivete, di sovvenzioni pubbliche e si è istallato in una proprietà demaniale di assoluto pregio. Coltivare l’*humanitas *significa anche coerenza di parola e azione, con chiara trasparenza, senza infingimenti esoterici; coltivare l’*humanitas *significa anche garantire la liberazione della ragione, perché solo così si può consentire un esercizio razionale della libertà*.»
+
+Quelle domande non possono essere liquidate come una semplice polemica fra istituti concorrenti. Avevano un contenuto culturale e civile che avrebbe meritato un'attenzione ben maggiore. Altrimenti, per tornare all'esordio della sua lettera, è «la *polis* è ridotta a brutale meccanismo di potere e sopraffazione ed essa stessa annichilisce nell’uomo l’essenza dell’umanità: la libertà e la ragione.»
 
 La vicenda attuale impone di andare oltre lo scandalo e di accertare tutte le responsabilità individuali, istituzionali e amministrative che dovessero emergere. Occorre comprendere come sia stato possibile che un'organizzazione operante in una struttura pubblica, non accreditata dal Ministero dell’Università e della Ricerca eppure sostenuta da risorse pubbliche e presentata come centro di eccellenza umanistica, sia stata per anni teatro, secondo l'ipotesi accusatoria, di condotte tanto gravi. Aspetti che ovviamente dovranno essere chiariti, documentati e dimostrati.
 
