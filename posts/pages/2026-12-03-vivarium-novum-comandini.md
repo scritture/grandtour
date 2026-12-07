@@ -278,7 +278,7 @@ La stessa rendicontazione descrive la struttura organizzativa dell'Accademia com
 
 La relazione presentata dall'Accademia parla esplicitamente di un modello di amministrazione «*più vicino*» a quello monastico, fondato sulla cooperazione e sulla condivisione delle condizioni di vita. Questa autodescrizione, che nel documento è proposta come un valore dell'esperienza comunitaria, assume oggi un rilievo inquietante alla luce delle contestazioni relative a una convivenza che sarebbe stata imposta, alla dipendenza economica e all'assoggettamento degli allievi attraverso il ricatto. Non costituisce di per sé una prova di tali condotte, ma individua un modello organizzativo da sottoporre ad esame pertinente.
 
-Mentre l'istruzione di ogni ordine e grado, la didattica e la ricerca universitaria, le strutture a tutto il resto, sono soggette a difficoltà, vincoli, e l'ambito umanistico trova limitazioni crescenti, una scuola privata di pomposi ha continuando a riceve fondi, non in *denari* e *sesterzi*, ma in euro sonanti.
+Mentre l'istruzione di ogni ordine e grado, la didattica e la ricerca universitaria, le strutture a tutto il resto, sono soggette a difficoltà, vincoli, e l'ambito umanistico trova limitazioni crescenti, una scuola privata dai principi dubbi e dalle procedure opache ha continuando a riceve fondi, non in *denari* e *sesterzi*, ma in euro sonanti.
 
 E ci sono anche altri conti da fare.
 
