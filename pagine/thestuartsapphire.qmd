@@ -1,5 +1,5 @@
 ---
-title: "The Stuart Sapphire"
+title: "TheStuartSapphire"
 reference-location: margin
 citation-location: margin
 footnotes-hover: true
@@ -17,9 +17,9 @@ footnotes-hover: true
 
 *Un gioiello, una dinastia in esilio, un regno perduto. Carte, miti e riti tra Londra e la Scozia, Roma e Castelli. Il racconto dell’enigmatica persistenza del potere.*
 
-Concentrata su una dimensione sacrificale ed eccedente, la sovranità non governa soltanto, né può limitarsi ad amministrare: essa deve apparire, esporsi, consumarsi in una sovrapproduzione di immagini di sé. E così, anche se la monarchia cade, la regalità persiste: il potere si spegne, eppure la forma rimane attiva, e continua a diffondersi. (p. 82)
+Concentrata su una dimensione sacrificale ed eccedente, la sovranità non governa soltanto, né può limitarsi ad amministrare: essa deve apparire, esporsi, consumarsi in una sovrapproduzione di immagini di sé. E così, anche se la monarchia cade, la regalità persiste: il potere si spegne, eppure la forma rimane attiva, e continua a diffondersi.
 
-Lo zaffiro è la cristallizzazione della sovranità estetica. (p. 188)
+Lo zaffiro è la cristallizzazione della sovranità estetica.
 
 ![](images/clipboard-20597079.png){fig-align="center" width="298"}
 

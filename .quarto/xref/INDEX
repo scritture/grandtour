@@ -646,5 +646,11 @@
   },
   "pagine/Copy.qmd": {
     "Copy.html": "c68db1eb"
+  },
+  "pagine/thestuartsapphire.qmd": {
+    "thestuartsapphire.html": "41388e75"
+  },
+  "pagine/crowdfounding.qmd": {
+    "crowdfounding.html": "2ffed37c"
   }
 }
