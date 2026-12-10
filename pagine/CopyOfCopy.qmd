@@ -1,9 +1,13 @@
 ---
-title: "Turismo"
+title: "The Stuart Sapphire"
 reference-location: margin
 citation-location: margin
 footnotes-hover: true
 ---
+
+![](/images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png){fig-align="center"}
+
+## ![](/images/stuartsapphire/THE_STUART_SAPPHIRE_quarta_v7.png)
 
 ## **Claudio Comandini**
 
@@ -17,149 +21,151 @@ Concentrata su una dimensione sacrificale ed eccedente, la sovranità non govern
 
 Lo zaffiro è la cristallizzazione della sovranità estetica. (p. 188)
 
-INDICE
+![](images/clipboard-20597079.png){fig-align="center" width="298"}
 
-Esordio: come sopravvivere alla sconfitta
+## INDICE
+
+Esordio: come sopravvivere alla sconfitta\
 
 I. FONDAZIONE
 
-*1. La pietra del cielo e la singolarità*
+1.  La pietra del cielo e la singolarità
 
-*1.1 Un gioiello e i suoi riflessi*
+1.1 *Un gioiello e i suoi riflessi*
 
-*1.2 Dinastia ed hecceitas*
+1.2 *Dinastia ed hecceitas*
 
-*1.3 Il regno e la memoria*
+1.3 *Il regno e la memoria*
 
-2. L’ascesa dei gran cerimonieri
+2.  L'ascesa dei gran cerimonieri
 
-*2.1 Unicorni araldici e Troia Nova*
+2.1 *Unicorni araldici e Troia Nova*
 
-*2.2 Successioni contese: Macbeth e Banquo*
+2.2 *Successioni contese: Macbeth e Banquo*
 
-*2.3 Il cuore e l’ufficio: Robert Bruce e Walter Stewart*
+2.3 *Il cuore e l’ufficio: Robert Bruce e Walter Stewart*
 
-3\. La fortuna di chiamarsi Giacomo				        		
+3.  La fortuna di chiamarsi Giacomo
 
-*3.1 Nome, fatalità e forma*
+3.1 *Nome, fatalità e forma*
 
-*3.2 The end and the beginning*
+3.2 *The end and the beginning*
 
-*3.3 Il rito e lo spettro*
+3.3 *Il rito e lo spettro*
 
-4\. Le divisioni religiose nelle isole britanniche			        
+4.  Le divisioni religiose nelle isole britanniche
 
-*4.1 La Scrittura, il tempo e la frattura dell’ordine*
+4.1 *Le Scritture, il tempo e la frattura dell'ordine*
 
-*4.2 Sopravvivere al regicidio*
+4.2 *Sopravvivere al regicidio*
 
-*4.3. Al di là della simbolica del potere*
+4.3 *Al di là della simbolica del potere*\
 
 II\. CRISI
 
-5\. Fenomenologia della regalità sacra				         	
+5.  Fenomenologia della regalità sacra
 
-*5.1 L’immagine del re e la sua decapitazione*
+5.1 *L'immagine del re e la sua decapitazione*
 
-*5.2 La Restoration e il teatro della sovranità*
+5.2 *La Restoration e il teatro della sovranità*
 
-*5.3 La tolleranza contesa*
+5.3 *La tolleranza contesa*
 
-6\. Le leggi e la guerra					          	       	
+6.   Le leggi e la guerra
 
-*6.1 L’Unione, il Parlamento e la finanza*
+6.1 *L'Unione, il Parlamento e la finanza*
 
-*6.2 L’esilio, il conflitto e la memoria*
+6.2 *L'esilio, il conflitto e la memoria*
 
-*6.3 Dopo la sconfitta*
+6.3 *Dopo la sconfitta*
 
-7\. L’internazionale giacobita e l’insurrezione permanente	       	
+7.  L'internazionale giacobita e l’insurrezione permanente
 
-*7.1 I globi dell’Eucarestia*
+7.1 *I globi dell'Eucarestia*
 
 7.2 *A court over the water*
 
-*7.3 Rivendicazioni e residui*
+7.3 *Rivendicazioni e residui*
 
-8. Carlo Edoardo: la regalità tra insistenza ed estinzione      	       
+8.   Carlo Edoardo: la regalità tra insistenza ed estinzione
 
-*8.1 Dalla corte romana a Glenfinnan*
+8.1 *Dalla corte romana a Glenfinnan*
 
-*8.2 The last battle on British soil*
+8.2 *The last battle on British soil*
 
-*8.3 Dalla repressione alla modernità*
+8.3 *Dalla repressione alla modernità*
 
 III\. MUTAZIONE
 
-9\. Tragedie e commedie di una corte raminga		      	       	
+9.  Tragedie e commedie di una corte raminga
 
-*9.1 La regalità impossibile*
+9.1 *La regalità impossibile*
 
-*9.2 Corpo reale e riti ufficiali*
+9.2 *Corpo reale e riti ufficiali*
 
-*9.3. Il cuore sepolto del Pretendente*
+9.3 *Il cuore sepolto del Pretendente*
 
-10. Intrecci massonici e suggestioni templari			       
+10. Intrecci massonici e suggestioni templari
 
-*10.1 Genealogia dei simboli*
+10.1 *Genealogia dei simboli*
 
-*10. 2 L’homme qui ne meurt jamais*
+10.2 *L'homme qui ne meurt jamais*
 
-*10.3 Culloden e Kadosh: l’elaborazione della perdita*
+10.3 *Culloden e Kadosh: l’elaborazione della perdita*
 
-11\. Enrico Benedetto: memoria simbolica e contesto ecclesiale	       
+11. Enrico Benedetto: memoria simbolica e contesto ecclesiale
 
-*11.1 Dalla Corona alla porpora*
+11.1 *Dalla Corona alla porpora*
 
-*11.2 Il Cardinal Duca: memoria e liturgia*
+11.2 *Il Cardinal Duca: memoria e liturgia*
 
-*11.3 Un nuovo regno tuscolano*
+11.3 *Un nuovo regno tuscolano*
 
-12\. Esercizi di regalità a Frascati 				       
+12. Esercizi di regalità a Frascati
 
-*12.1 La corte e la diocesi*
+12.1 *La corte e la diocesi*
 
-*12.2 Enrico IX alla riscossa*
+12.2 *Enrico IX alla riscossa*
 
-*12.3 Monarchia residuale*
+12.3 *Monarchia residuale*
 
 IV\. TRASFIGURAZIONE
 
-13\. L’impronta del potere e la politica acheropita		      
+13. L'impronta del potere e la politica acheropita
 
-*13.1 Topografia della sovranità*
+13.1 *Topografia della sovranità*
 
-*13.2 La corona e i segni*
+13.2 *La corona e i segni*
 
-*13.3 Impronta e politica*
+13.3 *Impronta e politica*
 
 14. Archivi invisibili e diplomazia segreta
 
-*14.1. La diaspora delle carte*
+14.1 *La diaspora delle carte*
 
-*14.2. Il testamento e l’imprevisto*
+14.2 *Il testamento e l’imprevisto*
 
-*14.3 Genealogie della pretesa*
+14.3 *Genealogie della pretesa*
 
-15. Successioni ipotetiche, eredità ellittiche, tesori nascosti 	 
+15. Successioni ipotetiche, eredità ellittiche, tesori nascosti
 
-*15.1 Discendenze alternative*
+15.1 *Discendenze alternative*
 
-*15.2 Proprietà, successione e sovranità*
+15.2 *Proprietà, successione e sovranità*
 
-*15.3 Treasure hunt*
+15.3 *Treasure hunt*
 
-16\. Rivoluzioni e restituzioni					       
+16. Rivoluzioni e restituzioni
 
-*16.1 Rivoluzione e dispersione*
+16.1 *Rivoluzione e dispersione*
 
-*16.2 La ricomposizione incompleta*
+16.2 *La ricomposizione incompleta*
 
-*16.3 La restituzione simbolica*
+16.3 *La restituzione simbolica*\
 
-Commiato: la custodia del regno				      	
+Commiato: la custodia del regno\
 
-APPENDICE: CRITICA DELLA RAGION SOVRANA
+## APPENDICE: CRITICA DELLA RAGION SOVRANA
 
 A. Grammatica
 
@@ -179,110 +185,60 @@ B.3 Spettro
 
 C. Portata, limiti e persistenze
 
-BIBLIOGRAFIA RAGIONATA UNIFICATA 	
+![](images/clipboard-20597079.png){fig-align="center" width="298"}
 
-(in ordine logico-narrativo)				      
+## BIBLIOGRAFIA RAGIONATA UNIFICATA (in ordine logico-narrativo)
 
-1\. FONTI PRIMARIE EDITE E DI ARCHIVIO
+1.  FONTI PRIMARIE EDITE E DI ARCHIVIO: 1.1 Archivi dinastici e diplomatici Stuart, del Regno di Scozia e di Gran Bretagna 1.2 Territorio tuscolano 1.3 Fonti ecclesiastiche e giacobite romane
 
-1.1 Archivi dinastici e diplomatici Stuart, del Regno di Scozia e di Gran Bretagna
+2.  FONTI MATERIALI: 2.1 I gioielli della Corona 2.2 Araldica 2.3 Globi eucaristici 2.4 Numismatica 2.5 Lapidi e inscrizioni 2.6 Donazioni e beni ecclesiastici 2.7 Ritrattistica e pittura
 
-1.2 Territorio tuscolano
+3.  STORIOGRAFIA: 3.1 Scozia e Inghilterra 3.2 Contesto generale 3.3 Esilio Stuart e movimento giacobita 3.4 Roma e papato 3.5 Biografie 3.6 Storia letteraria, artistica e musicale
 
-1.3 Fonti ecclesiastiche e giacobite romane
+4.  RIFERIMENTI: 4.1 Opere filosofiche 4.2 Opere letterarie 4.3 Risorse audio
 
-2\. FONTI MATERIALI
+5.  FONTI ECCENTRICHE: 5.1 Pietre, santi, unicorni, demoni, eretici, calendari, stelle, sfere e maschere 5.2 Templari e massoneria: documenti e leggenda 5.3 Saint-Germain: vita e immortalità 5.4 Sindone: culto e controversie 5.5 Dinastie ipotetiche e allargate
 
-2.1 I gioielli della Corona
+6.  FILMOGRAFIA: 6.1 Dinastia Stuart 6.2 Rivolte giacobite 6.3 Televisione e serialità storica
 
-2.2 Araldica
+7.  SITOGRAFIA
 
-2.3 Globi eucaristici
+![](images/clipboard-20597079.png){fig-align="center" width="298"}
 
-2.4 Numismatica
+## Esordio: come sopravvivere alla sconfitta
 
-2.5 Lapidi e inscrizioni
+Frascati, 1788. Nella penombra della Cattedrale di San Pietro, il Cardinale Duca di York solleva mitra vescovile. Al centro, tra oro e smalto, lo zaffiro degli antenati: una pietra che ha attraversato incoronazioni e decapitazioni, guerre civili ed esili. Dopo la morte del fratello Carlo Edoardo, ultimo Pretendente ad aver tentato la via delle armi, quel gesto gli spetta.
 
-2.6 Donazioni e beni ecclesiastici
+Non è un ornamento. Per chi lo porta, è un frammento di sovranità, incarnatosi nella materia con il decadere dell’esercizio del potere. Il gioiello ha accompagnato i re per secoli. Indossarlo ora assume un significato nuovo.
 
-2.7 Ritrattistica e pittura
-
-3\. STORIOGRAFIA
-
-3.1 Scozia e Inghilterra
-
-3.2 Contesto generale 
-
-3.3 Esilio Stuart e movimento giacobita
-
-3.4 Roma e papato
-
-3.5 Biografie
-
-3.6 Storia letteraria, artistica e musicale
-
-4\. RIFERIMENTI
-
-4.1. Opere filosofiche
-
-4.2 Opere letterarie
-
-4.3 Risorse audio 
-
-5. FONTI ECCENTRICHE
-
-5.1 Pietre, santi, unicorni, demoni, eretici, calendari, stelle, sfere e maschere 
-
-5.2 Templari e massoneria: documenti e leggenda
-
-5.3 Saint-Germain: vita e immortalità
-
-5.4 Sindone: culto e controversie
-
-5.5 Dinastie ipotetiche e allargate
-
-6\. FILMOGRAFIA
-
-6.1 Dinastia Stuart
-
-6.2 Rivolte giacobite
-
-6.3 Televisione e serialità storica
-
-7\. SITOGRAFIA		
-
-*Kingdom of God is within*
-
-*King James Bible, Luke 17:21*
-
-Esordio: come sopravvivere alla sconfitta
-
-Frascati, 1788. Nella penombra della Cattedrale di San Pietro, il Cardinale Duca di York solleva mitra vescovile. Al centro, tra oro e smalto, lo zaffiro degli antenati: una pietra che ha attraversato incoronazioni e decapitazioni, guerre civili ed esili. Dopo la morte del fratello Carlo Edoardo, ultimo Pretendente ad aver tentato la via delle armi, quel gesto gli spetta. 
-
-Non è un ornamento. Per chi lo porta, è un frammento di sovranità, incarnatosi nella materia con il decadere dell’esercizio del potere. Il gioiello ha accompagnato i re per secoli. Indossarlo ora assume un significato nuovo. 
-
-La sua autoproclamazione come Enrico Enrico IX d'Inghilterra e I di Scozia non restituisce un regno, ma ne preserva la legittimità. Lui è l’ultimo degli Alti Siniscalchi che dal 1371 tengono il trono scozzese per più di tre secoli e, dal 1603 e per circa un altro secolo, anche quello d’Inghilterra. 
+La sua autoproclamazione come Enrico Enrico IX d'Inghilterra e I di Scozia non restituisce un regno, ma ne preserva la legittimità. Lui è l'ultimo degli Alti Siniscalchi che dal 1371 tengono il trono scozzese per più di tre secoli e, dal 1603 e per circa un altro secolo, anche quello d’Inghilterra.
 
 Le guerre di religione, quelle civili e il consolidarsi del Parlamento interrompono progressivamente quella continuità, determinando una crisi irreversibile e nel 1714 lo slittamento dinastico. Dopo decenni di esilio e conflitti, la sconfitta di Culloden del 1746 rende impraticabile ogni restaurazione militare e territoriale.
 
-Tuttavia, qualcosa sopravvive. Non il territorio, non l’esercito, non l’amministrazione. Sopravvive una *forma*. La sua persistenza non equivale a una continuità istituzionale: è una continuità di rappresentazione, affidata a oggetti, gesti e rituali.
+Tuttavia, qualcosa sopravvive. Non il territorio, non l'esercito, non l'amministrazione. Sopravvive una *forma*. La sua persistenza non equivale a una continuità istituzionale: è una continuità di rappresentazione, affidata a oggetti, gesti e rituali.
 
-Questo libro nasce da una domanda che riguarda la struttura stessa della sovranità: che cosa accade a un'autorità quando non può più governare? 
+Questo libro nasce da una domanda che riguarda la struttura stessa della sovranità: che cosa accade a un'autorità quando non può più governare?
 
-Se la sovranità non coincide semplicemente con l’esercizio della forza o con l’amministrazione della legge, ma implica anche una dimensione intima e ideale, eminentemente simbolica e cerimoniale, allora la perdita del potere effettuale non equivale necessariamente all’estinzione della sovranità stessa. Può venir meno il corpo territoriale attraverso cui il sovrano esercita il potere, senza che si dissolva la forma che lo fonda e lo rappresenta. 
+Se la sovranità non coincide semplicemente con l’esercizio della forza o con l’amministrazione della legge, ma implica anche una dimensione intima e ideale, eminentemente simbolica e cerimoniale, allora la perdita del potere effettuale non equivale necessariamente all’estinzione della sovranità stessa. Può venir meno il corpo territoriale attraverso cui il sovrano esercita il potere, senza che si dissolva la forma che lo fonda e lo rappresenta.
 
-La vicenda Stuart mostra che, nel momento della sconfitta, ciò che appare residuo - un gioiello, un titolo, un’insegna, un cerimoniale - può diventare il luogo stesso della sopravvivenza. La sovranità non esercita più la funzione politica alla quale è preposta e tuttavia, per quanto privata della possibilità di governare, può vedere intensificarsi il proprio significato simbolico. Sottratta progressivamente al territorio, all’amministrazione e alla forza, si converte in linguaggio, memoria e rappresentazione.
+La vicenda Stuart mostra che, nel momento della sconfitta, ciò che appare residuo - un gioiello, un titolo, un'insegna, un cerimoniale - può diventare il luogo stesso della sopravvivenza. La sovranità non esercita più la funzione politica alla quale è preposta e tuttavia, per quanto privata della possibilità di governare, può vedere intensificarsi il proprio significato simbolico. Sottratta progressivamente al territorio, all’amministrazione e alla forza, si converte in linguaggio, memoria e rappresentazione.
 
-Per sovranità estetica s’intende quindi il regime in cui la legittimità si dà a vedere, in oggetti, insegne, gesti e riti, oltre l’atto di governo, o in sua assenza. Il suo dominio diventa quello dei segni. Non si limita a formulare un'alternativa al potere politico: delinea le forme con cui la sovranità si offre ed è percepita. È “estetica” nel senso più antico del termine: non la bellezza, ma l’*aisthesis*, il darsi alla percezione. Prima di essere un’idea, la sovranità è qualcosa che si vede, si tocca, si indossa. Di questo regime uno zaffiro sarà testimone.
+Per sovranità estetica s'intende quindi il regime in cui la legittimità si dà a vedere, in oggetti, insegne, gesti e riti, oltre l’atto di governo, o in sua assenza. Il suo dominio diventa quello dei segni. Non si limita a formulare un'alternativa al potere politico: delinea le forme con cui la sovranità si offre ed è percepita. È "estetica" nel senso più antico del termine: non la bellezza, ma l’*aisthesis*, il darsi alla percezione. Prima di essere un’idea, la sovranità è qualcosa che si vede, si tocca, si indossa. Di questo regime uno zaffiro sarà testimone.
 
-L’ipotesi qui proposta è che la caduta della dinastia non abbia prodotto soltanto l’esilio e l’estromissione dal potere, ma una riconfigurazione del principio regale fondata su una legittimità rappresentata come ricevuta e custodita, anziché interamente prodotta dalla volontà di chi governa. È una logica che, in consonanza con alcune immagini della tradizione cristiana come la Sindone, si può definire *politica acheropita*: dal greco *acheiropoíetos*, "non fatto da mano d'uomo". La sua influenza, sotterranea ma decisiva, si estende alla cultura e alla politica a venire.
+L'ipotesi qui proposta è che la caduta della dinastia non abbia prodotto soltanto l’esilio e l’estromissione dal potere, ma una riconfigurazione del principio regale fondata su una legittimità rappresentata come ricevuta e custodita, anziché interamente prodotta dalla volontà di chi governa. È una logica che, in consonanza con alcune immagini della tradizione cristiana come la Sindone, si può definire *politica acheropita*: dal greco *acheiropoíetos*, "non fatto da mano d'uomo". La sua influenza, sotterranea ma decisiva, si estende alla cultura e alla politica a venire.
 
 Attraverso reti diplomatiche, tentativi insurrezionali, patrimonio dinastico, immaginario cavalleresco e templare, elaborazioni massoniche e incarichi ecclesiastici, la regalità si riorganizza progressivamente come forma estetica e simbolica, consolidandosi sul piano della rappresentazione. Va sottolineato che la sconfitta non determina soltanto oblio: può produrre anche una particolare concentrazione. Sottratta all’amministrazione e al governo, la regalità non si dissolve. Piuttosto, si *trasfigura*.
 
-È in tale trasformazione che anche un gioiello assume una funzione decisiva. La storia dello *Stuart Sapphire*,  oggi sul retro dell’Imperial State Crown, non è soltanto quanto rimane di un tesoro dinastico disperso: diventa un oggetto attraverso il quale una continuità può essere resa visibile, e quindi custodita e trasmessa. Il gioiello agisce come *impronta* materiale; gesti e *cerimonia* ne riattivano il significato, oltre l’esercizio del potere ne persiste lo *spettro.* La materia diventa così supporto della memoria, e a sua volta la memoria non è soltanto una ripetizione del passato: è una possibilità operativa attraverso cui una testimonianza rimane viva, consentendo in tal modo  alla sovranità di sopravvivere alla perdita del potere effettivo.
+È in tale trasformazione che anche un gioiello assume una funzione decisiva. La storia dello *Stuart Sapphire*, oggi sul retro dell'Imperial State Crown, non è soltanto quanto rimane di un tesoro dinastico disperso: diventa un oggetto attraverso il quale una continuità può essere resa visibile, e quindi custodita e trasmessa. Il gioiello agisce come *impronta* materiale; gesti e *cerimonia* ne riattivano il significato, oltre l’esercizio del potere ne persiste lo *spettro.* La materia diventa così supporto della memoria, e a sua volta la memoria non è soltanto una ripetizione del passato: è una possibilità operativa attraverso cui una testimonianza rimane viva, consentendo in tal modo alla sovranità di sopravvivere alla perdita del potere effettivo.
 
-Attraverso l’analisi di fonti archivistiche e studi storiografici, documenti coevi e testimonianze successive, distinguendo costantemente tra dato storico e costruzione mitografica, tra fatto e interpretazione, questa indagine non cerca tradizioni segrete né continuità occulte. Fruga nell’*archivio invisibile*: non un deposito nascosto di verità, né l’autorizzazione a trasformare ogni assenza in una prova. Piuttosto, l’insieme delle lacune, delle dispersioni e delle marginalità che condizionano la ricostruzione. Osserva il *processo* attraverso cui quanto è stato sconfitto elabora la propria sopravvivenza e il modo mediante il quale una tradizione *si costituisce e si modifica*, resistendo alla storia.
+Attraverso l'analisi di fonti archivistiche e studi storiografici, documenti coevi e testimonianze successive, distinguendo costantemente tra dato storico e costruzione mitografica, tra fatto e interpretazione, questa indagine non cerca tradizioni segrete né continuità occulte. Fruga nell'*archivio invisibile*: non un deposito nascosto di verità, né l'autorizzazione a trasformare ogni assenza in una prova. Piuttosto, l'insieme delle lacune, delle dispersioni e delle marginalità che condizionano la ricostruzione. Osserva il *processo* attraverso cui quanto è stato sconfitto elabora la propria sopravvivenza e il modo mediante il quale una tradizione *si costituisce e si modifica*, resistendo alla storia.
 
 Se alcuni regni terminano con la perdita del trono, altri si trasformano. Nel caso degli Stuart, la sovranità non si dissolse semplicemente: mutò di statuto. Questo libro ne ricostruisce le metamorfosi.
 
-Claudio Comandini è nato a Frascati nel 1967. Ha pubblicato: *La natura dopo la natura. Montale, la perdita dell’innocenza e la conquista del linguaggio* (saggio, 2001 - dalla tesi di laurea in filosofia Premio Montale 1997), *Un giorno lungo un sogno* (poesia, 2001), *Basso impero* (romanzo, 2006), *Parachuting nonsense!* (cd audio, 2009), *Il primo giorno di lavoro* (racconti, 2011 - curatore), *La notte in cui fu clonato il presidente* (racconti, 2013 - curatore), *I tre pontificati di Benedetto IX* (saggio, 2013), *Aggredior virus. I migliori giorni della nostra vita* (saggio, 2020). Titolare dello spazio culturale indipendente Grand Tour BookWineBar. Materiali e informazioni: grandtour.shop 
+![](images/clipboard-20597079.png){fig-align="center" width="298"}
+
+Claudio Comandini è nato a Frascati nel 1967. Ha pubblicato: *La natura dopo la natura. Montale, la perdita dell’innocenza e la conquista del linguaggio* (saggio, 2001 - dalla tesi di laurea in filosofia Premio Montale 1997), *Un giorno lungo un sogno* (poesia, 2001), *Basso impero* (romanzo, 2006), *Parachuting nonsense!* (cd audio, 2009), *Il primo giorno di lavoro* (racconti, 2011 - curatore), *La notte in cui fu clonato il presidente* (racconti, 2013 - curatore), *I tre pontificati di Benedetto IX* (saggio, 2013), *Aggredior virus. I migliori giorni della nostra vita* (saggio, 2020). Titolare dello spazio culturale indipendente Grand Tour BookWineBar. Materiali e informazioni: grandtour.shop
+
+![](images/clipboard-2684526146.png){fig-align="center" width="355"}
+
+**A BREVE IN VENDITA SU AMAZON - PUBBLICAZIONE COLLEGATA ALLA CAMPAGNA DI RACCOLTA FONDI "UNA NUOVA CASA PER IL GRAND TOUR"**
