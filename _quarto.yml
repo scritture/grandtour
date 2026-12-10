@@ -21,6 +21,10 @@ website:
         href: pagine/musiche.qmd
       - text: Scritture
         href: scritture.qmd
+      - text: TheStuartSapphire
+      - href: pagine/thestuartsapphire.qmd
+      - text: Crowdfunding
+      - href: pagine/crowdfunding.qmd
     right:
       - text: contatti
         href: pagine/contatti.qmd

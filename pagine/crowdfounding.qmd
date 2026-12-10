@@ -5,13 +5,9 @@ citation-location: margin
 footnotes-hover: true
 ---
 
-Campagna di crowdfounding
+## UNA NUOVA SEDE PER IL GRAND TOUR BOOKWINEBAR. PERCHÉ IL VIAGGIO CONTINUI
 
-UNA NUOVA SEDE PER IL GRAND TOUR BOOKWINEBAR. PERCHÉ IL VIAGGIO CONTINUI
-
-## CULTURA · COMUNITÀ · FUTURO
-
-## ![](/images/immagini_bookwinebar/nuove/entrance.jpg)
+![](/images/immagini_bookwinebar/nuove/entrance.jpeg){fig-align="center"}
 
 Ci sono librerie che vendono libri. E librerie che sono anche incontri, idee e relazioni. Il Grand Tour BookWineBar è una di queste. E merita di continuare il suo cammino.
 
@@ -31,9 +27,10 @@ Contribuendo a difendere un luogo e un'idea che appartiene a chi lo ha vissuto e
 
 ## PERCHÉ IL GRAND TOUR MERITA DI CONTINUARE
 
-![](/images/immagini_bookwinebar/nuove/banco.jpg){fig-align="center"}
+![](/images/immagini_bookwinebar/nuove/stasera_si_balla.jpeg){fig-align="center"}
 
-In quasi cinque anni il Grand Tour è stato molto più di una libreria. Nato ispirandosi ai viaggi di formazione della nobiltà europea e dall’incrocio tra libri, tipicità e vintage, si è configurato come laboratorio culturale indipendente. Un punto di riferimento ben oltre i confini della propria città.\
+In quasi cinque anni il Grand Tour è stato molto più di una libreria. Nato ispirandosi ai viaggi di formazione della nobiltà europea e dall’incrocio tra libri, tipicità e vintage, si è configurato come laboratorio culturale indipendente. Un punto di riferimento ben oltre i confini della propria città.
+
 Un presidio di libertà intellettuale. Uno spazio dove idee diverse hanno potuto incontrarsi senza trasformarsi in slogan o disperdersi in polarizzazioni. Dimostrando che la cultura non è fatta di compartimenti separati ma di connessioni viventi.
 
 Il Grand Tour è un centro di ricerca sul territorio; un luogo di produzione culturale originale; un archivio di studi e materiali; un progetto editoriale in divenire; un laboratorio che intreccia libri, musica, antropologia, storia, filosofia, enogastronomia e arti.
@@ -46,7 +43,7 @@ E ricostruire in futuro tutto questo sarebbe infinitamente più difficile che sa
 
 ## UNA RACCOLTA FONDI PER RIPARTIRE
 
-![](/images/immagini_bookwinebar/nuove/sala.jpg){fig-align="center"}
+![](/images/immagini_bookwinebar/nuove/sala.jpeg){fig-align="center"}
 
 I fondi raccolti serviranno non soltanto a superare un'emergenza: ancora di più, saranno utili a trasformare una crisi in una ripartenza. Questi i principali compiti:
 
