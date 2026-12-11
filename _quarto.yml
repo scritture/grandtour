@@ -22,9 +22,9 @@ website:
       - text: Scritture
         href: scritture.qmd
       - text: TheStuartSapphire
-      - href: pagine/thestuartsapphire.qmd
-      - text: Crowdfunding
-      - href: pagine/crowdfunding.qmd
+        href: pagine/thestuartsapphire.qmd
+      - text: Crowdfounding
+        href: pagine/crowdfounding.qmd
     right:
       - text: contatti
         href: pagine/contatti.qmd
