@@ -2,6 +2,8 @@
 title: "Musiche"
 ---
 
+{{< include /pagine/_promozioni.qmd >}}
+
 ![](/images/immagini_bookwinebar/bar/Musici.JPG){fig-align="center"}
 
 *Musiche si propone di promuovere quanto trova spazio negli [Incontri e nelle Serate di Gala](incontri.html) del [BookWineBar](bookwinebar.html) nonché di viaggiare per luoghi, epoche e stili per favorire nuovi incontri e serate di musica, parole, immagini e ancora musica.*

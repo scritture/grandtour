@@ -1,208 +1,130 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
-
+<html lang="it">
+<head>
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.3.340">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-
-
-<title>Grand Tour - Crowdfounding</title>
-<style>
-code{white-space: pre-wrap;}
-span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
-div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
-ul.task-list li input[type="checkbox"] {
-  width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
-  vertical-align: middle;
-}
-</style>
-
-
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-html/quarto.js"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
-<script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 20,
-  "language": {
-    "search-no-results-text": "Nessun risultato",
-    "search-matching-documents-text": "documenti trovati",
-    "search-copy-link-title": "Copiare il link nella ricerca",
-    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
-    "search-more-match-text": "ci sono altri risultati in questo documento",
-    "search-more-matches-text": "ulteriori risultati in questo documento",
-    "search-clear-button-title": "Pulire",
-    "search-detached-cancel-button-title": "Cancellare",
-    "search-submit-button-title": "Inviare"
-  }
-}</script>
-
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="quarto-rust-2.0.54">
+<title>Crowdfounding – Grand Tour</title>
+<link rel="stylesheet" href="../site_libs/bootstrap/bootstrap-icons.css?v=01253947f506e030">
+<link rel="stylesheet" href="../site_libs/quarto/quarto-theme-686506a013902637.css?v=686506a013902637">
 <link rel="stylesheet" href="../styles.css">
+<meta name="quarto:offset" content="../">
+<script id="quarto-search-options" type="application/json">{"bundle":"site_libs/quarto-search/pagefind/","collapse-after":3,"copy-button":false,"federate":[],"keyboard-shortcut":["f","/","s"],"language":{"search-clear-button-title":"Pulire","search-copy-link-title":"Copiare il link nella ricerca","search-detached-cancel-button-title":"Cancellare","search-hide-matches-text":"Nascondere i risultati aggiuntivi","search-label":"Ricerca","search-matching-documents-text":"documenti trovati","search-more-match-text":"ci sono altri risultati in questo documento","search-more-matches-text":"ulteriori risultati in questo documento","search-no-results-text":"Nessun risultato","search-submit-button-title":"Inviare","search-text-placeholder":""},"limit":50,"location":"navbar","panel-placement":"end","show-item-context":false,"type":"overlay"}</script>
+<script src="../site_libs/anchor/anchor.min.js?v=69098e105d990f83"></script>
+<script src="../site_libs/quarto/bootstrap.bundle.min.js?v=d2ea6c1e0cabca20"></script>
+<script src="../site_libs/quarto/clipboard.min.js?v=e17a1d816e13c082"></script>
+<script src="../site_libs/quarto/code-annotations.js?v=fe918768643ef275"></script>
+<script src="../site_libs/quarto/code-copy-init.js?v=1108a52be8f376d5"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js?v=5b80cc4165a661a3"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js?v=58fb56925ca34fed"></script>
+<script src="../site_libs/quarto-toc/quarto-toc.js?v=590c83f48614ec5d"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js?v=cd9db3b7d812139a"></script>
+<script src="../site_libs/quarto-search/quarto-search.js?v=2bdbaa9511c5243a"></script>
+<script src="../site_libs/quarto/tabsets.js?v=8254f92d98558155"></script>
 </head>
-
-<body class="nav-fixed">
-
+<body class="nav-fixed quarto-light">
+<a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Vai al contenuto principale</a>
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-dark ">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container">
-    <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Grand Tour</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Ricerca"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Attiva/disattiva la navigazione" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/bookwinebar.html" rel="" target="">
- <span class="menu-text">BookWineBar</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/catalogo.html" rel="" target="">
- <span class="menu-text">Catalogo</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/incontri.html" rel="" target="">
- <span class="menu-text">Incontri</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/turismo.html" rel="" target="">
- <span class="menu-text">Turismo</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/musiche.html" rel="" target="">
- <span class="menu-text">Musiche</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../scritture.html" rel="" target="">
- <span class="menu-text">Scritture</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/thestuartsapphire.html" rel="" target="">
- <span class="menu-text">TheStuartSapphire</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="../pagine/crowdfounding.html" rel="" target="" aria-current="page">
- <span class="menu-text">Crowdfounding</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/contatti.html" rel="" target="">
- <span class="menu-text">contatti</span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/groups/4880518/" rel="" target=""><i class="bi bi-linkedin" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/tweet_scritture" rel="" target=""><i class="bi bi-twitter" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.facebook.com/search/scritturemagazine" rel="" target=""><i class="bi bi-facebook" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://t.me/grandtourfrascati" rel="" target=""><i class="bi bi-telegram" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:grandtour.frascati@gmail.com" rel="" target=""><i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-</ul>
-            <div class="quarto-navbar-tools">
-</div>
-          </div> <!-- /navcollapse -->
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
-<!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">In questa pagina</h2>
-   
-  <ul>
-  <li><a href="#cultura-comunità-futuro" id="toc-cultura-comunità-futuro" class="nav-link active" data-scroll-target="#cultura-comunità-futuro">CULTURA · COMUNITÀ · FUTURO</a></li>
-  <li><a href="#oggi-il-grand-tour-rischia-di-scomparire" id="toc-oggi-il-grand-tour-rischia-di-scomparire" class="nav-link" data-scroll-target="#oggi-il-grand-tour-rischia-di-scomparire">OGGI IL GRAND TOUR RISCHIA DI SCOMPARIRE</a></li>
-  <li><a href="#perché-il-grand-tour-merita-di-continuare" id="toc-perché-il-grand-tour-merita-di-continuare" class="nav-link" data-scroll-target="#perché-il-grand-tour-merita-di-continuare">PERCHÉ IL GRAND TOUR MERITA DI CONTINUARE</a></li>
-  <li><a href="#una-raccolta-fondi-per-ripartire" id="toc-una-raccolta-fondi-per-ripartire" class="nav-link" data-scroll-target="#una-raccolta-fondi-per-ripartire">UNA RACCOLTA FONDI PER RIPARTIRE</a></li>
-  <li><a href="#come-puoi-partecipare" id="toc-come-puoi-partecipare" class="nav-link" data-scroll-target="#come-puoi-partecipare">COME PUOI PARTECIPARE</a></li>
-  <li><a href="#un-futuro-da-costruire-insieme" id="toc-un-futuro-da-costruire-insieme" class="nav-link" data-scroll-target="#un-futuro-da-costruire-insieme">UN FUTURO DA COSTRUIRE INSIEME</a></li>
-  <li><a href="#aderisci-alla-campagna-crowdfounding-qui" id="toc-aderisci-alla-campagna-crowdfounding-qui" class="nav-link" data-scroll-target="#aderisci-alla-campagna-crowdfounding-qui">ADERISCI ALLA CAMPAGNA CROWDFOUNDING QUI!</a></li>
-  </ul>
-</nav>
+<header id="quarto-header" class="headroom fixed-top">
+<nav class="navbar navbar-expand-lg" aria-label="Sito web">
+  <div class="navbar-container container-fluid">
+    <div class="navbar-brand-container mx-auto"><a class="navbar-brand" href="../"><span class="navbar-title">Grand Tour</span></a></div>
+    <div id="quarto-search" class="" title="Ricerca"></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav me-auto">
+    <li class="nav-item"><a href="bookwinebar.html" class="nav-link"><span class="menu-text">BookWineBar</span></a></li>
+    <li class="nav-item"><a href="catalogo.html" class="nav-link"><span class="menu-text">Catalogo</span></a></li>
+    <li class="nav-item"><a href="incontri.html" class="nav-link"><span class="menu-text">Incontri</span></a></li>
+    <li class="nav-item"><a href="turismo.html" class="nav-link"><span class="menu-text">Turismo</span></a></li>
+    <li class="nav-item"><a href="musiche.html" class="nav-link"><span class="menu-text">Musiche</span></a></li>
+    <li class="nav-item"><a href="../scritture.html" class="nav-link"><span class="menu-text">Scritture</span></a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a href="contatti.html" class="nav-link"><span class="menu-text">contatti</span></a></li>
+    <li class="nav-item"><a href="https://www.linkedin.com/groups/4880518/" class="nav-link"><i class="bi bi-linkedin"></i></a></li>
+    <li class="nav-item"><a href="https://twitter.com/tweet_scritture" class="nav-link"><i class="bi bi-twitter"></i></a></li>
+    <li class="nav-item"><a href="https://www.facebook.com/search/scritturemagazine" class="nav-link"><i class="bi bi-facebook"></i></a></li>
+    <li class="nav-item"><a href="https://t.me/grandtourfrascati" class="nav-link"><i class="bi bi-telegram"></i></a></li>
+    <li class="nav-item"><a href="mailto:grandtour.frascati@gmail.com" class="nav-link" aria-label="Email"><i class="bi bi-envelope"></i></a></li>
+      </ul>
     </div>
-<!-- main -->
-<main class="content" id="quarto-document-content">
+  </div>
+</nav>
+</header>
+
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+<nav id="TOC" role="doc-toc" class="toc-active" aria-labelledby="toc-title">
+<h2 id="toc-title">In questa pagina</h2>
+<ul>
+<li>
+<a href="#cultura-comunità-futuro" class="nav-link active" data-scroll-target="#cultura-comunità-futuro">
+CULTURA · COMUNITÀ · FUTURO
+</a>
+</li>
+<li>
+<a href="#oggi-il-grand-tour-rischia-di-scomparire" class="nav-link" data-scroll-target="#oggi-il-grand-tour-rischia-di-scomparire">
+OGGI IL GRAND TOUR RISCHIA DI SCOMPARIRE
+</a>
+</li>
+<li>
+<a href="#perché-il-grand-tour-merita-di-continuare" class="nav-link" data-scroll-target="#perché-il-grand-tour-merita-di-continuare">
+PERCHÉ IL GRAND TOUR MERITA DI CONTINUARE
+</a>
+</li>
+<li>
+<a href="#una-raccolta-fondi-per-ripartire" class="nav-link" data-scroll-target="#una-raccolta-fondi-per-ripartire">
+UNA RACCOLTA FONDI PER RIPARTIRE
+</a>
+</li>
+<li>
+<a href="#come-puoi-partecipare" class="nav-link" data-scroll-target="#come-puoi-partecipare">
+COME PUOI PARTECIPARE
+</a>
+</li>
+<li>
+<a href="#un-futuro-da-costruire-insieme" class="nav-link" data-scroll-target="#un-futuro-da-costruire-insieme">
+UN FUTURO DA COSTRUIRE INSIEME
+</a>
+</li>
+<li>
+<a href="#aderisci-alla-campagna-crowdfounding-qui" class="nav-link" data-scroll-target="#aderisci-alla-campagna-crowdfounding-qui">
+ADERISCI ALLA CAMPAGNA CROWDFOUNDING QUI!
+</a>
+</li>
+</ul>
+</nav>
+</div>
+
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Crowdfounding</h1>
 </div>
-
-
-
 <div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
+</div>
 
 </header>
+
 
 <p><strong>UNA NUOVA SEDE PER IL GRAND TOUR BOOKWINEBAR. PERCHÉ IL VIAGGIO CONTINUI</strong></p>
 <p><a href="https://www.produzionidalbasso.com/project/una-nuova-sede-per-il-grand-tour-bookwinebar-perche-il-viaggio-continui/">CLICCA QUI PER DONARE!</a></p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/immagini_bookwinebar/nuove/entrance.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="../images/immagini_bookwinebar/nuove/entrance.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
-<section id="cultura-comunità-futuro" class="level2">
+<section id="cultura-comunità-futuro" class="section level2">
 <h2 class="anchored" data-anchor-id="cultura-comunità-futuro">CULTURA · COMUNITÀ · FUTURO</h2>
 <p>Ci sono librerie che vendono libri. E ce ne sono altre che sono luoghi incontro, di idee e di relazioni. Il Grand Tour BookWineBar è una di queste. È uno spazio culturale indipendente, nel cuore di Frascati, dove i libri convivono con la gastronomia, la filosofia con la musica, la ricerca con la convivialità. Si entra per acquistare un libro e ci si ritrova a discutere di letteratura, arte, storia, filosofia e del mondo che cambia, davanti a un calice di vino o a una tisana.</p>
 <p>In quasi cinque anni è diventato un punto di riferimento per lettori, studiosi, artisti, musicisti, studenti e cittadini. Ha ospitato incontri e reading, presentazioni e concerti, laboratori e degustazioni, mettendo in relazione esperienze e interessi diversi e contribuendo a costruire qualcosa che oggi è sempre più raro: una comunità.</p>
 <p>La sua attività continua anche oltre le mura del locale, attraverso un sito ricco di articoli, approfondimenti e materiali originali che testimoniano un lavoro culturale quotidiano, attraverso la presenza sui social. Ma il cuore del Grand Tour non è digitale: è fatto di incontri e relazioni reali, di migliaia di persone che lo hanno attraversato, vi hanno trovato qualcosa di interessante e continuano a riconoscersi in questo luogo.</p>
 </section>
-<section id="oggi-il-grand-tour-rischia-di-scomparire" class="level2">
+<section id="oggi-il-grand-tour-rischia-di-scomparire" class="section level2">
 <h2 class="anchored" data-anchor-id="oggi-il-grand-tour-rischia-di-scomparire">OGGI IL GRAND TOUR RISCHIA DI SCOMPARIRE</h2>
 <p>A breve dovremo lasciare la sede che ha ospitato il Grand Tour fino a oggi. Lo sfratto ci obbliga a una sfida difficile e urgente: trovare una nuova casa, affrontare i costi del trasferimento e garantire la continuità delle attività senza interrompere un percorso costruito con anni di lavoro, passione e fiducia.</p>
 <p>Non sappiamo aancora dove troverà casa il Grand Tour. Sappiamo però che la nuova sede dovrà conservare e sviluppare ciò che ha caratterizzato la sua esperienza: luogo capace di accogliere persone, idee e cultura, dove la lettura, la ricerca, la musica, la gastronomia e la convivialità possano continuare a incontrarsi.</p>
@@ -210,11 +132,11 @@ ul.task-list li input[type="checkbox"] {
 <p>Per questo nasce la campagna <strong>Una nuova sede per il Grand Tour BookWineBar</strong>.</p>
 <p>Non chiediamo semplicemente un aiuto economico. Chiediamo di partecipare alla prossima tappa di un progetto che ha già una storia, ma che ha ancora molto da realizzare. Chiediamo di contribuire a difendere un luogo e un’idea che appartengono a chi li ha vissuti e a chi ancora potrà viverli.</p>
 </section>
-<section id="perché-il-grand-tour-merita-di-continuare" class="level2">
+<section id="perché-il-grand-tour-merita-di-continuare" class="section level2">
 <h2 class="anchored" data-anchor-id="perché-il-grand-tour-merita-di-continuare">PERCHÉ IL GRAND TOUR MERITA DI CONTINUARE</h2>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/immagini_bookwinebar/nuove/stasera_si_balla.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="../images/immagini_bookwinebar/nuove/stasera_si_balla.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>In questi anni il Grand Tour è stato molto più di una libreria. È nato ispirandosi ai viaggi di formazione della nobiltà europea e dall’incontro tra libri, prodotti tipici e vintage, si è configurato in un laboratorio culturale indipendente, capace di andare ben oltre i confini della propria città.</p>
@@ -222,39 +144,35 @@ ul.task-list li input[type="checkbox"] {
 <p>Il Grand Tour è un luogo di produzione culturale originale, un centro di ricerca sul territorio, un archivio di studi e materiali, un progetto editoriale in divenire. È un laboratorio in cui si intrecciano scrittura, musica, antropologia, storia, filosofia, enogastronomia e arti.</p>
 <p>In un tempo in cui gli spazi culturali indipendenti scompaiono uno dopo l’altro e il tempo dedicato al pensiero sembra restringersi sempre di più, il Grand Tour è un luogo che ha tenuto le porte aperte, offrendo occasioni di conoscenza, confronto e socialità.</p>
 <p>Se questo luogo scompare, non chiude soltanto un’attività commerciale. Scompare un patrimonio costruito giorno dopo giorno: un insieme di relazioni, competenze, esperienze e progetti. Si perde un modo diverso di immaginare la vita culturale e la socialità, senza rinunciare al piacere di stare insieme e divertirsi.</p>
-<p>Ricostruire in futuro tutto questo sarebbe infinitamente più difficile che permettergli di continuare adesso.<br>
-</p>
+<p>Ricostruire in futuro tutto questo sarebbe infinitamente più difficile che permettergli di continuare adesso.\</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/immagini_bookwinebar/nuove/sala.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="../images/immagini_bookwinebar/nuove/sala.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 </section>
-<section id="una-raccolta-fondi-per-ripartire" class="level2">
+<section id="una-raccolta-fondi-per-ripartire" class="section level2">
 <h2 class="anchored" data-anchor-id="una-raccolta-fondi-per-ripartire">UNA RACCOLTA FONDI PER RIPARTIRE</h2>
 <p>L’obiettivo della campagna è raccogliere 40.000 euro. Non soltanto per superare l’emergenza del trasferimento, ma per trasformare questa crisi in una concreta occasione di ripartenza.</p>
 <p>I fondi raccolti serviranno a:</p>
-<p>• affrontare le spese urgenti legate al rilascio della sede attuale e al trasferimento;<br>
-• garantire la continuità delle attività durante questa fase delicata;<br>
-• individuare, predisporre e avviare una nuova sede per il Grand Tour;<br>
-• sviluppare il progetto culturale e organizzativo, anche attraverso una nuova struttura associativa di gestione; • avviare Grand Tour Edizioni con la pubblicazione del nostro primo libro, <a href="https://grandtour.shop/pagine/thestuartsapphire.html"><em>The Stuart Sapphire. MEtamorfosi della sovranità estetica</em></a>, di Claudio Comandini.</p>
+<p>• affrontare le spese urgenti legate al rilascio della sede attuale e al trasferimento;<br />• garantire la continuità delle attività durante questa fase delicata;<br />• individuare, predisporre e avviare una nuova sede per il Grand Tour;<br />• sviluppare il progetto culturale e organizzativo, anche attraverso una nuova struttura associativa di gestione; • avviare Grand Tour Edizioni con la pubblicazione del nostro primo libro, <a href="https://grandtour.shop/pagine/thestuartsapphire.html"><em>The Stuart Sapphire. MEtamorfosi della sovranità estetica</em></a>, di Claudio Comandini.</p>
 <p>Quest’ultimo progetto rappresenta un passaggio importante: il Grand Tour non vuole soltanto trovare una nuova sede, ma rafforzare la propria capacità di produrre cultura, ricerca ed editoria, affiancando agli incontri e alle attività del BookWineBar la pubblicazione di libri e la realizzazione di nuove iniziative.</p>
 <p>La campagna è impostata con la formula Raccogli tutto: le somme effettivamente raccolte resteranno a disposizione del progetto anche nel caso in cui non venga raggiunto l’obiettivo di 40.000 euro. Naturalmente, la possibilità di realizzare le diverse attività dipenderà dall’entità dei contributi ricevuti e dalle priorità da affrontare.</p>
 <p>Daremo conto dell’utilizzo delle risorse e dell’avanzamento del progetto attraverso aggiornamenti dedicati.</p>
 </section>
-<section id="come-puoi-partecipare" class="level2">
+<section id="come-puoi-partecipare" class="section level2">
 <h2 class="anchored" data-anchor-id="come-puoi-partecipare">COME PUOI PARTECIPARE</h2>
 <p>Puoi contribuire con una donazione, scegliendo una delle ricompense previste dalla campagna oppure effettuando un contributo libero.</p>
 <p>Le ricompense sono pensate come segni di riconoscenza e di appartenenza: dal segnalibro commemorativo al primo libro di Grand Tour Edizioni, dalla futura Grand Tour Card alla partecipazione agli eventi della nuova sede. Per chi desidera impegnarsi maggiormente, ci sarà anche la possibilità di partecipare più direttamente alla progettazione della prossima fase del Grand Tour.</p>
 <p>Puoi inoltre aiutarci condividendo la campagna, facendola conoscere ad amici, conoscenti, autori, artisti, editori e a tutte le persone che potrebbero riconoscersi nel nostro progetto.</p>
 <p>Puoi inoltre aiutarci condividendo la campagna, facendola conoscere ad amici, conoscenti, autori, artisti, editori e a tutte le persone che potrebbero riconoscersi nel nostro progetto.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../images/immagini_bookwinebar/iniziative/filosofia2.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="../images/immagini_bookwinebar/iniziative/filosofia2.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 </section>
-<section id="un-futuro-da-costruire-insieme" class="level2">
+<section id="un-futuro-da-costruire-insieme" class="section level2">
 <h2 class="anchored" data-anchor-id="un-futuro-da-costruire-insieme">UN FUTURO DA COSTRUIRE INSIEME</h2>
 <p>Ogni libreria indipendente è fragile. Eppure ha il potere di tenere insieme un mondo e, in qualche modo, contribuire a salvarlo. Ogni spazio culturale vive grazie a una comunità che lo riconosce come necessario. Oggi chiediamo a questa comunità di farsi presente e di agire per salvare il Grand Tour. Anche chi non è mai entrato nel BookWineBar può farne parte.</p>
 <p>Se il Grand Tour ti ha regalato un libro inatteso, una conversazione che ricordi ancora, una serata di musica, l’abito o l’oggetto che cercavi, una degustazione di prodotti tipici, un tè con biscotti, un’amicizia, un incontro importante o semplicemente un luogo in cui ti sei sentito a casa, questo è il momento di esserci.</p>
@@ -263,272 +181,41 @@ ul.task-list li input[type="checkbox"] {
 <p>Oggi il Grand Tour cerca una nuova casa. Non sappiamo ancora quale sarà, ma sappiamo che vogliamo continuare il viaggio.</p>
 <p><strong>Con il tuo aiuto possiamo farlo.</strong></p>
 <p><strong>Aiutaci a scrivere il prossimo capitolo del Grand Tour.</strong></p>
-<p><br>
-</p>
+<p>\</p>
 </section>
-<section id="aderisci-alla-campagna-crowdfounding-qui" class="level2">
+<section id="aderisci-alla-campagna-crowdfounding-qui" class="section level2">
 <h2 class="anchored" data-anchor-id="aderisci-alla-campagna-crowdfounding-qui">ADERISCI ALLA CAMPAGNA CROWDFOUNDING <a href="https://www.produzionidalbasso.com/project/una-nuova-sede-per-il-grand-tour-bookwinebar-perche-il-viaggio-continui/">QUI!</a></h2>
-
-
 </section>
 
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
+</main>
+</div>
+<!-- quarto-anchor-sections -->
+<script>
 window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
-    }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
-      }
-    }
-    return false;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button', {
-    text: function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
-        }
-      }
-      return codeEl.innerText;
-    }
-  });
-  clipboard.on('success', function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copiato!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copiato!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  });
-  function tippyHover(el, contentFn) {
-    const config = {
-      allowHTML: true,
-      content: contentFn,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start'
-    };
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      return note.innerHTML;
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
-            const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
-            }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
-            }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
-          }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
-        };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
-          }
-          popup.appendChild(citeDiv);
-        });
-        return popup.innerHTML;
-      });
-    }
-  }
+const anchorJS = new window.AnchorJS();
+anchorJS.options = {
+placement: 'right',
+icon: '\ue9cb'
+};
+anchorJS.add('.anchored');
 });
 </script>
-</div> <!-- /content -->
 <footer class="footer">
-  <div class="nav-footer">
+  <div class="container-fluid">
+    <div class="nav-footer">
     <div class="nav-footer-left">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a>
-  </li>  
-</ul>
-    </div>   
-    <div class="nav-footer-center">
-      &nbsp;
+        <li class="nav-item"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" class="nav-link">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a></li>
+      </ul>
     </div>
+    <div class="nav-footer-center"></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item">
- ISSN 2499-6610
-  </li>  
-</ul>
+        <li class="nav-item">ISSN 2499-6610</li>
+      </ul>
+    </div>
     </div>
   </div>
 </footer>
-
-
-
-</body></html>
+</body>
+</html>

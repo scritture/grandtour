@@ -1,0 +1,22 @@
+:::::::: grid
+::: {.g-col-12 .g-col-md-3}
+:::
+
+::: {.g-col-12 .g-col-md-2}
+[Libro in arrivo](/pagine/thestuartsapphire.qmd)
+
+![](/images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png)
+:::
+
+::: {.g-col-12 .g-col-md-2}
+:::
+
+::: {.g-col-12 .g-col-md-2}
+[Raccolta fondi](/pagine/crowdfounding.qmd)
+
+![](/images/immagini_bookwinebar/libreria/angolodxbig.jpeg)
+:::
+
+::: {.g-col-12 .g-col-md-3}
+:::
+::::::::

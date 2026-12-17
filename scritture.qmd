@@ -11,6 +11,8 @@ page-layout: full
 title-block-banner: false
 ---
 
+{{< include /pagine/_promozioni.qmd >}}
+
 :::: grid
 ::: g-col-12
 ![](/images/logo/logo_scritture/preparatori/esteso/scritture_logo.jpg){fig-align="center"}

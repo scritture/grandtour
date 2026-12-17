@@ -1,212 +1,126 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
-
+<html lang="it">
+<head>
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.3.340">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-
-
-<title>Grand Tour - TheStuartSapphire</title>
-<style>
-code{white-space: pre-wrap;}
-span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
-div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
-ul.task-list li input[type="checkbox"] {
-  width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
-  vertical-align: middle;
-}
-</style>
-
-
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-html/quarto.js"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
-<script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 20,
-  "language": {
-    "search-no-results-text": "Nessun risultato",
-    "search-matching-documents-text": "documenti trovati",
-    "search-copy-link-title": "Copiare il link nella ricerca",
-    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
-    "search-more-match-text": "ci sono altri risultati in questo documento",
-    "search-more-matches-text": "ulteriori risultati in questo documento",
-    "search-clear-button-title": "Pulire",
-    "search-detached-cancel-button-title": "Cancellare",
-    "search-submit-button-title": "Inviare"
-  }
-}</script>
-
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="quarto-rust-2.0.54">
+<title>TheStuartSapphire – Grand Tour</title>
+<link rel="stylesheet" href="../site_libs/bootstrap/bootstrap-icons.css?v=01253947f506e030">
+<link rel="stylesheet" href="../site_libs/quarto/quarto-theme-686506a013902637.css?v=686506a013902637">
 <link rel="stylesheet" href="../styles.css">
+<meta name="quarto:offset" content="../">
+<script id="quarto-search-options" type="application/json">{"bundle":"site_libs/quarto-search/pagefind/","collapse-after":3,"copy-button":false,"federate":[],"keyboard-shortcut":["f","/","s"],"language":{"search-clear-button-title":"Pulire","search-copy-link-title":"Copiare il link nella ricerca","search-detached-cancel-button-title":"Cancellare","search-hide-matches-text":"Nascondere i risultati aggiuntivi","search-label":"Ricerca","search-matching-documents-text":"documenti trovati","search-more-match-text":"ci sono altri risultati in questo documento","search-more-matches-text":"ulteriori risultati in questo documento","search-no-results-text":"Nessun risultato","search-submit-button-title":"Inviare","search-text-placeholder":""},"limit":50,"location":"navbar","panel-placement":"end","show-item-context":false,"type":"overlay"}</script>
+<script src="../site_libs/anchor/anchor.min.js?v=69098e105d990f83"></script>
+<script src="../site_libs/quarto/bootstrap.bundle.min.js?v=d2ea6c1e0cabca20"></script>
+<script src="../site_libs/quarto/clipboard.min.js?v=e17a1d816e13c082"></script>
+<script src="../site_libs/quarto/code-annotations.js?v=fe918768643ef275"></script>
+<script src="../site_libs/quarto/code-copy-init.js?v=1108a52be8f376d5"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js?v=5b80cc4165a661a3"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js?v=58fb56925ca34fed"></script>
+<script src="../site_libs/quarto-toc/quarto-toc.js?v=590c83f48614ec5d"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js?v=cd9db3b7d812139a"></script>
+<script src="../site_libs/quarto-search/quarto-search.js?v=2bdbaa9511c5243a"></script>
+<script src="../site_libs/quarto/tabsets.js?v=8254f92d98558155"></script>
 </head>
-
-<body class="nav-fixed">
-
+<body class="nav-fixed quarto-light">
+<a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Vai al contenuto principale</a>
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-dark ">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container">
-    <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Grand Tour</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Ricerca"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Attiva/disattiva la navigazione" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/bookwinebar.html" rel="" target="">
- <span class="menu-text">BookWineBar</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/catalogo.html" rel="" target="">
- <span class="menu-text">Catalogo</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/incontri.html" rel="" target="">
- <span class="menu-text">Incontri</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/turismo.html" rel="" target="">
- <span class="menu-text">Turismo</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/musiche.html" rel="" target="">
- <span class="menu-text">Musiche</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../scritture.html" rel="" target="">
- <span class="menu-text">Scritture</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="../pagine/thestuartsapphire.html" rel="" target="" aria-current="page">
- <span class="menu-text">TheStuartSapphire</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/crowdfounding.html" rel="" target="">
- <span class="menu-text">Crowdfounding</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../pagine/contatti.html" rel="" target="">
- <span class="menu-text">contatti</span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/groups/4880518/" rel="" target=""><i class="bi bi-linkedin" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/tweet_scritture" rel="" target=""><i class="bi bi-twitter" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.facebook.com/search/scritturemagazine" rel="" target=""><i class="bi bi-facebook" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://t.me/grandtourfrascati" rel="" target=""><i class="bi bi-telegram" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:grandtour.frascati@gmail.com" rel="" target=""><i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-</ul>
-            <div class="quarto-navbar-tools">
-</div>
-          </div> <!-- /navcollapse -->
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
-<!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">In questa pagina</h2>
-   
-  <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section"><img src="../images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png" class="img-fluid" data-fig-align="center"></a></li>
-  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1"><img src="../images/stuartsapphire/THE_STUART_SAPPHIRE_quarta_v7.png" class="img-fluid"></a></li>
-  <li><a href="#esordio-come-sopravvivere-alla-sconfitta" id="toc-esordio-come-sopravvivere-alla-sconfitta" class="nav-link" data-scroll-target="#esordio-come-sopravvivere-alla-sconfitta">Esordio: come sopravvivere alla sconfitta</a></li>
-  <li><a href="#indice" id="toc-indice" class="nav-link" data-scroll-target="#indice">INDICE</a></li>
-  <li><a href="#bibliografia-ragionata-unificata-in-ordine-logico-narrativo" id="toc-bibliografia-ragionata-unificata-in-ordine-logico-narrativo" class="nav-link" data-scroll-target="#bibliografia-ragionata-unificata-in-ordine-logico-narrativo">BIBLIOGRAFIA RAGIONATA UNIFICATA (in ordine logico-narrativo)</a></li>
-  </ul>
-</nav>
+<header id="quarto-header" class="headroom fixed-top">
+<nav class="navbar navbar-expand-lg" aria-label="Sito web">
+  <div class="navbar-container container-fluid">
+    <div class="navbar-brand-container mx-auto"><a class="navbar-brand" href="../"><span class="navbar-title">Grand Tour</span></a></div>
+    <div id="quarto-search" class="" title="Ricerca"></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav me-auto">
+    <li class="nav-item"><a href="bookwinebar.html" class="nav-link"><span class="menu-text">BookWineBar</span></a></li>
+    <li class="nav-item"><a href="catalogo.html" class="nav-link"><span class="menu-text">Catalogo</span></a></li>
+    <li class="nav-item"><a href="incontri.html" class="nav-link"><span class="menu-text">Incontri</span></a></li>
+    <li class="nav-item"><a href="turismo.html" class="nav-link"><span class="menu-text">Turismo</span></a></li>
+    <li class="nav-item"><a href="musiche.html" class="nav-link"><span class="menu-text">Musiche</span></a></li>
+    <li class="nav-item"><a href="../scritture.html" class="nav-link"><span class="menu-text">Scritture</span></a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a href="contatti.html" class="nav-link"><span class="menu-text">contatti</span></a></li>
+    <li class="nav-item"><a href="https://www.linkedin.com/groups/4880518/" class="nav-link"><i class="bi bi-linkedin"></i></a></li>
+    <li class="nav-item"><a href="https://twitter.com/tweet_scritture" class="nav-link"><i class="bi bi-twitter"></i></a></li>
+    <li class="nav-item"><a href="https://www.facebook.com/search/scritturemagazine" class="nav-link"><i class="bi bi-facebook"></i></a></li>
+    <li class="nav-item"><a href="https://t.me/grandtourfrascati" class="nav-link"><i class="bi bi-telegram"></i></a></li>
+    <li class="nav-item"><a href="mailto:grandtour.frascati@gmail.com" class="nav-link" aria-label="Email"><i class="bi bi-envelope"></i></a></li>
+      </ul>
     </div>
-<!-- main -->
-<main class="content" id="quarto-document-content">
+  </div>
+</nav>
+</header>
+
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+<nav id="TOC" role="doc-toc" class="toc-active" aria-labelledby="toc-title">
+<h2 id="toc-title">In questa pagina</h2>
+<ul>
+<li>
+<a href="#section" class="nav-link active" data-scroll-target="#section">
+<img src="/images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png" alt="" data-fig-align="center" />
+</a>
+</li>
+<li>
+<a href="#section-1" class="nav-link" data-scroll-target="#section-1">
+<img src="/images/stuartsapphire/THE_STUART_SAPPHIRE_quarta_v7.png" alt="" />
+</a>
+</li>
+<li>
+<a href="#esordio-come-sopravvivere-alla-sconfitta" class="nav-link" data-scroll-target="#esordio-come-sopravvivere-alla-sconfitta">
+Esordio: come sopravvivere alla sconfitta
+</a>
+</li>
+<li>
+<a href="#indice" class="nav-link" data-scroll-target="#indice">
+INDICE
+</a>
+</li>
+<li>
+<a href="#bibliografia-ragionata-unificata-in-ordine-logico-narrativo" class="nav-link" data-scroll-target="#bibliografia-ragionata-unificata-in-ordine-logico-narrativo">
+BIBLIOGRAFIA RAGIONATA UNIFICATA (in ordine logico-narrativo)
+</a>
+</li>
+</ul>
+</nav>
+</div>
+
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">TheStuartSapphire</h1>
 </div>
-
-
-
 <div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
+</div>
 
 </header>
 
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"><img src="../images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png" class="img-fluid" data-fig-align="center"></h2>
+
+<section id="section" class="section level2">
+<h2 class="anchored" data-anchor-id="section"><img src="../images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png" alt="" class="img-fluid" data-fig-align="center" /></h2>
 </section>
-<section id="section-1" class="level2">
-<h2 class="anchored" data-anchor-id="section-1"><img src="../images/stuartsapphire/THE_STUART_SAPPHIRE_quarta_v7.png" class="img-fluid"></h2>
+<section id="section-1" class="section level2">
+<h2 class="anchored" data-anchor-id="section-1"><img src="../images/stuartsapphire/THE_STUART_SAPPHIRE_quarta_v7.png" alt="" class="img-fluid" /></h2>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/clipboard-20597079.png" class="img-fluid figure-img" width="298"></p>
+<figure>
+<p><img src="images/clipboard-20597079.png" alt="" class="img-fluid" width="298" /></p>
 </figure>
 </div>
 <p><em>Un gioiello, una dinastia in esilio, un regno perduto. Carte, miti e riti tra Londra e la Scozia, Roma e Castelli. Il racconto dell’enigmatica persistenza del potere.</em></p>
-<p>“Incentrata su una dimensione sacrificale ed eccedente, la sovranità non governa soltanto, né può limitarsi ad amministrare: essa deve apparire, esporsi, consumarsi in una sovrapproduzione di immagini di sé. E così, anche se la monarchia cade, la regalità persiste: il potere si spegne, eppure la <em>forma</em> rimane attiva e continua a diffondersi. Ed è tale persistenza, non riducibile né al diritto né al consenso, che definisce quanto qui chiamiamo <em>sovranità estetica</em>: una sovranità che, anche quando non governa, <em>significa,</em> e proprio per questo entra in tensione permanente con l’ordine democratico, che non può né assorbirla completamente né eliminarla del tutto.” (p.&nbsp;94)</p>
-<p>“Lo zaffiro è la cristallizzazione della sovranità estetica.” (p.&nbsp;219)</p>
+<p>“Incentrata su una dimensione sacrificale ed eccedente, la sovranità non governa soltanto, né può limitarsi ad amministrare: essa deve apparire, esporsi, consumarsi in una sovrapproduzione di immagini di sé. E così, anche se la monarchia cade, la regalità persiste: il potere si spegne, eppure la <em>forma</em> rimane attiva e continua a diffondersi. Ed è tale persistenza, non riducibile né al diritto né al consenso, che definisce quanto qui chiamiamo <em>sovranità estetica</em>: una sovranità che, anche quando non governa, <em>significa,</em> e proprio per questo entra in tensione permanente con l’ordine democratico, che non può né assorbirla completamente né eliminarla del tutto.” (p. 94)</p>
+<p>“Lo zaffiro è la cristallizzazione della sovranità estetica.” (p. 219)</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/clipboard-20597079.png" class="img-fluid figure-img" width="298"></p>
+<figure>
+<p><img src="images/clipboard-20597079.png" alt="" class="img-fluid" width="298" /></p>
 </figure>
 </div>
 </section>
-<section id="esordio-come-sopravvivere-alla-sconfitta" class="level2">
+<section id="esordio-come-sopravvivere-alla-sconfitta" class="section level2">
 <h2 class="anchored" data-anchor-id="esordio-come-sopravvivere-alla-sconfitta">Esordio: come sopravvivere alla sconfitta</h2>
 <p>Frascati, 1788. Nella penombra della Cattedrale di San Pietro, il Cardinale Duca di York solleva mitra vescovile. Al centro, tra oro e smalto, lo zaffiro degli antenati: una pietra che ha attraversato incoronazioni e decapitazioni, guerre civili ed esili. Dopo la morte del fratello Carlo Edoardo, ultimo Pretendente ad aver tentato la via delle armi, quel gesto gli spetta.</p>
 <p>Non è un ornamento. Per chi lo porta, è un frammento di sovranità, incarnatosi nella materia con il decadere dell’esercizio del potere. Il gioiello ha accompagnato i re per secoli. Indossarlo ora assume un significato nuovo.</p>
@@ -223,15 +137,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Attraverso l’analisi di fonti archivistiche e studi storiografici, documenti coevi e testimonianze successive, distinguendo costantemente tra dato storico e costruzione mitografica, tra fatto e interpretazione, questa indagine non cerca tradizioni segrete né continuità occulte. Fruga nell’<em>archivio invisibile</em>: non un deposito nascosto di verità, né l’autorizzazione a trasformare ogni assenza in una prova. Piuttosto, l’insieme delle lacune, delle dispersioni e delle marginalità che condizionano la ricostruzione. Osserva il <em>processo</em> attraverso cui quanto è stato sconfitto elabora la propria sopravvivenza e il modo mediante il quale una tradizione <em>si costituisce e si modifica</em>, resistendo alla storia.</p>
 <p>Se alcuni regni terminano con la perdita del trono, altri si trasformano. Nel caso degli Stuart, la sovranità non si dissolse semplicemente: mutò di statuto. Questo libro ne ricostruisce le metamorfosi.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/clipboard-20597079.png" class="img-fluid figure-img" width="298"></p>
+<figure>
+<p><img src="images/clipboard-20597079.png" alt="" class="img-fluid" width="298" /></p>
 </figure>
 </div>
 </section>
-<section id="indice" class="level2">
+<section id="indice" class="section level2">
 <h2 class="anchored" data-anchor-id="indice">INDICE</h2>
-<p>Esordio: come sopravvivere alla sconfitta<br>
-</p>
+<p>Esordio: come sopravvivere alla sconfitta\</p>
 <p>I. FONDAZIONE</p>
 <ol type="1">
 <li>La pietra del cielo e la singolarità</li>
@@ -256,8 +169,7 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 <p>4.1 <em>Le Scritture, il tempo e la frattura dell’ordine</em></p>
 <p>4.2 <em>Sopravvivere al regicidio</em></p>
-<p>4.3 <em>Al di là della simbolica del potere</em><br>
-</p>
+<p>4.3 <em>Al di là della simbolica del potere</em>\</p>
 <p>II. CRISI</p>
 <ol start="5" type="1">
 <li>Fenomenologia della regalità sacra</li>
@@ -332,12 +244,9 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 <p>16.1 <em>Rivoluzione e dispersione</em></p>
 <p>16.2 <em>La ricomposizione incompleta</em></p>
-<p>16.3 <em>La restituzione simbolica</em><br>
-</p>
-<p>Commiato: la custodia del regno<br>
-</p>
-<p><br>
-APPENDICE: CRITICA DELLA RAGION SOVRANA</p>
+<p>16.3 <em>La restituzione simbolica</em>\</p>
+<p>Commiato: la custodia del regno\</p>
+<p><br />APPENDICE: CRITICA DELLA RAGION SOVRANA</p>
 <p>A. Grammatica</p>
 <p>A.1 Politica acheropita</p>
 <p>A.2 Sovranità estetica</p>
@@ -348,296 +257,73 @@ APPENDICE: CRITICA DELLA RAGION SOVRANA</p>
 <p>B.3 Spettro</p>
 <p>C. Portata, limiti e persistenze</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/clipboard-20597079.png" class="img-fluid figure-img" width="298"></p>
+<figure>
+<p><img src="images/clipboard-20597079.png" alt="" class="img-fluid" width="298" /></p>
 </figure>
 </div>
 </section>
-<section id="bibliografia-ragionata-unificata-in-ordine-logico-narrativo" class="level2">
+<section id="bibliografia-ragionata-unificata-in-ordine-logico-narrativo" class="section level2">
 <h2 class="anchored" data-anchor-id="bibliografia-ragionata-unificata-in-ordine-logico-narrativo">BIBLIOGRAFIA RAGIONATA UNIFICATA (in ordine logico-narrativo)</h2>
 <ol type="1">
-<li><p>FONTI PRIMARIE EDITE E DI ARCHIVIO: 1.1 Archivi dinastici e diplomatici Stuart, del Regno di Scozia e di Gran Bretagna 1.2 Territorio tuscolano 1.3 Fonti ecclesiastiche e giacobite romane</p></li>
-<li><p>FONTI MATERIALI: 2.1 I gioielli della Corona 2.2 Araldica 2.3 Globi eucaristici 2.4 Numismatica 2.5 Lapidi e inscrizioni 2.6 Donazioni e beni ecclesiastici 2.7 Ritrattistica e pittura</p></li>
-<li><p>STORIOGRAFIA: 3.1 Scozia e Inghilterra 3.2 Contesto generale 3.3 Esilio Stuart e movimento giacobita 3.4 Roma e papato 3.5 Biografie 3.6 Storia letteraria, artistica e musicale</p></li>
-<li><p>RIFERIMENTI: 4.1 Opere filosofiche 4.2 Opere letterarie 4.3 Risorse audio</p></li>
-<li><p>FONTI ECCENTRICHE: 5.1 Pietre, santi, unicorni, demoni, eretici, calendari, stelle, sfere e maschere 5.2 Templari e massoneria: documenti e leggenda 5.3 Saint-Germain: vita e immortalità 5.4 Sindone: culto e controversie 5.5 Dinastie ipotetiche e allargate</p></li>
-<li><p>FILMOGRAFIA: 6.1 Dinastia Stuart 6.2 Rivolte giacobite 6.3 Televisione e serialità storica</p></li>
-<li><p>SITOGRAFIA</p></li>
+<li><p>FONTI PRIMARIE EDITE E DI ARCHIVIO: 1.1 Archivi dinastici e diplomatici Stuart, del Regno di Scozia e di Gran Bretagna 1.2 Territorio tuscolano 1.3 Fonti ecclesiastiche e giacobite romane</p>
+</li>
+<li><p>FONTI MATERIALI: 2.1 I gioielli della Corona 2.2 Araldica 2.3 Globi eucaristici 2.4 Numismatica 2.5 Lapidi e inscrizioni 2.6 Donazioni e beni ecclesiastici 2.7 Ritrattistica e pittura</p>
+</li>
+<li><p>STORIOGRAFIA: 3.1 Scozia e Inghilterra 3.2 Contesto generale 3.3 Esilio Stuart e movimento giacobita 3.4 Roma e papato 3.5 Biografie 3.6 Storia letteraria, artistica e musicale</p>
+</li>
+<li><p>RIFERIMENTI: 4.1 Opere filosofiche 4.2 Opere letterarie 4.3 Risorse audio</p>
+</li>
+<li><p>FONTI ECCENTRICHE: 5.1 Pietre, santi, unicorni, demoni, eretici, calendari, stelle, sfere e maschere 5.2 Templari e massoneria: documenti e leggenda 5.3 Saint-Germain: vita e immortalità 5.4 Sindone: culto e controversie 5.5 Dinastie ipotetiche e allargate</p>
+</li>
+<li><p>FILMOGRAFIA: 6.1 Dinastia Stuart 6.2 Rivolte giacobite 6.3 Televisione e serialità storica</p>
+</li>
+<li><p>SITOGRAFIA</p>
+</li>
 </ol>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/clipboard-20597079.png" class="img-fluid figure-img" width="298"></p>
+<figure>
+<p><img src="images/clipboard-20597079.png" alt="" class="img-fluid" width="298" /></p>
 </figure>
 </div>
 <p>Claudio Comandini è nato a Frascati nel 1967. Ha pubblicato: <em>La natura dopo la natura. Montale, la perdita dell’innocenza e la conquista del linguaggio</em> (saggio, 2001 - dalla tesi di laurea in filosofia Premio Montale 1997), <em>Un giorno lungo un sogno</em> (poesia, 2001), <em>Basso impero</em> (romanzo, 2006), <em>Parachuting nonsense!</em> (cd audio, 2009), <em>Il primo giorno di lavoro</em> (racconti, 2011 - curatore), <em>La notte in cui fu clonato il presidente</em> (racconti, 2013 - curatore), <em>I tre pontificati di Benedetto IX</em> (saggio, 2013), <em>Aggredior virus. I migliori giorni della nostra vita</em> (saggio, 2020). Titolare dello spazio culturale indipendente Grand Tour BookWineBar. Materiali e informazioni: grandtour.shop</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/clipboard-2684526146.png" class="img-fluid figure-img" width="355"></p>
+<figure>
+<p><img src="images/clipboard-2684526146.png" alt="" class="img-fluid" width="355" /></p>
 </figure>
 </div>
-<p>Claudio Comandini, <em>The Stuart Sapphire. Metamorfosi della sovranità estetica</em> Grand Tour Edizioni, Frascati 2026 (pp.&nbsp;714) € 30</p>
+<p>Claudio Comandini, <em>The Stuart Sapphire. Metamorfosi della sovranità estetica</em> Grand Tour Edizioni, Frascati 2026 (pp. 714) € 30</p>
 <p><strong>A BREVE IN VENDITA SU AMAZON - PUBBLICAZIONE COLLEGATA ALLA CAMPAGNA DI RACCOLTA FONDI “UNA NUOVA CASA PER IL GRAND TOUR”</strong></p>
-
-
 </section>
 
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
+</main>
+</div>
+<!-- quarto-anchor-sections -->
+<script>
 window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
-    }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
-      }
-    }
-    return false;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button', {
-    text: function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
-        }
-      }
-      return codeEl.innerText;
-    }
-  });
-  clipboard.on('success', function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copiato!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copiato!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  });
-  function tippyHover(el, contentFn) {
-    const config = {
-      allowHTML: true,
-      content: contentFn,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start'
-    };
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      return note.innerHTML;
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
-            const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
-            }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
-            }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
-          }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
-        };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
-          }
-          popup.appendChild(citeDiv);
-        });
-        return popup.innerHTML;
-      });
-    }
-  }
+const anchorJS = new window.AnchorJS();
+anchorJS.options = {
+placement: 'right',
+icon: '\ue9cb'
+};
+anchorJS.add('.anchored');
 });
 </script>
-</div> <!-- /content -->
 <footer class="footer">
-  <div class="nav-footer">
+  <div class="container-fluid">
+    <div class="nav-footer">
     <div class="nav-footer-left">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a>
-  </li>  
-</ul>
-    </div>   
-    <div class="nav-footer-center">
-      &nbsp;
+        <li class="nav-item"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" class="nav-link">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a></li>
+      </ul>
     </div>
+    <div class="nav-footer-center"></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item">
- ISSN 2499-6610
-  </li>  
-</ul>
+        <li class="nav-item">ISSN 2499-6610</li>
+      </ul>
+    </div>
     </div>
   </div>
 </footer>
-
-
-
-</body></html>
+</body>
+</html>

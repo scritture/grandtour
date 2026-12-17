@@ -1,227 +1,176 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="it" xml:lang="it"><head>
-
+<html lang="it">
+<head>
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.3.340">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="quarto-rust-2.0.54">
 <meta name="author" content="Riccardo Ricci">
-
-<title>Grand Tour - Nutrizione, evoluzionismo e disadattamento alimentare</title>
-<style>
-code{white-space: pre-wrap;}
-span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
-div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
-ul.task-list{list-style: none;}
-ul.task-list li input[type="checkbox"] {
-  width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
-  vertical-align: middle;
-}
-</style>
-
-
-<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../">
-<script src="../../site_libs/quarto-html/quarto.js"></script>
-<script src="../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
-<script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 20,
-  "language": {
-    "search-no-results-text": "Nessun risultato",
-    "search-matching-documents-text": "documenti trovati",
-    "search-copy-link-title": "Copiare il link nella ricerca",
-    "search-hide-matches-text": "Nascondere i risultati aggiuntivi",
-    "search-more-match-text": "ci sono altri risultati in questo documento",
-    "search-more-matches-text": "ulteriori risultati in questo documento",
-    "search-clear-button-title": "Pulire",
-    "search-detached-cancel-button-title": "Cancellare",
-    "search-submit-button-title": "Inviare"
-  }
-}</script>
-
-
+<meta name="dcterms.date" content="2024-05-23">
+<title>Nutrizione, evoluzionismo e disadattamento alimentare – Grand Tour</title>
+<link rel="stylesheet" href="../../site_libs/bootstrap/bootstrap-icons.css?v=01253947f506e030">
+<link rel="stylesheet" href="../../site_libs/quarto/quarto-theme-686506a013902637.css?v=686506a013902637">
 <link rel="stylesheet" href="../../styles.css">
+<meta name="quarto:offset" content="../../">
+<script id="quarto-search-options" type="application/json">{"bundle":"site_libs/quarto-search/pagefind/","collapse-after":3,"copy-button":false,"federate":[],"keyboard-shortcut":["f","/","s"],"language":{"search-clear-button-title":"Pulire","search-copy-link-title":"Copiare il link nella ricerca","search-detached-cancel-button-title":"Cancellare","search-hide-matches-text":"Nascondere i risultati aggiuntivi","search-label":"Ricerca","search-matching-documents-text":"documenti trovati","search-more-match-text":"ci sono altri risultati in questo documento","search-more-matches-text":"ulteriori risultati in questo documento","search-no-results-text":"Nessun risultato","search-submit-button-title":"Inviare","search-text-placeholder":""},"limit":50,"location":"navbar","panel-placement":"end","show-item-context":false,"type":"overlay"}</script>
+<script src="../../site_libs/anchor/anchor.min.js?v=69098e105d990f83"></script>
+<script src="../../site_libs/quarto/bootstrap.bundle.min.js?v=d2ea6c1e0cabca20"></script>
+<script src="../../site_libs/quarto/clipboard.min.js?v=e17a1d816e13c082"></script>
+<script src="../../site_libs/quarto/code-annotations.js?v=fe918768643ef275"></script>
+<script src="../../site_libs/quarto/code-copy-init.js?v=1108a52be8f376d5"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js?v=5b80cc4165a661a3"></script>
+<script src="../../site_libs/quarto-nav/quarto-nav.js?v=58fb56925ca34fed"></script>
+<script src="../../site_libs/quarto-toc/quarto-toc.js?v=590c83f48614ec5d"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js?v=cd9db3b7d812139a"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js?v=2bdbaa9511c5243a"></script>
+<script src="../../site_libs/quarto/tabsets.js?v=8254f92d98558155"></script>
 </head>
-
-<body class="nav-fixed">
-
+<body class="nav-fixed quarto-light">
+<a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Vai al contenuto principale</a>
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-dark ">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container">
-    <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">Grand Tour</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Ricerca"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Attiva/disattiva la navigazione" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/bookwinebar.html" rel="" target="">
- <span class="menu-text">BookWineBar</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/catalogo.html" rel="" target="">
- <span class="menu-text">Catalogo</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/incontri.html" rel="" target="">
- <span class="menu-text">Incontri</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/turismo.html" rel="" target="">
- <span class="menu-text">Turismo</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/musiche.html" rel="" target="">
- <span class="menu-text">Musiche</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../scritture.html" rel="" target="">
- <span class="menu-text">Scritture</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/thestuartsapphire.html" rel="" target="">
- <span class="menu-text">TheStuartSapphire</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/crowdfounding.html" rel="" target="">
- <span class="menu-text">Crowdfounding</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../../pagine/contatti.html" rel="" target="">
- <span class="menu-text">contatti</span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/groups/4880518/" rel="" target=""><i class="bi bi-linkedin" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/tweet_scritture" rel="" target=""><i class="bi bi-twitter" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.facebook.com/search/scritturemagazine" rel="" target=""><i class="bi bi-facebook" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://t.me/grandtourfrascati" rel="" target=""><i class="bi bi-telegram" role="img">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:grandtour.frascati@gmail.com" rel="" target=""><i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
- <span class="menu-text"></span></a>
-  </li>  
-</ul>
-            <div class="quarto-navbar-tools">
-</div>
-          </div> <!-- /navcollapse -->
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
-<!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">In questa pagina</h2>
-   
-  <ul>
-  <li><a href="#i-principi-delladattamento-fisiologico" id="toc-i-principi-delladattamento-fisiologico" class="nav-link active" data-scroll-target="#i-principi-delladattamento-fisiologico">1. I principi dell’adattamento fisiologico</a></li>
-  <li><a href="#significato-e-ruolo-della-nutrizione" id="toc-significato-e-ruolo-della-nutrizione" class="nav-link" data-scroll-target="#significato-e-ruolo-della-nutrizione">2. Significato e ruolo della nutrizione</a></li>
-  <li><a href="#evoluzione-e-nutrizione" id="toc-evoluzione-e-nutrizione" class="nav-link" data-scroll-target="#evoluzione-e-nutrizione">3. Evoluzione e nutrizione</a>
-  <ul class="collapse">
-  <li><a href="#le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali" id="toc-le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali" class="nav-link" data-scroll-target="#le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali">3.1. Le risposte adattative dell’organismo agli stimoli nutrizionali</a></li>
-  <li><a href="#la-memoria-del-corpo" id="toc-la-memoria-del-corpo" class="nav-link" data-scroll-target="#la-memoria-del-corpo">3.2. La memoria del corpo</a></li>
-  <li><a href="#coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali" id="toc-coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali" class="nav-link" data-scroll-target="#coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali">3.3. Coorelazione tra le patologie più diffuse e gli squilibri nutrizionali</a></li>
-  <li><a href="#il-disadattamento-alimentare-e-lultratrasformazione-alimentare" id="toc-il-disadattamento-alimentare-e-lultratrasformazione-alimentare" class="nav-link" data-scroll-target="#il-disadattamento-alimentare-e-lultratrasformazione-alimentare">3.4. Il disadattamento alimentare e l’ultratrasformazione alimentare</a></li>
-  <li><a href="#ruolo-dellinsulina-nellobesita-e-nel-diabete" id="toc-ruolo-dellinsulina-nellobesita-e-nel-diabete" class="nav-link" data-scroll-target="#ruolo-dellinsulina-nellobesita-e-nel-diabete">3.5. Ruolo dell’insulina nell’obesità e nel diabete</a></li>
-  <li><a href="#il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute" id="toc-il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute" class="nav-link" data-scroll-target="#il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute">3.6. Il consumo di carne e le relative implicazioni sulla salute</a></li>
-  <li><a href="#ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω--6-e-ω-3" id="toc-ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω--6-e-ω-3" class="nav-link" data-scroll-target="#ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω--6-e-ω-3">3.7. Ruolo funzionale ed evolutivo degli acidi grassi essenziali ω- 6 e ω-3</a></li>
-  <li><a href="#ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare" id="toc-ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare" class="nav-link" data-scroll-target="#ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare">3.8. Ruolo dei grassi alimentari nel controllo del rischio cardiovascolare</a></li>
-  <li><a href="#le-polveri-alimentari" id="toc-le-polveri-alimentari" class="nav-link" data-scroll-target="#le-polveri-alimentari">3.9. Le polveri alimentari</a></li>
-  </ul></li>
-  <li><a href="#conclusioni" id="toc-conclusioni" class="nav-link" data-scroll-target="#conclusioni">4. Conclusioni</a></li>
-  </ul>
-</nav>
+<header id="quarto-header" class="headroom fixed-top">
+<nav class="navbar navbar-expand-lg" aria-label="Sito web">
+  <div class="navbar-container container-fluid">
+    <div class="navbar-brand-container mx-auto"><a class="navbar-brand" href="../../"><span class="navbar-title">Grand Tour</span></a></div>
+    <div id="quarto-search" class="" title="Ricerca"></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav me-auto">
+    <li class="nav-item"><a href="../../pagine/bookwinebar.html" class="nav-link"><span class="menu-text">BookWineBar</span></a></li>
+    <li class="nav-item"><a href="../../pagine/catalogo.html" class="nav-link"><span class="menu-text">Catalogo</span></a></li>
+    <li class="nav-item"><a href="../../pagine/incontri.html" class="nav-link"><span class="menu-text">Incontri</span></a></li>
+    <li class="nav-item"><a href="../../pagine/turismo.html" class="nav-link"><span class="menu-text">Turismo</span></a></li>
+    <li class="nav-item"><a href="../../pagine/musiche.html" class="nav-link"><span class="menu-text">Musiche</span></a></li>
+    <li class="nav-item"><a href="../../scritture.html" class="nav-link"><span class="menu-text">Scritture</span></a></li>
+    <li class="nav-item"><a href="../../pagine/thestuartsapphire.html" class="nav-link"><span class="menu-text">TheStuartSapphire</span></a></li>
+    <li class="nav-item"><a href="../../pagine/crowdfounding.html" class="nav-link"><span class="menu-text">Crowdfounding</span></a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a href="../../pagine/contatti.html" class="nav-link"><span class="menu-text">contatti</span></a></li>
+    <li class="nav-item"><a href="https://www.linkedin.com/groups/4880518/" class="nav-link"><i class="bi bi-linkedin"></i></a></li>
+    <li class="nav-item"><a href="https://twitter.com/tweet_scritture" class="nav-link"><i class="bi bi-twitter"></i></a></li>
+    <li class="nav-item"><a href="https://www.facebook.com/search/scritturemagazine" class="nav-link"><i class="bi bi-facebook"></i></a></li>
+    <li class="nav-item"><a href="https://t.me/grandtourfrascati" class="nav-link"><i class="bi bi-telegram"></i></a></li>
+    <li class="nav-item"><a href="mailto:grandtour.frascati@gmail.com" class="nav-link" aria-label="Email"><i class="bi bi-envelope"></i></a></li>
+      </ul>
     </div>
-<!-- main -->
-<main class="content" id="quarto-document-content">
+  </div>
+</nav>
+</header>
+
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+<nav id="TOC" role="doc-toc" class="toc-active" aria-labelledby="toc-title">
+<h2 id="toc-title">In questa pagina</h2>
+<ul>
+<li>
+<a href="#i-principi-delladattamento-fisiologico" class="nav-link active" data-scroll-target="#i-principi-delladattamento-fisiologico">
+1. I principi dell’adattamento fisiologico
+</a>
+</li>
+<li>
+<a href="#significato-e-ruolo-della-nutrizione" class="nav-link" data-scroll-target="#significato-e-ruolo-della-nutrizione">
+2. Significato e ruolo della nutrizione
+</a>
+</li>
+<li>
+<a href="#evoluzione-e-nutrizione" class="nav-link" data-scroll-target="#evoluzione-e-nutrizione">
+3. Evoluzione e nutrizione
+</a>
+<ul>
+<li>
+<a href="#le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali" class="nav-link" data-scroll-target="#le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali">
+3.1. Le risposte adattative dell’organismo agli stimoli nutrizionali
+</a>
+</li>
+<li>
+<a href="#la-memoria-del-corpo" class="nav-link" data-scroll-target="#la-memoria-del-corpo">
+3.2. La memoria del corpo
+</a>
+</li>
+<li>
+<a href="#coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali" class="nav-link" data-scroll-target="#coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali">
+3.3. Coorelazione tra le patologie più diffuse e gli squilibri nutrizionali
+</a>
+</li>
+<li>
+<a href="#il-disadattamento-alimentare-e-lultratrasformazione-alimentare" class="nav-link" data-scroll-target="#il-disadattamento-alimentare-e-lultratrasformazione-alimentare">
+3.4. Il disadattamento alimentare e l’ultratrasformazione alimentare
+</a>
+</li>
+<li>
+<a href="#ruolo-dellinsulina-nellobesita-e-nel-diabete" class="nav-link" data-scroll-target="#ruolo-dellinsulina-nellobesita-e-nel-diabete">
+3.5. Ruolo dell’insulina nell’obesità e nel diabete
+</a>
+</li>
+<li>
+<a href="#il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute" class="nav-link" data-scroll-target="#il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute">
+3.6. Il consumo di carne e le relative implicazioni sulla salute
+</a>
+</li>
+<li>
+<a href="#ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω-6-e-ω-3" class="nav-link" data-scroll-target="#ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω-6-e-ω-3">
+3.7. Ruolo funzionale ed evolutivo degli acidi grassi essenziali ω- 6 e ω-3
+</a>
+</li>
+<li>
+<a href="#ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare" class="nav-link" data-scroll-target="#ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare">
+3.8. Ruolo dei grassi alimentari nel controllo del rischio cardiovascolare
+</a>
+</li>
+<li>
+<a href="#le-polveri-alimentari" class="nav-link" data-scroll-target="#le-polveri-alimentari">
+3.9. Le polveri alimentari
+</a>
+</li>
+</ul>
+</li>
+<li>
+<a href="#conclusioni" class="nav-link" data-scroll-target="#conclusioni">
+4. Conclusioni
+</a>
+</li>
+</ul>
+</nav>
+</div>
+
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Nutrizione, evoluzionismo e disadattamento alimentare</h1>
-  <div class="quarto-categories">
-    <div class="quarto-category">scienza</div>
-    <div class="quarto-category">alimentazione</div>
-    <div class="quarto-category">Riccardo Ricci</div>
-  </div>
-  </div>
-
-
-
+<div class="quarto-categories">
+<div class="quarto-category">scienza</div>
+<div class="quarto-category">alimentazione</div>
+<div class="quarto-category">Riccardo Ricci</div>
+</div>
+</div>
 <div class="quarto-title-meta">
-
-    <div>
-    <div class="quarto-title-meta-heading">di</div>
-    <div class="quarto-title-meta-contents">
-             <p>Riccardo Ricci </p>
-          </div>
-  </div>
-    
-    <div>
-    <div class="quarto-title-meta-heading">Data di Pubblicazione</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">23 maggio 2024</p>
-    </div>
-  </div>
-  
-    
-  </div>
-  
+<div>
+<div class="quarto-title-meta-heading">di</div>
+<div class="quarto-title-meta-contents">
+<p>Riccardo Ricci</p>
+</div>
+</div>
+<div>
+<div class="quarto-title-meta-heading">Data di Pubblicazione</div>
+<div class="quarto-title-meta-contents">
+<p class="date">23 May 2024</p>
+</div>
+</div>
+</div>
 
 </header>
 
+
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/nutrizione.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/nutrizione.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
-<p><img src="" class="img-fluid"><em>“Mens sana in corpore sano”: come può oggi trovare spazio il famoso detto romano? Cosa mangiamo normalmente, e cosa davvero ci nutre? Cosa significa nutrirsi in un mondo che pure nella trasformazione degli alimenti è profondamente segnato dai processi industriali? E cosa significa mantenere nei cibi una “componente di umanità”? Come affrontare la presenza di inquinanti di vario tipo, all’origine di patologie quali obesità, diabete, tumori, malattie cardiovascolari, squilibri ormonali, e come curarsi proprio attraverso una corretta nutrizione? Come disinnescare i disturbi psichici del comportamento alimentare tipo bulimia e anoressia? E, alla luce dell’evoluzionismo, quali meccanismi permettono il mantenimento del nostro sistema biologico, e quali quelli che agiscono attraverso cambiamenti adattativi?</em></p>
-<section id="i-principi-delladattamento-fisiologico" class="level2">
+<p><img src="" alt="" class="img-fluid" /><em>“Mens sana in corpore sano”: come può oggi trovare spazio il famoso detto romano? Cosa mangiamo normalmente, e cosa davvero ci nutre? Cosa significa nutrirsi in un mondo che pure nella trasformazione degli alimenti è profondamente segnato dai processi industriali? E cosa significa mantenere nei cibi una “componente di umanità”? Come affrontare la presenza di inquinanti di vario tipo, all’origine di patologie quali obesità, diabete, tumori, malattie cardiovascolari, squilibri ormonali, e come curarsi proprio attraverso una corretta nutrizione? Come disinnescare i disturbi psichici del comportamento alimentare tipo bulimia e anoressia? E, alla luce dell’evoluzionismo, quali meccanismi permettono il mantenimento del nostro sistema biologico, e quali quelli che agiscono attraverso cambiamenti adattativi?</em></p>
+<section id="i-principi-delladattamento-fisiologico" class="section level2">
 <h2 class="anchored" data-anchor-id="i-principi-delladattamento-fisiologico">1. I principi dell’adattamento fisiologico</h2>
 <p>Il corpo possiede una propria <em>“saggezza intrinseca”</em> necessaria per il suo mantenimento che deriva dal lungo percorso evolutivo di adattamento alle condizioni ambientali. Tale <em>“logica evolutiva”</em> si realizza attraverso una serie di processi fisiologici che possono essere riassunti in alcuni principi di base: <strong>omeostasi, allostasi e ormesi.</strong></p>
 <p>Vediamo in dettaglio tali concetti i quali, oltre a rappresentare il fondamento dell’adattamento fisiologico, ci consentono di porre basi per la scelta della corretta nutrizione secondo un modello funzionale/evolutivo indispensabile per il raggiungimento del benessere psico-fisico.</p>
@@ -240,8 +189,8 @@ ul.task-list li input[type="checkbox"] {
 <p>Riassumendo, affinché si realizzi l’adattamento, sia l’omeostasi che l’allostasi mirano alla stabilità dell’organismo, ma con strategie diverse: la prima attraverso il mantenimento dei sistemi biologici, la seconda attraverso il cambiamento adattativo temporaneo che implica il raggiungimento della fitness.</p>
 <p>Il termine <strong>fitness</strong> deriva dall’inglese to fit (<em>«essere adatto»</em>) e viene tradotto in lingua italiana con il termine <em>“idoneità”</em>, nel senso di preparazione fisica e stato di forma fisica. Il fitness è correlato con il benessere psico-fisico (essere in forma) ottenuto mediante programmi integrati di ginnastica, fisioterapia, cosmesi, nutrizione, psicoterapia, ecc. Infondo, il concetto di fitness non è altro che quello espresso dal famoso detto romano: <em>Mens sana in corpore sano</em>.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci_1.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci_1.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>La moderna definizione di fitness descrive la capacità di una persona o di una macchina di svolgere una funzione specifica; secondo una definizione olistica, corrisponde all’adattabilità umana in grado di far fronte alla variabilità delle situazioni sia interne che esterne all’organismo.</p>
@@ -264,7 +213,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Perciò, si può ritenere che uno stress che non incida troppo duramente possa aiutare a migliorare la salute e la performance: la supercompensazione si ottiene con l’allenamento se lo stimolo allenante comporta un carico allostatico non esagerato, in modo che si possano avere dei tempi di recupero ottimali, necessari all’organismo per adattarsi e sovracompensare.</p>
 <p>E, in tale contesto, qual è il ruolo della nutrizione?</p>
 </section>
-<section id="significato-e-ruolo-della-nutrizione" class="level2">
+<section id="significato-e-ruolo-della-nutrizione" class="section level2">
 <h2 class="anchored" data-anchor-id="significato-e-ruolo-della-nutrizione">2. Significato e ruolo della nutrizione</h2>
 <p>È ormai chiaro che gli adattamenti, avviati dall’esercizio fisico, possano essere amplificati o ridotti (modulati) dalla nutrizione che svolge un ruolo cruciale nel mantenimento della fitness/performance e nella prevenzione di infortuni e patologie. Inoltre, la nutrizione, essendo parte integrante dello stesso processo evolutivo, contribuisce alla selezione naturale e i cibi assumono un ruolo funzionale fondamentale.</p>
 <p>Per comprendere il reale ruolo funzionale del cibo dobbiamo sapere che esiste una differenza sostanziale tra alimentarsi e nutrirsi.</p>
@@ -277,8 +226,8 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Gruppo 3</strong> – Alimenti lavorati o processati: alimenti prodotti da una combinazione di cibi freschi e prodotti culinari (pane, pasta, formaggio, vino e birra artigianali, alimenti conservati fermentati, inscatolati fatti in casa, sott’olio, sott’aceto, torte e dolci fatti in casa);</p>
 <p><strong>Gruppo 4</strong> – Alimenti ultralavorati o ultraprocessati: prodotti realizzati con poco o nessun contenuto di alimenti freschi e con una grande quantità di additivi raffinati e lavorati (cibi industriali o semi-industriali come bevande in lattina, snack, patatine, merendine, dolci, pasti surgelati pronti, pasti sostitutivi, insaccati, fast- food, molti tipi di alcolici e superalcolici).</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci7.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci7.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>I <strong>nutrienti</strong> sono i costituenti degli alimenti ed, una volta assorbiti dal tratto gastrointestinale, posseggono un ruolo specifico nei processi biochimici e fisiologici che sostengono il metabolismo. Si suddividono in:</p>
@@ -310,13 +259,13 @@ ul.task-list li input[type="checkbox"] {
 <p>- stile di vita: attività psico-fisica (lavoro e sport) e sonno;</p>
 <p>- condizioni di salute: patologie, allergie e intolleranze.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci3.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci3.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>La necessità di elaborare l’insieme delle informazioni derivate dai fattori sopraelencati ci fa comprendere come l’ottenimento di una efficace strategia nutrizionale richieda una visione olistica e specialistica insieme, e che non si possa prescindere dalla personalizzazione del piano alimentare per ottenere un valido risultato, sebbene si possano comunque dare delle utili indicazioni nutrizionali di carattere generale.</p>
 </section>
-<section id="evoluzione-e-nutrizione" class="level2">
+<section id="evoluzione-e-nutrizione" class="section level2">
 <h2 class="anchored" data-anchor-id="evoluzione-e-nutrizione">3. Evoluzione e nutrizione</h2>
 <p>Negli ultimi 10.000 anni, dall’inizio della Rivoluzione agricola ad oggi, si sono verificati grandi cambiamenti nella nostra dieta, anche se i nostri geni non sono cambiati sostanzialmente. Infatti, il tasso di mutazione spontanea del DNA nucleare è stato stimato intorno allo 0,5% per milione di anni. Conseguentemente, negli ultimi 10.000 anni il nostro DNA potrebbe essere cambiato intorno allo 0,005% ed i nostri geni oggi sono molto simili a quelli dei nostri antenati risalenti all’ultima fase del Paleolitico (40.000 anni fa), periodo in cui si sarebbe stabilito il nostro profilo genetico.</p>
 <p>Pertanto, si ritiene che gli esseri umani di oggi vivano in un ambiente nutrizionale molto diverso da quello per il quale è stata selezionata la loro costituzione genetica e che nella nostra dieta si siano verificati importanti cambiamenti nutrizionali, iniziati con la Rivoluzione agricola, ma poi notevolmente velocizzati con l’avvento della Rivoluzione industriale.</p>
@@ -326,7 +275,7 @@ ul.task-list li input[type="checkbox"] {
 <p>3 - diminuzione dell’assunzione dei carboidrati complessi e delle fibre;</p>
 <p>4 - aumento del consumo di cereali e diminuzione del consumo di frutta e verdura;</p>
 <p>5 - diminuzione dell’apporto di proteine, antiossidanti, vitamina D, calcio e iodio.</p>
-<section id="le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali" class="level3">
+<section id="le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali" class="section level3">
 <h3 class="anchored" data-anchor-id="le-risposte-adattative-dellorganismo-agli-stimoli-nutrizionali">3.1. Le risposte adattative dell’organismo agli stimoli nutrizionali</h3>
 <p>Il corpo (organismo), come abbiamo accennato in precedenza, possiede una <em>“intelligenza innata”</em> che gli permette di rispondere agli stimoli ambientali e nutrizionali seguendo una logica adattativa che ha acquisito nel corso dell’evoluzione.</p>
 <p>Pertanto capire sempre meglio la logica dei processi fisiologici del corpo consente di migliorare lo stile di vita e di adoperare la nutrizione come reale mezzo efficace di benessere.</p>
@@ -342,7 +291,7 @@ ul.task-list li input[type="checkbox"] {
 <p>A tutto questo si aggiunge il fatto che ai giorni nostri ingeriamo molecole <em>“innaturali”</em> evolutivamente nuove, sottoforma di inquinanti (pesticidi, microplastiche, sottoprodotti della lavorazione industriale, ecc.) ai quali il nostro organismo non può essere adattato in relazione alla sua storia evolutiva e che inevitabilmente causano squilibri metabolici e patologie, come i tumori.</p>
 <p>Il <em>disadattamento alimentare</em> costituisce pertanto una delle cause principali dei mali del nostro tempo.</p>
 </section>
-<section id="la-memoria-del-corpo" class="level3">
+<section id="la-memoria-del-corpo" class="section level3">
 <h3 class="anchored" data-anchor-id="la-memoria-del-corpo">3.2. La memoria del corpo</h3>
 <p>Il nostro organismo non possiede soltanto una memoria basata sulla genetica, ma è anche in grado di ricordare inconsapevolmente gli eventi psico-fisici che ha incontrato nel corso della sua vita biologica.</p>
 <p>Chi si allena o compie un lavoro manuale può constatare che l’esercizio affina certi movimenti ed insegna al corpo un nuovo livello di equilibrio; questo comportamento <em>“autoistruttivo”</em> spesso è dovuto all’intervento del cervelletto, e del sistema nervoso in generale, che memorizza le esperienze motorie ed elabora automaticamente una efficace strategia adattativa.</p>
@@ -351,7 +300,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Come esempio, prendo il caso relativo all’uso indiscriminato delle diete dimagranti perché, come abbiamo visto, non solo tendono a mettere l’organismo in una situazione di allerta con eventuale riduzione del metabolismo basale, ma contribuiscono a creare una memoria dei processi di dimagrimento e successivo recupero ponderale. In tal modo, molte persone che hanno provato a raggiungere il <em>“peso forma”</em>, usando diverse diete ipocaloriche successive, hanno sperimentato che l’organismo recupera il peso perso in tempi sempre più brevi. Questo ritorno al peso iniziale dopo ciascuna dieta è stato definito effetto yo-yo (ciclicità del peso) e può essere spiegato con gli effetti della memoria del corpo al livello nervoso- metabolico insieme: si verifica una interazione tra gli effetti psicologici e quelli fisiologici.</p>
 <p>Pertanto, comprendere che il corpo possiede una intelligenza inconsapevole basata sulla memoria ci permette di ottenere dei risultati adattativi utili a patto che le esperienze siano <em>“istruttive”</em> secondo la logica adattativa che la selezione naturale ha scelto durante l’evoluzione. Conseguentemente soltanto l’uso di strategie nutrizionali che l’organismo <em>“accetta”</em> possono giungere all’obbiettivo del controllo del peso, inteso come ripristino dell’equilibrio ponderale mediante il controllo ipotalamico (ponderostato ideale).</p>
 </section>
-<section id="coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali" class="level3">
+<section id="coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali" class="section level3">
 <h3 class="anchored" data-anchor-id="coorelazione-tra-le-patologie-piu-diffuse-e-gli-squilibri-nutrizionali">3.3. Coorelazione tra le patologie più diffuse e gli squilibri nutrizionali</h3>
 <p>Le <strong>condizioni patologiche</strong> sono la conseguenza di squilibri e sovraccarichi allostatici, associati ad una condizione di elevato stress ossidativo e di infiammazione tissutale per intervento del sistema immunitario.</p>
 <p>Quelle che più incidono sulla qualità della vita moderna e sulla probabilità di mortalità sono interrelazionate tra di loro e possono essere riassunte come segue:</p>
@@ -370,14 +319,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Perciò, quando gli stimoli ambientali superano la soglia ormetica, la probabilità di sviluppare tumori aumenta e ciò si verifica quando l’ingestione di sostanze tossiche raggiunge un livello critico; questa situazione, associata agli squilibri alimentari, fa si che il livello di radicali liberi diventi troppo alto per essere compensato dai sistemi antiossidanti, ed il metabolismo sviluppa una condizione di mal funzionamento associata ai processi infiammatori, come in molti casi di obesità e diabete (sindrome metabolica). Opportune strategie alimentari possono, però, essere usate per prevenire l’insorgenza di tumori: ad es. attraverso delle diete detossificanti (per aiutare la funzione epatica ad espellere le sostanze cancerogene) o mediante il digiuno intermittente, che ha la capacità di attivare l’autocitosi, una forma di autodigestione con la quale si realizzano i processi di rimozione e riciclaggio delle cellule danneggiate e potenzialmente tumorali.</p>
 <p>Essendo connessi al quadro di patologie precedentemente trattato, ritengo opportuno accennare anche ai <strong>Disturbi del Comportamento Alimentare (DCA)</strong>, che sono tutti dovuti al disadattamento comportamentale/psichico oltre che nutrizionale. Comprendono, nell’ambito dell’obesità, i casi di <strong>bulimia nervosa</strong> e il disturbo da <strong>alimentazione incontrollata</strong> (Binge Eating Disorder – BED), e anche l’<strong>anoressia</strong> con il conseguente eccessivo dimagrimento.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci8.jpg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci8.jpg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>Riassumendo, la chiave per prevenire o curare le principali malattie che caratterizzano il nostro tempo consiste in un piano funzionale personalizzato che implichi il riadattamento alimentare/comportamentale, attraverso il controllo del peso, della qualità nutrizionale, dell’attività fisica e della salute mentale.</p>
 <p>Va ora introdotto un insieme di evidenze che possono aiutare a comprendere quanto sia importante conoscere le implicazioni esistenti tra molte patologie e l’aspetto nutrizionale. Mi concentrerò soprattutto sulla qualità dei macronutrienti nei cibi con le relative implicazioni per i micronutrienti e sul loro impatto sulla salute.</p>
 </section>
-<section id="il-disadattamento-alimentare-e-lultratrasformazione-alimentare" class="level3">
+<section id="il-disadattamento-alimentare-e-lultratrasformazione-alimentare" class="section level3">
 <h3 class="anchored" data-anchor-id="il-disadattamento-alimentare-e-lultratrasformazione-alimentare">3.4. Il disadattamento alimentare e l’ultratrasformazione alimentare</h3>
 <p>L’avvento dei <em>cibi ultratrasformati</em> avvenuto con la Rivoluzione industriale ha influenzato radicalmente il nostro modo di mangiare, tanto da rappresentare una delle cause principali del disadattamento alimentare.</p>
 <p>Il processo di ultratrasformazione o ultraraffinazione consiste nella lavorazione industriale applicata ad alimenti grezzi e naturali sia vegetali che animali. Gli alimenti ultratrasformati contengono pochi o nessun alimento intero, sono pronti da consumare o da riscaldare, sono grassi, salati o zuccherati e sono spesso poveri di fibre alimentari, proteine, micronutrienti e altri composti bioattivi. Inoltre, sono stati progettati per essere iperappetitosi, comodi, di lunga conservazione, apparentemente a buon mercato, ma in realtà, molto redditizi per i loro produttori.</p>
@@ -391,15 +340,15 @@ ul.task-list li input[type="checkbox"] {
 <p>La correzione dell’appetito consiste nel far ritornare la produzione di ormoni e neurotrasmettitori specifici in sintonia con il centro di controllo ipotalamico dell’appetito, chiamato appestat (sede ipotalamica sia della fame che della sazietà), attraverso la reintroduzione di una strategia alimentare coerente al modello evolutivo naturale.</p>
 <p>Ricordo che tutte le sensazioni provenienti dalle papille gustative, dalla mucosa olfattiva, dal movimento della masticazione e della deglutizione vengono percepite ed analizzate dall’ipotalamo che, elaborando i dati, mette a punto una sorta di calibrazione ipotalamica che regola il senso di sazietà e i gusti alimentari.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci2.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci2.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>Quando l’appestat funziona correttamente non è più importante contare le calorie ingerite; l’organismo diventa autoregolante in modo naturale perché gli ormoni della fame e della sazietà sono prodotti in maniera bilanciata secondo le reali necessità dell’organismo.</p>
 <p>Il processo che controlla l’appetito è comunque molto complesso e non riguarda soltanto l’azione di leptina e grelina, ma anche di numerosi altri mediatori chimici quali: neuropeptide Y, oressine, peptide correlato all’aguti, colecistochinina, peptide simile al glucagone 1, ecc.</p>
 <p>Per ciò che è stato esposto, diventa evidente quanto sia fondamentale mantenere la giusta connessione con il centro di controllo dell’appetito, innanzi tutto attraverso il miglioramento della qualità del cibo.</p>
 </section>
-<section id="ruolo-dellinsulina-nellobesita-e-nel-diabete" class="level3">
+<section id="ruolo-dellinsulina-nellobesita-e-nel-diabete" class="section level3">
 <h3 class="anchored" data-anchor-id="ruolo-dellinsulina-nellobesita-e-nel-diabete">3.5. Ruolo dell’insulina nell’obesità e nel diabete</h3>
 <p>Consideriamo ora gli aspetti dell’obesità e del diabete dal punto di vista della produzione di <strong>insulina</strong>.</p>
 <p>L’insulina è un ormone peptidico dalle proprietà anaboliche, prodotto dalle cellule β delle isole di Langerhans all’interno del pancreas; la sua funzione è multifattoriale: regola i livelli di glucosio ematico riducendo la glicemia mediante l’attivazione di diversi processi metabolici e cellulari; ha un ruolo essenziale nella sintesi proteica (ad es. stimolando mTOR) assieme ad altri ormoni che sinergicamente partecipano a tale processo, tra cui l’asse GH (o somatotropina)/IGF-1 (o somatomedina c), e il testosterone; ha anche funzione di lipogenesi, cioè di stoccaggio lipidico all’interno del tessuto adiposo.</p>
@@ -429,14 +378,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Quindi, una corretta attività fisica concorre a riattivare il metabolismo in maniera determinante, interagendo con un corretto piano nutrizionale.</p>
 <p>Sulla base delle evidenze scientifiche riportate finora, per la prevenzione e cura del sovrappeso/obesità e delle altre patologie correlate occorre innanzi tutto saper selezionare i carboidrati più funzionali e limitare quelli a rapido assorbimento derivanti soprattutto dai prodotti ultratrasformati; inoltre, sarà altrettanto importante gestire opportunamente i grassi alimentari (argomento che sarà affrontato nei paragrafi successivi).</p>
 </section>
-<section id="il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute" class="level3">
+<section id="il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute" class="section level3">
 <h3 class="anchored" data-anchor-id="il-consumo-di-carne-e-le-relative-implicazioni-sulla-salute">3.6. Il consumo di carne e le relative implicazioni sulla salute</h3>
 <p>Prendiamo ora in considerazione altri fattori alimentari responsabili dell’insorgenza di tumori e malattie cardiovascolari, le quali presentano come fattori di rischio anche l’obesità e il diabete trattati precedentemente.</p>
 <p>Tra le maggiori cause imputabili troviamo l’uso eccessivo di <strong>carne</strong> (soprattutto carne rossa e insaccati) ed altri cibi grassi (come formaggi, dolci ed altri prodotti industriali).</p>
 <p>Una particolare attenzione va posta agli <strong>insaccati</strong> che sono alimenti cancerogeni di gruppo 1, specialmente se lavorati al livello industriale.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci6.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci6.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>L’elevato contenuto di grassi e il procedimento della concia, adoperata per evitare che l’alimento vada a male e per migliorare l’appetibilità, conferiscono agli insaccati le loro proprietà nocive per la salute.</p>
@@ -456,10 +405,10 @@ ul.task-list li input[type="checkbox"] {
 <p>I due esempi soprariportati indicano che alcune molecole funzionali importanti per l’organismo, come l’L-carnitina e la fosfatidil-colina, possono diventare nocive se l’ambiente biochimico normale dell’organismo viene alterato, ad es. da una flora batterica <em>“cattiva”</em>.</p>
 <p>Per limitare la maggior parte degli effetti negativi trattati, è consigliabile variare i prodotti carnei e i latticini, mangiare più pesce ed evitare di usare esclusivamente la carne rossa come fonte proteica principale.</p>
 <p>Purtroppo, oggi, anche il petto di pollo, la fesa di tacchino e il prosciutto non sono così sani come spesso si crede.</p>
-<p>Per fare un esempio eclatante prendo in considerazione i <em>polli broiler</em>: polli ibridi esclusivamente deputati al consumo di carne non in grado di riprodursi ed allevati in intensivo per 40-60 giorni prima di essere macellati; sono il risultato di una manipolazione genetica che li porta ad essere caratterizzati da petto e cosce enormi e una velocità di accrescimento 4 volte più veloce di un normale pollo, cosa che giustifica il loro basso costo sul mercato. Possono essere definiti più propriamente dei pulcini giganti completamente innaturali il cui tipo di allevamento intensivo e la loro genetica li porta a subire delle sofferenze immani. I polli broiler vivono senza mai vedere la luce del sole, immersi nei loro escrementi perché allevati a terra in intensivo, spesso non riescono neanche a deambulare correttamente schiacciati dal loro stesso peso. Furono creati da allevatori americani a partire dagli anni ’30 ed oggi in Italia circa il 98% dei polli allevati sono broiler.</p>
+<p>Per fare un esempio eclatante prendo in considerazione i <em>polli broiler</em>: polli ibridi esclusivamente deputati al consumo di carne non in grado di riprodursi ed allevati in intensivo per 40-60 giorni prima di essere macellati; sono il risultato di una manipolazione genetica che li porta ad essere caratterizzati da petto e cosce enormi e una velocità di accrescimento 4 volte più veloce di un normale pollo, cosa che giustifica il loro basso costo sul mercato. Possono essere definiti più propriamente dei pulcini giganti completamente innaturali il cui tipo di allevamento intensivo e la loro genetica li porta a subire delle sofferenze immani. I polli broiler vivono senza mai vedere la luce del sole, immersi nei loro escrementi perché allevati a terra in intensivo, spesso non riescono neanche a deambulare correttamente schiacciati dal loro stesso peso. Furono creati da allevatori americani a partire dagli anni ‘30 ed oggi in Italia circa il 98% dei polli allevati sono broiler.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci4.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci4.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>Sappiamo che il petto di pollo normalmente sia considerato una carne bianca di ottimo potere nutrizionale perché estremamente povero di tessuto adiposo e ricco di proteine nobili; ma la carne dei polli broiler può essere anche grassa tanto che si possono formare delle vere e proprie striature di grasso nel petto; inoltre, con la cottura la massa muscolare si può ridurre anche della metà perché sono pieni di liquidi dovuti all’ipertensione da stress. A ciò si aggiunge il fatto che questi animali devono essere trattati periodicamente con antibiotici, tipo le tetracicline, un vasto gruppo di farmaci antibatterici inibitori della sintesi proteica.</p>
@@ -467,8 +416,8 @@ ul.task-list li input[type="checkbox"] {
 <p>Anche se l’uso di antibiotici dovrebbe rendere la carne dei broiler sicura, è stato stimato che tra le cause principali di campilobatteriosi (infezioni da Campylobacter) ed anche di salmonellosi nell’uomo c’è il consumo di pollo. A riguardo non dimentichiamo che l’uso massiccio di antibiotici porta alla resistenza antibiotica nei batteri per un processo di selezione naturale.</p>
 <p>Nonostante tutte queste controindicazioni, gli evidenti problemi etici e la Direttiva europea 98/58/CE che obbliga i Paesi membri a rispettare le disposizioni a tutela del benessere degli animali allevati, i polli broiler sono ancora ammessi nel nostro Paese. Non resta, quindi, altra soluzione al consumatore informato se non quella di essere in grado di riconoscere i broiler ed evitare di comprarli.</p>
 </section>
-<section id="ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω--6-e-ω-3" class="level3">
-<h3 class="anchored" data-anchor-id="ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω--6-e-ω-3">3.7. Ruolo funzionale ed evolutivo degli acidi grassi essenziali ω- 6 e ω-3</h3>
+<section id="ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω-6-e-ω-3" class="section level3">
+<h3 class="anchored" data-anchor-id="ruolo-funzionale-ed-evolutivo-degli-acidi-grassi-essenziali-ω-6-e-ω-3">3.7. Ruolo funzionale ed evolutivo degli acidi grassi essenziali ω- 6 e ω-3</h3>
 <p>Gli acidi grassi essenziali sono necessari all’organismo perché esso non è in grado di sintetizzarli ex novo; essi comprendono due famiglie di molecole: una derivante dall’<em>acido linoleico</em> (famiglia ω-6 o n-6) e l’altra dall’<em>acido α-linolenico</em> (famiglia ω-3 o n-3).</p>
 <p>Dall’acido linoleico (LA) derivano altri importanti acidi grassi ω-6, come l’acido γ- linolenico (GLA), l’acido arachidonico (AA) e l’acido docosapentaenoico (DPA).</p>
 <p>Invece, dall’acido α-linolenico (ALA), per azione di specifiche elongasi e desaturasi, derivano gli altri due acidi grassi ω-3 fondamentali per la salute biologica: l’acido eicosapentanoico (EPA) e l’acido docosaenoico (DHA); questi ultimi possono essere sintetizzati nel nostro organismo, ma le percentuali di conversione a partire dall’ALA sono molto basse, pertanto debbono essere ritenuti anch’essi essenziali.</p>
@@ -483,7 +432,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Si è verificato un fenomeno totalmente nuovo nell’evoluzione umana che ha alterato sia quantitativamente che qualitativamente la composizione biochimica degli alimenti ed ha innalzato i fattori di rischio per la salute.</p>
 <p>Sulla base di questa visione evoluzionistica, si dovrebbero rivoluzionare i LARN (Livelli di Assunzione di Riferimento di Nutrienti ed energia) attuali, secondo i quali un rapporto tra acidi grassi ω-6/ω-3 di 4:1 è da considerarsi salutare, perché sarebbe opportuno consigliare un valore di riferimento più funzionale compreso tra 1:1 e 2:1 simile a quello che è risultato nella dieta dei nostri avi, prendendo in considerazione anche la possibilità di una eventuale integrazione alimentare di ω-3.</p>
 </section>
-<section id="ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare" class="level3">
+<section id="ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare" class="section level3">
 <h3 class="anchored" data-anchor-id="ruolo-dei-grassi-alimentari-nel-controllo-del-rischio-cardiovascolare">3.8. Ruolo dei grassi alimentari nel controllo del rischio cardiovascolare</h3>
 <p>L’incidenza di <strong>malattie cardiovascolari</strong> è direttamente correlata all’ingestione eccessiva di colesterolo e acidi grassi saturi presenti non solo nella componente grassa della carne rossa, ma anche e soprattutto in molti prodotti industriali ultratrasformati. Dobbiamo, quindi, fare attenzione al consumo eccessivo ed innaturale di cibi ricchi di colesterolo e acidi grassi saturi perché i nostri antenati non ne facevano un uso paragonabile al nostro, relativamente allo stile di vita, e non possiamo essere geneticamente predisposti ai loro alti dosaggi.</p>
 <p>Ricordo che un contenuto elevato di acidi grassi saturi nei lipidi delle membrane biologiche ostacola la loro fluidità, rendendole più rigide e meno funzionali.</p>
@@ -498,7 +447,7 @@ ul.task-list li input[type="checkbox"] {
 <p>sono in grado di formare mono-, di- e soprattutto trigliceridi, cioè quelle biomolecole responsabili della formazione di depositi adiposi.</p>
 <p>C’è però un’altra categoria di grassi che viene prodotta principalmente durante la lavorazione industriale degli alimenti e che ha effetti nocivi sulla nostra salute: gli <strong>acidi grassi idrogenati</strong> e soprattutto i loro sottoprodotti trans.</p>
 <p>Il processo di idrogenazione industriale, avviene ad alta temperatura (120-210 °C), e consiste principalmente nel trasformare i doppi legami dei polinsaturi in singoli legami più stabili con formazione di acidi grassi saturi; ma il processo di formazione di questi legami semplici non avviene al 100% e, ogni tanto, si verifica la formazione di doppi legami trans che sono innaturali perché gli acidi grassi polinsaturi delle cellule normali umane hanno tipicamente tutti i doppi legami in conformazione cis; si tratta, quindi, di sottoprodotti nocivi per la salute dell’uomo.</p>
-<p>L’idrogenazione artificiale degli acidi grassi mono-, di- e polinsaturi permette di convertire gli oli vegetali in grassi più solidi con punti di fusione più elevati e di lunga conservazione (ne è un esempio tipico la margarina che negli anni ’70-’80 veniva pubblicizzata come “salutare e leggera”).</p>
+<p>L’idrogenazione artificiale degli acidi grassi mono-, di- e polinsaturi permette di convertire gli oli vegetali in grassi più solidi con punti di fusione più elevati e di lunga conservazione (ne è un esempio tipico la margarina che negli anni ‘70-‘80 veniva pubblicizzata come “salutare e leggera”).</p>
 <p>Gli acidi grassi trans sono ampiamente diffusi negli alimenti attuali perché si trovano, oltre che nella margarina, anche nei gelati, nei prodotti industriali da forno (biscotti, cracker, grissini, taralli, merendine, patatine, ecc.) e in molti alimenti dei fast-food.</p>
 <p>Non essendo molecole funzionali per le nostre cellule, l’organismo non è in grado di metabolizzarli normalmente e le cellule “i<em>mpazziscono</em>” perché assomigliano agli acidi grassi insaturi naturali, anche se hanno proprietà biochimiche differenti. Quando sono inglobati nelle membrane cellulari, gli acidi grassi trans alterano i meccanismi di permeabilità cellulare, al punto che tossine, virus, cancerogeni e allergeni possano entrare più facilmente nelle cellule rese difettose.</p>
 <p>Le evidenze scientifiche mostrano che gli acidi grassi trans sono carcinogeni più potenti del fumo di sigaretta ed è stata trovata una correlazione con l’insorgenza di malattie cardiovascolari; anche il sistema immunitario potrebbe non riconoscere le cellule dotate di membrane difettose e scatenare risposte autoimmuni.</p>
@@ -510,12 +459,12 @@ ul.task-list li input[type="checkbox"] {
 <p>Riassumendo, come spesso accade negli alimenti naturali, quali latte e carne, gli effetti negativi di alcune molecole sono controbilanciati da altri principi nutrizionali benefici per la salute.</p>
 <p>Questo bilanciamento di effetti positivi e negativi dei principi nutrizionali degli alimenti naturali non può, però, avvenire nei prodotti alimentari ultratrasformati, che, perciò, sono tendenzialmente molto più impattanti sulla salute umana.</p>
 </section>
-<section id="le-polveri-alimentari" class="level3">
+<section id="le-polveri-alimentari" class="section level3">
 <h3 class="anchored" data-anchor-id="le-polveri-alimentari">3.9. Le polveri alimentari</h3>
 <p>Infine, vorrei spendere un po’ di tempo nel trattare il tema estremamente attuale dei <strong>cibi artificiali in polvere</strong> (anch’essi ultratrasformati), come i pasti sostitutivi dimagranti e/o detossificanti e le polveri proteiche.</p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/ricci5.jpeg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/ricci5.jpeg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
 <p>Questa tipologia di alimenti ha il vantaggio di essere costituita da componenti puri opportunamente dosati, facili da trasportare e da consumare in qualsiasi situazione; la loro formulazione adeguata consente di minimizzare il contenuto calorico dei macronutrienti e di massimizzare artificialmente il contenuto di micronutrienti.</p>
@@ -529,278 +478,48 @@ ul.task-list li input[type="checkbox"] {
 <p>La dieta dovrebbe essere quanto più naturale possibile per essere “<em>istruttiva</em>”, cioè insegnare uno stile di vita sano, adattativo ed evolutivo, dato che influenza notevolmente, non soltanto la salute del corpo, ma anche la psiche e il comportamento umani.</p>
 </section>
 </section>
-<section id="conclusioni" class="level2">
+<section id="conclusioni" class="section level2">
 <h2 class="anchored" data-anchor-id="conclusioni">4. Conclusioni</h2>
 <p>Spero che la lettura di questo articolo abbia permesso di dare degli spunti di riflessione su cosa sia la nutrizione su base evolutiva e come essa possa essere un efficace strumento di benessere psico-fisico, proprio perché rispetta i principi evolutivi che la Natura ha selezionato per il nostro organismo. Dato che una componente dei processi di selezione naturale agisce attraverso l’alimentazione, in quanto parte integrante dell’evoluzione, non possiamo forzare il processo naturale creando cibi artificiali e stili di vita troppo distanti da quelli per cui siamo stati <em>“costruiti”</em> senza pagare un prezzo in termini di malattie.</p>
 <p>Prendere coscienza del disadattamento alimentare, che è oggi in atto, costituisce il prerequisito necessario per accedere a mezzi e conoscenze capaci di controbatterlo.</p>
 <p>Auguro che i <em>“malesseri speciali”</em> del nostro tempo possano essere affrontati efficacemente iniziando da un’adeguata nutrizione basata sui principi evolutivi che regolano il nostro bioequilibrio.</p>
 <p><em>Testo della conferenza presentata il 23 maggio 2024 presso il Grand Tour BookWineBar dal dott. Riccardo Ricci, biologo e nutrizionista.</em></p>
 <div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/conferenza nutrizionismo.jpg" class="img-fluid figure-img"></p>
+<figure>
+<p><img src="images/conferenza%20nutrizionismo.jpg" alt="" class="img-fluid" /></p>
 </figure>
 </div>
-
-
 </section>
 
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
+</main>
+</div>
+<!-- quarto-anchor-sections -->
+<script>
 window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
-    }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
-      }
-    }
-    return false;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button', {
-    text: function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
-        }
-      }
-      return codeEl.innerText;
-    }
-  });
-  clipboard.on('success', function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copiato!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copiato!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  });
-  function tippyHover(el, contentFn) {
-    const config = {
-      allowHTML: true,
-      content: contentFn,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start'
-    };
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      return note.innerHTML;
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
-            const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
-            }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
-            }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
-          }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
-        };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
-          }
-          popup.appendChild(citeDiv);
-        });
-        return popup.innerHTML;
-      });
-    }
-  }
+const anchorJS = new window.AnchorJS();
+anchorJS.options = {
+placement: 'right',
+icon: '\ue9cb'
+};
+anchorJS.add('.anchored');
 });
 </script>
-</div> <!-- /content -->
 <footer class="footer">
-  <div class="nav-footer">
+  <div class="container-fluid">
+    <div class="nav-footer">
     <div class="nav-footer-left">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a>
-  </li>  
-</ul>
-    </div>   
-    <div class="nav-footer-center">
-      &nbsp;
+        <li class="nav-item"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" class="nav-link">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a></li>
+      </ul>
     </div>
+    <div class="nav-footer-center"></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item">
- ISSN 2499-6610
-  </li>  
-</ul>
+        <li class="nav-item">ISSN 2499-6610</li>
+      </ul>
+    </div>
     </div>
   </div>
 </footer>
-
-
-
-</body></html>
+</body>
+</html>

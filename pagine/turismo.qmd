@@ -5,6 +5,8 @@ citation-location: margin
 footnotes-hover: true
 ---
 
+{{< include /pagine/_promozioni.qmd >}}
+
 ## Mistery Tour: la Città Tuscolana
 
 ![](/images/immagini_scritture/index/cattedrale-carnevale.jpeg){fig-align="center"}

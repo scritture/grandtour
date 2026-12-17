@@ -1,3 +1,6 @@
+
+{{< include /pagine/_promozioni.qmd >}}
+
 ::::: grid
 ::: {.g-col-12 .g-col-md-4}
 ![](/images/logo/logo_grandtour/logo_grandtour_trasparente.png){fig-align="left" width="800"}

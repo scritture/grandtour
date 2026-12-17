@@ -1,3 +1,5 @@
+quarto-required: "^2"
+
 project:
   type: website
   output-dir: docs
@@ -21,10 +23,7 @@ website:
         href: pagine/musiche.qmd
       - text: Scritture
         href: scritture.qmd
-      - text: TheStuartSapphire
-        href: pagine/thestuartsapphire.qmd
-      - text: Crowdfounding
-        href: pagine/crowdfounding.qmd
+
     right:
       - text: contatti
         href: pagine/contatti.qmd

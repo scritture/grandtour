@@ -5,7 +5,9 @@ citation-location: margin
 footnotes-hover: true
 ---
 
-![](/images/immagini_bookwinebar/libreria/libreria05(1).jpeg){fig-align="center"}
+{{< include /pagine/_promozioni.qmd >}}
+
+![](/images/immagini_bookwinebar/libreria/libreria05.jpeg){fig-align="center"}
 
 ## **Colonnina destra**
 

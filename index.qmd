@@ -1,6 +1,7 @@
 ---
 title: "Cosa è Grand Tour"
 ---
+{{< include /pagine/_promozioni.qmd >}}
 
 ![Bartolomeo Nazari, *Gustavus Hamilton, 2nd Viscount Boyne, and Friends in a Ship's Cabin* (1731-1732)](images/immagini_scritture/index/Gustavus_Hamilton,_1710-46,_2nd_Viscount_Boyne,_and_Friends_in_a_Ship's_Cabin.jpg){fig-align="center"}
 
