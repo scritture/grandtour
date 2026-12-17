@@ -1,6 +1,6 @@
 ---
 title: 'Tycho Brahe, esattissimo e bizzarro: il genio che sbagliò tutto' 
-date: '2026-11-17' 
+date: '2026-12-17' 
 categories: 
   - scienza 
   - filosofia 
