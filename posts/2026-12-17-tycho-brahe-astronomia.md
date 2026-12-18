@@ -13,7 +13,9 @@ categories:
 author: Claudio Comandini
 ---
 
-![](/images/2026/12/Brahe.jpg)Il modello cosmologico di Tycho Brahe è quello a me più caro. Non per la sua attualità scientifica, ma per rilevanza metodologica, capacità di mediazione e simpatia personale.\
+![](/images/2026/12/Brahe.jpg)
+
+Il modello cosmologico di Tycho Brahe è quello a me più caro. Non per la sua attualità scientifica, ma per rilevanza metodologica, capacità di mediazione e simpatia personale.\
 \
 La Terra al centro. I pianeti intorno al Sole. Per quanto paia strano, i motivi per cui rifiutò la teoria copernicana e mantenne elementi di quella aristotelica furono prettamente scientifici.\
 \

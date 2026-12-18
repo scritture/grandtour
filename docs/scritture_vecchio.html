@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="quarto-rust-2.0.54">
+<title>Grand Tour</title>
+<link rel="stylesheet" href="site_libs/bootstrap/bootstrap-icons.css?v=01253947f506e030">
+<link rel="stylesheet" href="site_libs/quarto/quarto-theme-686506a013902637.css?v=686506a013902637">
+<link rel="stylesheet" href="styles.css">
+<meta name="quarto:offset" content="./">
+<script id="quarto-search-options" type="application/json">{"bundle":"site_libs/quarto-search/pagefind/","collapse-after":3,"copy-button":false,"federate":[],"keyboard-shortcut":["f","/","s"],"language":{"search-clear-button-title":"Pulire","search-copy-link-title":"Copiare il link nella ricerca","search-detached-cancel-button-title":"Cancellare","search-hide-matches-text":"Nascondere i risultati aggiuntivi","search-label":"Ricerca","search-matching-documents-text":"documenti trovati","search-more-match-text":"ci sono altri risultati in questo documento","search-more-matches-text":"ulteriori risultati in questo documento","search-no-results-text":"Nessun risultato","search-submit-button-title":"Inviare","search-text-placeholder":""},"limit":50,"location":"navbar","panel-placement":"end","show-item-context":false,"type":"overlay"}</script>
+<script src="site_libs/anchor/anchor.min.js?v=69098e105d990f83"></script>
+<script src="site_libs/quarto/bootstrap.bundle.min.js?v=d2ea6c1e0cabca20"></script>
+<script src="site_libs/quarto/clipboard.min.js?v=e17a1d816e13c082"></script>
+<script src="site_libs/quarto/code-annotations.js?v=fe918768643ef275"></script>
+<script src="site_libs/quarto/code-copy-init.js?v=1108a52be8f376d5"></script>
+<script src="site_libs/listing/list.min.js?v=1efd7641f4c65889"></script>
+<script src="site_libs/listing/quarto-listing.js?v=48c09833376066bd"></script>
+<script src="site_libs/quarto-nav/headroom.min.js?v=5b80cc4165a661a3"></script>
+<script src="site_libs/quarto-nav/quarto-nav.js?v=58fb56925ca34fed"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js?v=cd9db3b7d812139a"></script>
+<script src="site_libs/quarto-search/quarto-search.js?v=2bdbaa9511c5243a"></script>
+<script src="site_libs/quarto/tabsets.js?v=8254f92d98558155"></script>
+</head>
+<body class="nav-fixed quarto-light">
+<a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Vai al contenuto principale</a>
+<div id="quarto-search-results"></div>
+<header id="quarto-header" class="headroom fixed-top">
+<nav class="navbar navbar-expand-lg" aria-label="Sito web">
+  <div class="navbar-container container-fluid">
+    <div class="navbar-brand-container mx-auto"><a class="navbar-brand" href="./"><span class="navbar-title">Grand Tour</span></a></div>
+    <div id="quarto-search" class="" title="Ricerca"></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav me-auto">
+    <li class="nav-item"><a href="pagine/bookwinebar.html" class="nav-link"><span class="menu-text">BookWineBar</span></a></li>
+    <li class="nav-item"><a href="pagine/catalogo.html" class="nav-link"><span class="menu-text">Catalogo</span></a></li>
+    <li class="nav-item"><a href="pagine/incontri.html" class="nav-link"><span class="menu-text">Incontri</span></a></li>
+    <li class="nav-item"><a href="pagine/turismo.html" class="nav-link"><span class="menu-text">Turismo</span></a></li>
+    <li class="nav-item"><a href="pagine/musiche.html" class="nav-link"><span class="menu-text">Musiche</span></a></li>
+    <li class="nav-item"><a href="scritture.html" class="nav-link"><span class="menu-text">Scritture</span></a></li>
+      </ul>
+      <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a href="pagine/contatti.html" class="nav-link"><span class="menu-text">contatti</span></a></li>
+    <li class="nav-item"><a href="https://www.linkedin.com/groups/4880518/" class="nav-link"><i class="bi bi-linkedin"></i></a></li>
+    <li class="nav-item"><a href="https://twitter.com/tweet_scritture" class="nav-link"><i class="bi bi-twitter"></i></a></li>
+    <li class="nav-item"><a href="https://www.facebook.com/search/scritturemagazine" class="nav-link"><i class="bi bi-facebook"></i></a></li>
+    <li class="nav-item"><a href="https://t.me/grandtourfrascati" class="nav-link"><i class="bi bi-telegram"></i></a></li>
+    <li class="nav-item"><a href="mailto:grandtour.frascati@gmail.com" class="nav-link" aria-label="Email"><i class="bi bi-envelope"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+<h5 class="quarto-listing-category-title">Categories</h5>
+<div class="quarto-listing-category category-default">
+<div class="category" data-category="">All <span class="quarto-category-count">(12)</span></div>
+<div class="category" data-category="QWNjYWRlbWlhJTIwZGVsbGElMjBDcnVzY2E=">Accademia della Crusca <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="YWxpbWVudGF6aW9uZQ==">alimentazione <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="YXJ0ZQ==">arte <span class="quarto-category-count">(3)</span></div>
+<div class="category" data-category="QXVyZWxpbyUyMFBpY2Nh">Aurelio Picca <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="QXZlcnJvJUMzJUE4">Averroè <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Qm9sb2duYQ==">Bologna <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Q2Fub3Zh">Canova <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Q2FycmFjY2k=">Carracci <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Q2ltYWJ1ZQ==">Cimabue <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Q2xhdWRpbyUyMENvbWFuZGluaQ==">Claudio Comandini <span class="quarto-category-count">(7)</span></div>
+<div class="category" data-category="Y29tdW5pY2F6aW9uZQ==">comunicazione <span class="quarto-category-count">(3)</span></div>
+<div class="category" data-category="Q3Jpc3RpYW5lc2ltbw==">Cristianesimo <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="RGFudGU=">Dante <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="RGVycmlkYQ==">Derrida <span class="quarto-category-count">(2)</span></div>
+<div class="category" data-category="ZGlyaXR0aQ==">diritti <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="ZWNvbm9taWE=">economia <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Zmlsb3NvZmlh">filosofia <span class="quarto-category-count">(6)</span></div>
+<div class="category" data-category="RnJhbmNlc2NvJTIwSGF5ZXo=">Francesco Hayez <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="R2lvcmdpbyUyME1vcmFuZGk=">Giorgio Morandi <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="SGVnZWw=">Hegel <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="SGVpZGVnZ2Vy">Heidegger <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="SHVzc2VybA==">Husserl <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="SXNsYW0=">Islam <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="bGV0dGVyYXR1cmE=">letteratura <span class="quarto-category-count">(3)</span></div>
+<div class="category" data-category="bGluZ3Vpc3RpY2E=">linguistica <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="TWFyY2VsbG8lMjBGYWxldHJh">Marcello Faletra <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="TWFyaW8lMjBMYSUyMENhcnJ1YmE=">Mario La Carruba <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="TWlndWVsJTIwQXMlQzMlQUNuJTIwUGFsYWNpb3M=">Miguel Asìn Palacios <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="TW9yc2VsbGk=">Morselli <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="bmFycmF6aW9uaQ==">narrazioni <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="T2x0cmV1b21v">Oltreuomo <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="UGFibG8lMjBFdWNoYXJyZW4=">Pablo Eucharren <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="cGFuZGVtaWE=">pandemia <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="UGFvbG8lMjBEJUUyJTgwJTk5QWNoaWxsZQ==">Paolo D’Achille <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="UGFzb2xpbmk=">Pasolini <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="cG9lc2lh">poesia <span class="quarto-category-count">(3)</span></div>
+<div class="category" data-category="cG9saXRpY2E=">politica <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="UmFmZmFlbGxv">Raffaello <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="cmVsaWdpb25p">religioni <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="UmljY2FyZG8lMjBSaWNjaQ==">Riccardo Ricci <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="UmltYmF1ZA==">Rimbaud <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Um9iZXJ0byUyMExvbmdoaQ==">Roberto Longhi <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Um9tYQ==">Roma <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Um90aA==">Roth <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="U2FsaW5nZXI=">Salinger <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="c2NpZW56YQ==">scienza <span class="quarto-category-count">(2)</span></div>
+<div class="category" data-category="U2VyYWZpbm8lMjBNdXJyaQ==">Serafino Murri <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="c29jaWV0JUMzJUEw">società <span class="quarto-category-count">(6)</span></div>
+<div class="category" data-category="U29jcmF0ZQ==">Socrate <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="U3BlbmdsZXI=">Spengler <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="VmlyZ2lsaW8=">Virgilio <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="Vml0dG9yaW8lMjBTZ2FyYmk=">Vittorio Sgarbi <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="V2Fsc2Vy">Walser <span class="quarto-category-count">(1)</span></div>
+<div class="category" data-category="V2l0dGdlbnN0ZWlu">Wittgenstein <span class="quarto-category-count">(1)</span></div>
+</div>
+</div>
+
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+
+
+
+<div class="grid">
+<div class="g-col-12 g-col-md-3">
+</div>
+<div class="g-col-12 g-col-md-2">
+<p><a href="pagine/thestuartsapphire.html">Libro in arrivo</a></p>
+<p><img src="images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png" alt="" class="img-fluid" /></p>
+</div>
+<div class="g-col-12 g-col-md-2">
+</div>
+<div class="g-col-12 g-col-md-2">
+<p><a href="pagine/crowdfounding.html">Raccolta fondi</a></p>
+<p><img src="images/immagini_bookwinebar/libreria/angolodxbig.jpeg" alt="" class="img-fluid" /></p>
+</div>
+<div class="g-col-12 g-col-md-3">
+</div>
+</div>
+<div class="grid">
+<div class="g-col-12">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="images/logo/logo_scritture/preparatori/esteso/scritture_logo.jpg" alt="" class="img-fluid" /></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="grid">
+<div class="g-col-12 g-col-md-3">
+<section id="la-russia-leurasia-il-multipolarismo" class="section level2">
+<h2 class="anchored" data-anchor-id="la-russia-leurasia-il-multipolarismo">La Russia, l’Eurasia, il multipolarismo</h2>
+<p><a href="posts/pages/2017-04-17-russia-eurasia-multipolarismo-millerman-dugin.html"><img src="images/2017/04/Childrens-Choir-of-Russia.jpg" alt="" class="img-fluid" data-fig-align="left" /></a> La Russia di oggi non è l’URSS di ieri, e nemmeno quella più remota dell’impero degli Zar. Ma se il presente non è schiacciato sul passato prossimo, ha comunque una storia. Intervista con Aleksandr Dugin</p>
+</section>
+<section id="piotr-merkurj-la-pittura-della-luce" class="section level2">
+<h2 class="anchored" data-anchor-id="piotr-merkurj-la-pittura-della-luce">Piotr Merkurj: la pittura della luce</h2>
+<p><a href="posts/pages/2017-11-07-pittura-luce-comandini-merkurj.html"><img src="images/2017/11/merkurj/Vetrata-Palma-di-Montechiaro-AG.jpg" alt="" class="img-fluid" data-fig-align="left" /></a> Un pittore russo tra Oriente e Occidente. Pensare le icone, dipingere nel pensiero. Luce e materia, forma e colore, spiritualità dell’arte e autonomia della cultura.</p>
+</section>
+</div>
+<div class="g-col-12 g-col-md-6">
+<section id="dante-domestico-dante-musulmano" class="section level2">
+<h2 class="anchored" data-anchor-id="dante-domestico-dante-musulmano">Dante domestico, Dante musulmano</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><a href="posts/pages/2024-05-27-dante-islam-comandini.html"><img src="images/2024/05/Dante/gerione.jpg" alt="" class="img-fluid" /></a></p>
+</figure>
+</div>
+<section id="del-perché-dante-può-ancora-insegnare-qualcosa-a-tutti." class="section level4">
+<h4 class="anchored" data-anchor-id="del-perché-dante-può-ancora-insegnare-qualcosa-a-tutti.">Del perché Dante può ancora insegnare qualcosa a tutti.</h4>
+<p>Dante, pare strano ma occorre ricordarlo, stabilisce le coordinate del <em>dire poetico</em> italiano e della sua lingua, segnando la propria preminenza nella cultura del Paese nonché nella sua memoria politica e sociale. La considerazione del suo operato è inevitabile per chiunque, in qualsiasi modo, abbia a che fare con la poesia o con l’Italia. Dante appare a noi <em>domestico</em>, lo chiamiamo sempre per nome e mai per cognome e rappresenta un patrimonio inalienabile delle nostre case. Non può nemmeno mancare nella considerazione dei media che fagocitano ogni cosa e che, in maniera ormai più pervasiva della scuola, ne permettono la diffusione, per quanto a volte soltanto nel nome - ma si sa, basta la parola, dicono… E così va a finire che Dante, insieme alla Costituzione e alla magistratura, rappresenta il feticcio più nominato e abusato dagli italiani.</p>
+</section>
+</section>
+<section id="brindisi-mancati-a-berlino" class="section level2">
+<h2 class="anchored" data-anchor-id="brindisi-mancati-a-berlino">Brindisi mancati a Berlino</h2>
+<div class="quarto-figure quarto-figure-left">
+<figure>
+<p><a href="posts/pages/2017-07-15-berlino-metropolis-comandini.html"><img src="images/2017/07/brindisi_mancati.jpg" alt="" class="img-fluid" /></a></p>
+</figure>
+</div>
+<p>Le origini di Superman, la storia di Metropolis, l’amore perduto di Adolf Hitler. Una separazione sullo scenario di una città separata.</p>
+</section>
+</div>
+<div class="g-col-12 g-col-md-3">
+<section id="montale-kavàfis-e-le-attese-capovolte" class="section level2">
+<h2 class="anchored" data-anchor-id="montale-kavàfis-e-le-attese-capovolte">Montale, Kavàfis e le attese capovolte</h2>
+<p><a href="posts/pages/2017-09-21-montale-kavafis-luciani.html"><img src="images/2017/09/luciani/panni_stesi_sull_egeo.jpg" alt="" class="img-fluid" /></a> Cristiano Luciani: disincanto, ironia, lingua fluida, miti rovesciati e tempo non lineare in Montale e Kavàfis.</p>
+</section>
+<section id="strade-di-fener" class="section level2">
+<h2 class="anchored" data-anchor-id="strade-di-fener">Strade di Fener</h2>
+<p><a href="posts/pages/2014-04-29-strade-fener-comandini.html"><img src="images/2014/04/strada_di_fener.jpg" alt="" class="img-fluid" /></a> Il quartiere del Fener tra Istanbul e il resto del mondo.</p>
+</section>
+<section id="profilazioni-predittive-e-comportamenti-elettorali" class="section level2">
+<h2 class="anchored" data-anchor-id="profilazioni-predittive-e-comportamenti-elettorali">Profilazioni predittive e comportamenti elettorali</h2>
+<p><a href="posts/pages/2018-01-09-profilazioni-elezioni-curcio.html"><img src="images/2018/01/urna.png" alt="" class="img-fluid" /></a>I privati hanno il monopolio tecnologico sugli strumenti della comunicazione pubblica. E il nostro immaginario è stato colonizzato. Riuscirete ora a mettere un mipiace? Un’analisi di Renato Curcio.</p>
+</section>
+</div>
+</div>
+<hr />
+<div id="listing-listing" class="quarto-listing quarto-listing-container-default" data-listing-rendered="1">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="bGV0dGVyYXR1cmElMkNwb2VzaWElMkNmaWxvc29maWElMkNyZWxpZ2lvbmklMkNDcmlzdGlhbmVzaW1vJTJDSXNsYW0lMkNEYW50ZSUyQ0F2ZXJybyVDMyVBOCUyQ0hlaWRlZ2dlciUyQ1NwZW5nbGVyJTJDRGVycmlkYSUyQ01pZ3VlbCUyMEFzJUMzJUFDbiUyMFBhbGFjaW9zJTJDQ2xhdWRpbyUyMENvbWFuZGluaQ==" data-listing-date-sort="1716768000000" data-listing-date-modified-sort="1768608000000" data-listing-file-modified-sort="1768608000000" data-listing-reading-time-sort="35" data-listing-word-count-sort="6821">
+<div class="thumbnail">
+<p><a href="posts/2024-05-27-dante-islam-comandini.html" class="no-external"><img src="posts/images/gerione.jpg" class="thumbnail-image card-img" alt="Bartolomeo Pinelli, Virgilio e Dante su Gerione (1825)" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="dante-domestico-dante-musulmano" class="anchored"><a href="posts/2024-05-27-dante-islam-comandini.html" class="no-anchor no-external listing-title">Dante domestico, Dante musulmano</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('bGV0dGVyYXR1cmE='); return false;">letteratura</div><div class="listing-category" onclick="window.quartoListingCategory('cG9lc2lh'); return false;">poesia</div><div class="listing-category" onclick="window.quartoListingCategory('Zmlsb3NvZmlh'); return false;">filosofia</div><div class="listing-category" onclick="window.quartoListingCategory('cmVsaWdpb25p'); return false;">religioni</div><div class="listing-category" onclick="window.quartoListingCategory('Q3Jpc3RpYW5lc2ltbw=='); return false;">Cristianesimo</div><div class="listing-category" onclick="window.quartoListingCategory('SXNsYW0='); return false;">Islam</div><div class="listing-category" onclick="window.quartoListingCategory('RGFudGU='); return false;">Dante</div><div class="listing-category" onclick="window.quartoListingCategory('QXZlcnJvJUMzJUE4'); return false;">Averroè</div><div class="listing-category" onclick="window.quartoListingCategory('SGVpZGVnZ2Vy'); return false;">Heidegger</div><div class="listing-category" onclick="window.quartoListingCategory('U3BlbmdsZXI='); return false;">Spengler</div><div class="listing-category" onclick="window.quartoListingCategory('RGVycmlkYQ=='); return false;">Derrida</div><div class="listing-category" onclick="window.quartoListingCategory('TWlndWVsJTIwQXMlQzMlQUNuJTIwUGFsYWNpb3M='); return false;">Miguel Asìn Palacios</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+Del perché Dante può ancora insegnare qualcosa a tutti.
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">27 May 2024</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="c2NpZW56YSUyQ2FsaW1lbnRhemlvbmUlMkNSaWNjYXJkbyUyMFJpY2Np" data-listing-date-sort="1716422400000" data-listing-date-modified-sort="1797465600000" data-listing-file-modified-sort="1797465600000" data-listing-reading-time-sort="50" data-listing-word-count-sort="9995">
+<div class="thumbnail">
+<p><a href="posts/2024-05-23-nutrizionismo-evoluzionismo-ricci.html" class="no-external"><img src="posts/images/nutrizione.jpeg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="nutrizione-evoluzionismo-e-disadattamento-alimentare" class="anchored"><a href="posts/2024-05-23-nutrizionismo-evoluzionismo-ricci.html" class="no-anchor no-external listing-title">Nutrizione, evoluzionismo e disadattamento alimentare</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('c2NpZW56YQ=='); return false;">scienza</div><div class="listing-category" onclick="window.quartoListingCategory('YWxpbWVudGF6aW9uZQ=='); return false;">alimentazione</div><div class="listing-category" onclick="window.quartoListingCategory('UmljY2FyZG8lMjBSaWNjaQ=='); return false;">Riccardo Ricci</div></div>
+<div class="delink listing-description">
+“Mens sana in corpore sano”: come può oggi trovare spazio il famoso detto romano? Cosa mangiamo normalmente, e cosa davvero ci nutre? Cosa significa nutrirsi in un mondo che…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">23 May 2024</span></p>
+<p><span class="listing-author">Riccardo Ricci</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="Zmlsb3NvZmlhJTJDc2NpZW56YSUyQ2NvbXVuaWNhemlvbmUlMkNzb2NpZXQlQzMlQTAlMkNwYW5kZW1pYSUyQ0NsYXVkaW8lMjBDb21hbmRpbmk=" data-listing-date-sort="1706227200000" data-listing-date-modified-sort="1737504000000" data-listing-file-modified-sort="1737504000000" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
+<div class="thumbnail">
+<p><a href="posts/2024-01-26-pessimus-virus-comandini.html" class="no-external"><img src="posts/images/aggredior_virus2.jpg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="pessimus-virus" class="anchored"><a href="posts/2024-01-26-pessimus-virus-comandini.html" class="no-anchor no-external listing-title">Pessimus virus</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('Zmlsb3NvZmlh'); return false;">filosofia</div><div class="listing-category" onclick="window.quartoListingCategory('c2NpZW56YQ=='); return false;">scienza</div><div class="listing-category" onclick="window.quartoListingCategory('Y29tdW5pY2F6aW9uZQ=='); return false;">comunicazione</div><div class="listing-category" onclick="window.quartoListingCategory('c29jaWV0JUMzJUEw'); return false;">società</div><div class="listing-category" onclick="window.quartoListingCategory('cGFuZGVtaWE='); return false;">pandemia</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+La malattia sembra regnare sovrana, arrivando a istituire nazioni, legittimare diritti e fondare categorie dal carattere presuntivamento democratico eppure indiscutibile.…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">26 January 2024</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="Zmlsb3NvZmlhJTJDcG9lc2lhJTJDQ2xhdWRpbyUyMENvbWFuZGluaQ==" data-listing-date-sort="1661731200000" data-listing-date-modified-sort="1737504000000" data-listing-file-modified-sort="1737504000000" data-listing-reading-time-sort="5" data-listing-word-count-sort="873">
+<div class="thumbnail">
+<p><a href="posts/2022-08-29-poesia-finestra-comandini.html" class="no-external"><img src="posts/images/daunafinestra.jpg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="vedere-scrivere-forse-cadere-da-una-finestra-dopo-lungo-silenzio" class="anchored"><a href="posts/2022-08-29-poesia-finestra-comandini.html" class="no-anchor no-external listing-title">Vedere, scrivere, forse cadere (da una finestra, dopo lungo silenzio)</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('Zmlsb3NvZmlh'); return false;">filosofia</div><div class="listing-category" onclick="window.quartoListingCategory('cG9lc2lh'); return false;">poesia</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+Dopo un lungo silenzio. Da una finestra. Cadere, vedere, scrivere. Forse.
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">29 August 2022</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="Zmlsb3NvZmlhJTJDY29tdW5pY2F6aW9uZSUyQ3NvY2lldCVDMyVBMCUyQ0h1c3NlcmwlMkNQYXNvbGluaSUyQ0NsYXVkaW8lMjBDb21hbmRpbmk=" data-listing-date-sort="1643760000000" data-listing-date-modified-sort="1734048000000" data-listing-file-modified-sort="1734048000000" data-listing-reading-time-sort="3" data-listing-word-count-sort="523">
+<div class="thumbnail">
+<p><a href="posts/2022-02-02-intellettuale-comandini.html" class="no-external"><img src="posts/images/intellettuale.jpg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="intellettuale-chi" class="anchored"><a href="posts/2022-02-02-intellettuale-comandini.html" class="no-anchor no-external listing-title">Intellettuale chi?</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('Zmlsb3NvZmlh'); return false;">filosofia</div><div class="listing-category" onclick="window.quartoListingCategory('Y29tdW5pY2F6aW9uZQ=='); return false;">comunicazione</div><div class="listing-category" onclick="window.quartoListingCategory('c29jaWV0JUMzJUEw'); return false;">società</div><div class="listing-category" onclick="window.quartoListingCategory('SHVzc2VybA=='); return false;">Husserl</div><div class="listing-category" onclick="window.quartoListingCategory('UGFzb2xpbmk='); return false;">Pasolini</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+Chi e cosa sono gli intellettuali e qual è il loro ruolo sociale e il loro rapporto con il potere?
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">2 February 2022</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="bGluZ3Vpc3RpY2ElMkNjb211bmljYXppb25lJTJDc29jaWV0JUMzJUEwJTJDZGlyaXR0aSUyQ0RlcnJpZGElMkNBY2NhZGVtaWElMjBkZWxsYSUyMENydXNjYSUyQ1Bhb2xvJTIwRCVFMiU4MCU5OUFjaGlsbGU=" data-listing-date-sort="1632441600000" data-listing-date-modified-sort="1797465600000" data-listing-file-modified-sort="1797465600000" data-listing-reading-time-sort="32" data-listing-word-count-sort="6376">
+<div class="thumbnail">
+<p><a href="posts/2021-09-24-schwa-asterisco-accademia-crusca-dachille.html" class="no-external"><img src="posts/images/studio1.jpeg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="ə-e-generi-e-grafemi.-un-intervento-della-crusca-e-una-nota-sullaleph" class="anchored"><a href="posts/2021-09-24-schwa-asterisco-accademia-crusca-dachille.html" class="no-anchor no-external listing-title">ə e ∗: generi e grafemi. Un intervento della Crusca e una nota sull’aleph</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('bGluZ3Vpc3RpY2E='); return false;">linguistica</div><div class="listing-category" onclick="window.quartoListingCategory('Y29tdW5pY2F6aW9uZQ=='); return false;">comunicazione</div><div class="listing-category" onclick="window.quartoListingCategory('c29jaWV0JUMzJUEw'); return false;">società</div><div class="listing-category" onclick="window.quartoListingCategory('ZGlyaXR0aQ=='); return false;">diritti</div><div class="listing-category" onclick="window.quartoListingCategory('RGVycmlkYQ=='); return false;">Derrida</div><div class="listing-category" onclick="window.quartoListingCategory('QWNjYWRlbWlhJTIwZGVsbGElMjBDcnVzY2E='); return false;">Accademia della Crusca</div><div class="listing-category" onclick="window.quartoListingCategory('UGFvbG8lMjBEJUUyJTgwJTk5QWNoaWxsZQ=='); return false;">Paolo D’Achille</div></div>
+<div class="delink listing-description">
+Basta con asterischi e altri scarabocchi da cattivi scriventi! L’italiano ha due generi grammaticali, il maschile e il femminile, ma non il neutro, così come, nella…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">24 September 2021</span></p>
+<p><span class="listing-author">Paolo D’Achille</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="cG9lc2lhJTJDYXJ0ZSUyQ01hcmlvJTIwTGElMjBDYXJydWJhJTJDU2VyYWZpbm8lMjBNdXJyaSUyQ0NsYXVkaW8lMjBDb21hbmRpbmk=" data-listing-date-sort="1631923200000" data-listing-date-modified-sort="1734048000000" data-listing-file-modified-sort="1734048000000" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
+<div class="thumbnail">
+<p><a href="posts/2021-09-18-invisibile-specchio-murri-lacarrubba-comandini.html" class="no-external"><img src="posts/images/LaCarrubba_Lo-specchio.jpeg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="linvisibile-e-lo-specchio.-note-sulla-poesia-di-serafino-murri-e-la-pittura-di-mario-la-carrubba" class="anchored"><a href="posts/2021-09-18-invisibile-specchio-murri-lacarrubba-comandini.html" class="no-anchor no-external listing-title">L’invisibile e lo specchio. Note sulla poesia di Serafino Murri e la pittura di Mario La Carrubba</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('cG9lc2lh'); return false;">poesia</div><div class="listing-category" onclick="window.quartoListingCategory('YXJ0ZQ=='); return false;">arte</div><div class="listing-category" onclick="window.quartoListingCategory('TWFyaW8lMjBMYSUyMENhcnJ1YmE='); return false;">Mario La Carruba</div><div class="listing-category" onclick="window.quartoListingCategory('U2VyYWZpbm8lMjBNdXJyaQ=='); return false;">Serafino Murri</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+“Invisibile a me stesso” è forse lo scritto a cui sono più legato. Per me si tratta, come avrebbe detto Andrej Tarkovskij, di una specie di ‘tempo scolpito’, di memoria…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">18 September 2021</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="YXJ0ZSUyQ3NvY2lldCVDMyVBMCUyQ2Vjb25vbWlhJTJDSGVnZWwlMkNQYWJsbyUyMEV1Y2hhcnJlbiUyQ01hcmNlbGxvJTIwRmFsZXRyYQ==" data-listing-date-sort="1627948800000" data-listing-date-modified-sort="1797465600000" data-listing-file-modified-sort="1797465600000" data-listing-reading-time-sort="11" data-listing-word-count-sort="2197">
+<div class="thumbnail">
+<p><a href="posts/2021-08-03-arte-truffa-eucharren-faletra.html" class="no-external"><img src="posts/images/Most%20Expensive%20Living%20Artist%20(2014" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="pablo-eucharren-larte-quale-truffa" class="anchored"><a href="posts/2021-08-03-arte-truffa-eucharren-faletra.html" class="no-anchor no-external listing-title">Pablo Eucharren: l’arte quale truffa</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('YXJ0ZQ=='); return false;">arte</div><div class="listing-category" onclick="window.quartoListingCategory('c29jaWV0JUMzJUEw'); return false;">società</div><div class="listing-category" onclick="window.quartoListingCategory('ZWNvbm9taWE='); return false;">economia</div><div class="listing-category" onclick="window.quartoListingCategory('SGVnZWw='); return false;">Hegel</div><div class="listing-category" onclick="window.quartoListingCategory('UGFibG8lMjBFdWNoYXJyZW4='); return false;">Pablo Eucharren</div><div class="listing-category" onclick="window.quartoListingCategory('TWFyY2VsbG8lMjBGYWxldHJh'); return false;">Marcello Faletra</div></div>
+<div class="delink listing-description">
+.jpg)
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">3 August 2021</span></p>
+<p><span class="listing-author">Marcello Faletra</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="c29jaWV0JUMzJUEwJTJDcG9saXRpY2ElMkNDbGF1ZGlvJTIwQ29tYW5kaW5p" data-listing-date-sort="1599523200000" data-listing-date-modified-sort="1734134400000" data-listing-file-modified-sort="1734134400000" data-listing-reading-time-sort="4" data-listing-word-count-sort="647">
+<div class="thumbnail">
+<p><a href="posts/2020-09-08-omicidio-willy-fratelli-bianchi-comandini.html" class="no-external"><img src="posts/images/willy.jpeg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="la-crudele-realtà" class="anchored"><a href="posts/2020-09-08-omicidio-willy-fratelli-bianchi-comandini.html" class="no-anchor no-external listing-title">La crudele realtà</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('c29jaWV0JUMzJUEw'); return false;">società</div><div class="listing-category" onclick="window.quartoListingCategory('cG9saXRpY2E='); return false;">politica</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+La crudele realtà è che ormai può accadere a chiunque di morire senza nessun motivo.
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">8 September 2020</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="bGV0dGVyYXR1cmElMkNuYXJyYXppb25pJTJDUm9tYSUyQ0F1cmVsaW8lMjBQaWNjYQ==" data-listing-date-sort="1546300800000" data-listing-date-modified-sort="1734134400000" data-listing-file-modified-sort="1734134400000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1064">
+<div class="thumbnail">
+<p><a href="posts/2019-01-01-roma-mai-vista-picca.html" class="no-external"><img src="posts/images/Pare_un_pavone.jpg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="roma-mai-vista-inizio-e-fine" class="anchored"><a href="posts/2019-01-01-roma-mai-vista-picca.html" class="no-anchor no-external listing-title">Roma mai vista: inizio e fine</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('bGV0dGVyYXR1cmE='); return false;">letteratura</div><div class="listing-category" onclick="window.quartoListingCategory('bmFycmF6aW9uaQ=='); return false;">narrazioni</div><div class="listing-category" onclick="window.quartoListingCategory('Um9tYQ=='); return false;">Roma</div><div class="listing-category" onclick="window.quartoListingCategory('QXVyZWxpbyUyMFBpY2Nh'); return false;">Aurelio Picca</div></div>
+<div class="delink listing-description">
+Roma è «fotogramma dell’eternità» laddove sembra emergere da un tessuto di luce e tenebre che preme sotto la sua pelle di pietra. “Arsenale di Roma distrutta” ne lascia…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">1 January 2019</span></p>
+<p><span class="listing-author">Aurelio Picca</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="10" data-categories="YXJ0ZSUyQ2ZpbG9zb2ZpYSUyQ0JvbG9nbmElMkNSYWZmYWVsbG8lMkNDaW1hYnVlJTJDQ2FycmFjY2klMkNDYW5vdmElMkNGcmFuY2VzY28lMjBIYXlleiUyQ0dpb3JnaW8lMjBNb3JhbmRpJTJDUm9iZXJ0byUyMExvbmdoaSUyQ1ZpdHRvcmlvJTIwU2dhcmJpJTJDQ2xhdWRpbyUyMENvbWFuZGluaQ==" data-listing-date-sort="1434240000000" data-listing-date-modified-sort="1797465600000" data-listing-file-modified-sort="1797465600000" data-listing-reading-time-sort="22" data-listing-word-count-sort="4250">
+<div class="thumbnail">
+<p><a href="posts/2015-06-14-pittura-bologna-sgarbi-comandini.html" class="no-external"><img src="posts/../images/2015/06mostrabo/AAAfuoridallafinestra.jpg" class="thumbnail-image card-img" alt="Claudio Comandini, Fuori dalla finestra dello studio di Morandi a Grizzana (2015)" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="sguardi-obliqui.-bologna-e-la-pittura" class="anchored"><a href="posts/2015-06-14-pittura-bologna-sgarbi-comandini.html" class="no-anchor no-external listing-title">Sguardi obliqui. Bologna e la pittura</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('YXJ0ZQ=='); return false;">arte</div><div class="listing-category" onclick="window.quartoListingCategory('Zmlsb3NvZmlh'); return false;">filosofia</div><div class="listing-category" onclick="window.quartoListingCategory('Qm9sb2duYQ=='); return false;">Bologna</div><div class="listing-category" onclick="window.quartoListingCategory('UmFmZmFlbGxv'); return false;">Raffaello</div><div class="listing-category" onclick="window.quartoListingCategory('Q2ltYWJ1ZQ=='); return false;">Cimabue</div><div class="listing-category" onclick="window.quartoListingCategory('Q2FycmFjY2k='); return false;">Carracci</div><div class="listing-category" onclick="window.quartoListingCategory('Q2Fub3Zh'); return false;">Canova</div><div class="listing-category" onclick="window.quartoListingCategory('RnJhbmNlc2NvJTIwSGF5ZXo='); return false;">Francesco Hayez</div><div class="listing-category" onclick="window.quartoListingCategory('R2lvcmdpbyUyME1vcmFuZGk='); return false;">Giorgio Morandi</div><div class="listing-category" onclick="window.quartoListingCategory('Um9iZXJ0byUyMExvbmdoaQ=='); return false;">Roberto Longhi</div><div class="listing-category" onclick="window.quartoListingCategory('Vml0dG9yaW8lMjBTZ2FyYmk='); return false;">Vittorio Sgarbi</div><div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRpbyUyMENvbWFuZGluaQ=='); return false;">Claudio Comandini</div></div>
+<div class="delink listing-description">
+L’arte, lo sguardo e la visione. La lezione di Roberto Longhi e i percorsi dell’arte a Bologna. La storiografia di Vasari e quella di Malvasia. La mostra curata da Vittorio…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">14 June 2015</span></p>
+<p><span class="listing-author">Claudio Comandini</span></p>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="11" data-categories="bGV0dGVyYXR1cmElMkNmaWxvc29maWElMkNzb2NpZXQlQzMlQTAlMkNTb2NyYXRlJTJDVmlyZ2lsaW8lMkNSaW1iYXVkJTJDV2Fsc2VyJTJDV2l0dGdlbnN0ZWluJTJDUm90aCUyQ01vcnNlbGxpJTJDU2FsaW5nZXIlMkNPbHRyZXVvbW8=" data-listing-date-modified-sort="1797465600000" data-listing-file-modified-sort="1797465600000" data-listing-reading-time-sort="19" data-listing-word-count-sort="3659">
+<div class="thumbnail">
+<p><a href="posts/2022-04-03-scrittori-che-non-scrivono-oltreuomo.html" class="no-external"><img src="posts/images/mostrosterminapenne.jpeg" class="thumbnail-image card-img" alt="" loading="lazy"></a></p>
+</div>
+<div class="body">
+<h3 id="scrittori-che-non-scrivono" class="anchored"><a href="posts/2022-04-03-scrittori-che-non-scrivono-oltreuomo.html" class="no-anchor no-external listing-title">Scrittori che non scrivono</a></h3>
+<div class="listing-categories"><div class="listing-category" onclick="window.quartoListingCategory('bGV0dGVyYXR1cmE='); return false;">letteratura</div><div class="listing-category" onclick="window.quartoListingCategory('Zmlsb3NvZmlh'); return false;">filosofia</div><div class="listing-category" onclick="window.quartoListingCategory('c29jaWV0JUMzJUEw'); return false;">società</div><div class="listing-category" onclick="window.quartoListingCategory('U29jcmF0ZQ=='); return false;">Socrate</div><div class="listing-category" onclick="window.quartoListingCategory('VmlyZ2lsaW8='); return false;">Virgilio</div><div class="listing-category" onclick="window.quartoListingCategory('UmltYmF1ZA=='); return false;">Rimbaud</div><div class="listing-category" onclick="window.quartoListingCategory('V2Fsc2Vy'); return false;">Walser</div><div class="listing-category" onclick="window.quartoListingCategory('V2l0dGdlbnN0ZWlu'); return false;">Wittgenstein</div><div class="listing-category" onclick="window.quartoListingCategory('Um90aA=='); return false;">Roth</div><div class="listing-category" onclick="window.quartoListingCategory('TW9yc2VsbGk='); return false;">Morselli</div><div class="listing-category" onclick="window.quartoListingCategory('U2FsaW5nZXI='); return false;">Salinger</div><div class="listing-category" onclick="window.quartoListingCategory('T2x0cmV1b21v'); return false;">Oltreuomo</div></div>
+<div class="delink listing-description">
+Nella giostra di festival, premi e altre circostanze più o meno letterarie si può dimenticare che la scrittura ama nascondersi. Tra mille autori tutti concentrati su se…
+</div>
+</div>
+<div class="metadata">
+<p><span class="listing-date">2022.04.03</span></p>
+<p><span class="listing-author">Oltreuomo</span></p>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">
+<p>Nessun risultato</p>
+</div>
+<script>
+window.document.addEventListener("DOMContentLoaded", function (_event) {
+  const listingEl = window.document.getElementById("listing-listing");
+  if (!listingEl || !listingEl.querySelector(".list")) {
+    // No listing discovered, do not attach.
+    return;
+  }
+  const options = {"searchColumns":["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],"valueNames":["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories",{"data":["index"]},{"data":["categories"]},{"data":["listing-date-sort"]},{"data":["listing-file-modified-sort"]}]};
+  window['quarto-listings'] = window['quarto-listings'] || {};
+  window['quarto-listings']["listing-listing"] = new List("listing-listing", options);
+  if (window['quarto-listing-loaded']) {
+    window['quarto-listing-loaded']();
+  }
+});
+window.addEventListener('hashchange', () => {
+  if (window['quarto-listing-loaded']) {
+    window['quarto-listing-loaded']();
+  }
+});
+</script>
+</div>
+
+</main>
+</div>
+<!-- quarto-anchor-sections -->
+<script>
+window.document.addEventListener("DOMContentLoaded", function (event) {
+const anchorJS = new window.AnchorJS();
+anchorJS.options = {
+placement: 'right',
+icon: '\ue9cb'
+};
+anchorJS.add('.anchored');
+});
+</script>
+<footer class="footer">
+  <div class="container-fluid">
+    <div class="nav-footer">
+    <div class="nav-footer-left">
+      <ul class="footer-items list-unstyled">
+        <li class="nav-item"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" class="nav-link">Questa raccolta di opere è distribuita con Licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0</a></li>
+      </ul>
+    </div>
+    <div class="nav-footer-center"></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+        <li class="nav-item">ISSN 2499-6610</li>
+      </ul>
+    </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

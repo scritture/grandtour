@@ -1,64 +1,507 @@
 ---
-listing:
-  contents:
-    - "posts"
-  sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: true
-  filter-ui: true
-page-layout: full
-title-block-banner: false
+title: "Scritture"
+pagetitle: "Scritture"
+format:
+  html:
+    page-layout: full
+    toc: false
+    number-sections: false
+    embed-resources: false
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
 
-{{< include /pagine/_promozioni.qmd >}}
+```{r}
+#| label: preparazione
+#| include: false
 
-:::: grid
-::: g-col-12
-![](/images/logo/logo_scritture/preparatori/esteso/scritture_logo.jpg){fig-align="center"}
-:::
-::::
+library(yaml)
+library(htmltools)
 
-:::::: grid
-::: {.g-col-12 .g-col-md-3}
-## La Russia, l'Eurasia, il multipolarismo
+# Cartella degli articoli
+posts <- "articoli"
 
-[![](/images/2017/04/Childrens-Choir-of-Russia.jpg){fig-align="left"}](posts/pages/2017-04-17-russia-eurasia-multipolarismo-millerman-dugin.html) La Russia di oggi non è l'URSS di ieri, e nemmeno quella più remota dell'impero degli Zar. Ma se il presente non è schiacciato sul passato prossimo, ha comunque una storia. Intervista con Aleksandr Dugin
+# --------------------------------------------------
+# LETTURA DEI METADATI YAML
+# --------------------------------------------------
 
-## Piotr Merkurj: la pittura della luce
+leggi_articolo <- function(file) {
 
-[![](/images/2017/11/merkurj/Vetrata-Palma-di-Montechiaro-AG.jpg){fig-align="left"}](posts/pages/2017-11-07-pittura-luce-comandini-merkurj.html) Un pittore russo tra Oriente e Occidente. Pensare le icone, dipingere nel pensiero. Luce e materia, forma e colore, spiritualità dell'arte e autonomia della cultura.
-:::
+  righe <- readLines(file, encoding = "UTF-8", warn = FALSE)
 
-::: {.g-col-12 .g-col-md-6}
-## Dante domestico, Dante musulmano
+  # Individua i delimitatori YAML
+  delimitatori <- which(trimws(righe) == "---")
 
-[![](/images/2024/05/Dante/gerione.jpg){fig-align="center"}](/posts/pages/2024-05-27-dante-islam-comandini.html)
+  if (length(delimitatori) < 2) return(NULL)
 
-#### Del perché Dante può ancora insegnare qualcosa a tutti.
+  metadati <- yaml::yaml.load(
+    paste(
+      righe[(delimitatori[1] + 1):(delimitatori[2] - 1)],
+      collapse = "\n"
+    )
+  )
 
-Dante, pare strano ma occorre ricordarlo, stabilisce le coordinate del *dire poetico* italiano e della sua lingua, segnando la propria preminenza nella cultura del Paese nonché nella sua memoria politica e sociale. La considerazione del suo operato è inevitabile per chiunque, in qualsiasi modo, abbia a che fare con la poesia o con l'Italia. Dante appare a noi *domestico*, lo chiamiamo sempre per nome e mai per cognome e rappresenta un patrimonio inalienabile delle nostre case. Non può nemmeno mancare nella considerazione dei media che fagocitano ogni cosa e che, in maniera ormai più pervasiva della scuola, ne permettono la diffusione, per quanto a volte soltanto nel nome - ma si sa, basta la parola, dicono... E così va a finire che Dante, insieme alla Costituzione e alla magistratura, rappresenta il feticcio più nominato e abusato dagli italiani.
+  if (is.null(metadati)) return(NULL)
 
-## Brindisi mancati a Berlino
+  # Campi principali
+  titolo <- metadati$title
+  data <- metadati$date
+  tag <- unlist(metadati$tags)
+  immagine <- metadati$image
+  didascalia <- metadati$caption
 
-[![](/images/2017/07/brindisi_mancati.jpg){fig-align="left"}](/posts/pages/2017-07-15-berlino-metropolis-comandini.html)
+  # Controllo dei campi indispensabili
+  if (is.null(titolo) || is.null(data)) return(NULL)
 
-Le origini di Superman, la storia di Metropolis, l'amore perduto di Adolf Hitler. Una separazione sullo scenario di una città separata.
-:::
+  if (is.null(tag)) tag <- character(0)
+  if (is.null(didascalia)) didascalia <- ""
+  if (is.null(immagine)) immagine <- ""
 
-::: {.g-col-12 .g-col-md-3}
-## Montale, Kavàfis e le attese capovolte
+  # Conversione data
+  data <- as.Date(as.character(data))
 
-[![](/images/2017/09/luciani/panni_stesi_sull_egeo.jpg)](/posts/pages/2017-09-21-montale-kavafis-luciani.html) Cristiano Luciani: disincanto, ironia, lingua fluida, miti rovesciati e tempo non lineare in Montale e Kavàfis.
+  if (is.na(data)) return(NULL)
 
-## Strade di Fener
+  # Percorso immagine relativo alla cartella dell'articolo
+  if (nzchar(immagine)) {
 
-[![](/images/2014/04/strada_di_fener.jpg)](/posts/pages/2014-04-29-strade-fener-comandini.html) Il quartiere del Fener tra Istanbul e il resto del mondo.
+    percorso <- normalizePath(
+      file.path(dirname(file), immagine),
+      winslash = "/",
+      mustWork = FALSE
+    )
 
-## Profilazioni predittive e comportamenti elettorali
+    radice <- normalizePath(".", winslash = "/")
 
-[![](/images/2018/01/urna.png)](/posts/pages/2018-01-09-profilazioni-elezioni-curcio.html)I privati hanno il monopolio tecnologico sugli strumenti della comunicazione pubblica. E il nostro immaginario è stato colonizzato. Riuscirete ora a mettere un mipiace? Un'analisi di Renato Curcio.
-:::
-::::::
+    if (startsWith(percorso, paste0(radice, "/"))) {
+      immagine <- substring(percorso, nchar(radice) + 2)
+    } else {
+      immagine <- percorso
+    }
+  }
 
-------------------------------------------------------------------------
+  # Percorso della pagina HTML dell'articolo
+  link <- sub("\\.qmd$", ".html", file)
+
+  list(
+    file = file,
+    titolo = as.character(titolo),
+    data = data,
+    tag = as.character(tag),
+    immagine = immagine,
+    didascalia = as.character(didascalia),
+    link = link
+  )
+}
+
+# --------------------------------------------------
+# CARICAMENTO DI TUTTI GLI ARTICOLI
+# --------------------------------------------------
+
+files <- list.files(
+  cartella,
+  pattern = "\\.qmd$",
+  recursive = TRUE,
+  full.names = TRUE
+)
+
+articoli <- Filter(
+  Negate(is.null),
+  lapply(files, leggi_articolo)
+)
+
+if (length(articoli) < 7) {
+  stop("Servono almeno sette articoli validi.")
+}
+
+# Conversione in tabella
+articoli <- do.call(
+  rbind,
+  lapply(articoli, function(x) {
+    data.frame(
+      file = x$file,
+      titolo = x$titolo,
+      data = x$data,
+      tag = I(list(x$tag)),
+      immagine = x$immagine,
+      didascalia = x$didascalia,
+      link = x$link,
+      stringsAsFactors = FALSE
+    )
+  })
+)
+
+# --------------------------------------------------
+# SELEZIONE DELL'ARTICOLO PRINCIPALE
+# --------------------------------------------------
+
+# Ordinamento cronologico decrescente
+articoli <- articoli[
+  order(articoli$data, decreasing = TRUE),
+]
+
+# Il primo è l'articolo principale
+principale <- articoli[1, ]
+
+tag_principale <- principale$tag[[1]]
+
+# --------------------------------------------------
+# SELEZIONE DEI SEI ARTICOLI COLLEGATI
+# --------------------------------------------------
+
+restanti <- articoli[-1, ]
+
+# Numero di tag condivisi con l'articolo principale
+restanti$affinita <- vapply(
+  restanti$tag,
+  function(x) {
+    length(intersect(x, tag_principale))
+  },
+  integer(1)
+)
+
+# Prima per affinità, poi per data
+restanti <- restanti[
+  order(
+    -restanti$affinita,
+    -as.numeric(restanti$data)
+  ),
+]
+
+collegati <- restanti[1:6, ]
+
+# I sette articoli della prima pagina
+prima_pagina <- rbind(
+  principale,
+  collegati
+)
+
+# --------------------------------------------------
+# ARTICOLI RIMANENTI
+# --------------------------------------------------
+
+# Esclude i sette già selezionati
+archivio <- articoli[
+  !(articoli$file %in% prima_pagina$file),
+]
+
+# Ordine cronologico decrescente
+archivio <- archivio[
+  order(archivio$data, decreasing = TRUE),
+]
+
+# --------------------------------------------------
+# FUNZIONE PER LA CREAZIONE DELLE SCHEDE
+# --------------------------------------------------
+
+scheda <- function(x, classe = "") {
+
+  titolo <- htmlEscape(x$titolo)
+  didascalia <- htmlEscape(
+    substr(x$didascalia, 1, 100)
+  )
+
+  data <- format(x$data, "%d/%m/%Y")
+
+  foto <- ""
+
+  if (nzchar(x$immagine) && file.exists(x$immagine)) {
+    foto <- paste0(
+      '<img src="',
+      htmlEscape(x$immagine),
+      '" alt="',
+      titolo,
+      '">'
+    )
+  }
+
+  paste0(
+    '<article class="scheda ', classe, '">',
+    '<a href="', htmlEscape(x$link), '">',
+    foto,
+    '<div class="contenuto">',
+    '<div class="data">', data, '</div>',
+    '<h2>', titolo, '</h2>',
+    '<p>', didascalia, '</p>',
+    '</div>',
+    '</a>',
+    '</article>'
+  )
+}
+
+```
+
+## 3. Composizione grafica della prima pagina
+
+```{r}
+#| label: prima-pagina
+#| results: asis
+
+cat('<section class="prima-pagina">')
+
+cat(
+  scheda(principale, "principale")
+)
+
+for (i in seq_len(6)) {
+  cat(
+    scheda(
+      collegati[i, ],
+      paste0("collegato collegato-", i)
+    )
+  )
+}
+
+cat('</section>')
+
+```
+
+## 4. Archivio cronologico
+
+```{r}
+#| label: archivio
+#| results: asis
+
+cat('<section class="archivio">')
+cat('<h2>Ultime pubblicazioni</h2>')
+cat('<div class="lista-articoli">')
+
+if (nrow(archivio) > 0) {
+
+  for (i in seq_len(nrow(archivio))) {
+
+    x <- archivio[i, ]
+
+    cat(
+      paste0(
+        '<article class="voce-archivio">',
+        '<span class="data">',
+        format(x$data, "%d/%m/%Y"),
+        '</span>',
+        '<a href="',
+        htmlEscape(x$link),
+        '">',
+        htmlEscape(x$titolo),
+        '</a>',
+        '</article>'
+      )
+    )
+  }
+}
+
+cat('</div>')
+cat('</section>')
+
+```
+
+## 5. Stile grafico
+
+```{css}
+/* Impostazione generale */
+
+body {
+  background: #f5f3ed;
+  color: #242424;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main.content {
+  max-width: 1500px;
+}
+
+/* Prima pagina */
+
+.prima-pagina {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  gap: 20px;
+  margin: 35px auto 55px;
+  align-items: stretch;
+}
+
+/* Schede */
+
+.scheda {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #dedbd3;
+  overflow: hidden;
+}
+
+.scheda a {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.scheda img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.scheda .contenuto {
+  padding: 12px 15px 16px;
+}
+
+.scheda .data,
+.data {
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  color: #777;
+  margin-bottom: 7px;
+}
+
+.scheda h2 {
+  font-size: 1.25rem;
+  line-height: 1.2;
+  margin: 5px 0 9px;
+}
+
+.scheda p {
+  font-size: 0.92rem;
+  line-height: 1.4;
+  margin: 0;
+  color: #555;
+}
+
+/* Articolo principale al centro */
+
+.scheda.principale {
+  grid-column: 2;
+  grid-row: 2;
+  border: 2px solid #333;
+}
+
+.scheda.principale img {
+  aspect-ratio: 4 / 3;
+}
+
+.scheda.principale h2 {
+  font-size: 2rem;
+  line-height: 1.12;
+}
+
+.scheda.principale .contenuto {
+  padding: 18px;
+}
+
+/* Sei articoli disposti intorno */
+
+.collegato-1 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.collegato-2 {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.collegato-3 {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.collegato-4 {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.collegato-5 {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.collegato-6 {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+/* Archivio */
+
+.archivio {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 3px solid #333;
+}
+
+.archivio > h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.lista-articoli {
+  border-top: 1px solid #ccc;
+}
+
+.voce-archivio {
+  display: flex;
+  gap: 22px;
+  align-items: baseline;
+  padding: 11px 5px;
+  border-bottom: 1px solid #ddd;
+}
+
+.voce-archivio a {
+  color: #222;
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.voce-archivio a:hover,
+.scheda a:hover h2 {
+  color: #8b2727;
+}
+
+/* Adattamento per tablet e smartphone */
+
+@media (max-width: 850px) {
+
+  .prima-pagina {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+  }
+
+  .scheda.principale {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .collegato-1,
+  .collegato-2,
+  .collegato-3,
+  .collegato-4,
+  .collegato-5,
+  .collegato-6 {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 550px) {
+
+  .prima-pagina {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .scheda.principale {
+    grid-column: 1;
+  }
+
+  .scheda.principale h2 {
+    font-size: 1.6rem;
+  }
+
+  .voce-archivio {
+    flex-direction: column;
+    gap: 3px;
+  }
+}
+```
