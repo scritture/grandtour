@@ -1,0 +1,143 @@
+/* Home editoriale: aggiunge solo la disposizione, lasciando colori e tipografia
+   al tema Bootstrap/Quarto già attivo nel sito. */
+#listing-home-featured {
+  margin-top: 1.75rem;
+}
+
+#listing-home-featured .home-feature-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, 1fr);
+  grid-template-rows: minmax(190px, 0.9fr) minmax(150px, 0.7fr) minmax(180px, 0.85fr);
+  grid-template-areas:
+    "left main right"
+    ". main ."
+    "bottom-a bottom-b bottom-c";
+  gap: clamp(0.8rem, 1.8vw, 1.5rem);
+  align-items: stretch;
+}
+
+#listing-home-featured .home-feature-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius-lg);
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.055);
+}
+
+#listing-home-featured .home-feature-card:nth-child(1) { grid-area: main; }
+#listing-home-featured .home-feature-card:nth-child(2) { grid-area: left; }
+#listing-home-featured .home-feature-card:nth-child(3) { grid-area: right; }
+#listing-home-featured .home-feature-card:nth-child(4) { grid-area: bottom-a; }
+#listing-home-featured .home-feature-card:nth-child(5) { grid-area: bottom-b; }
+#listing-home-featured .home-feature-card:nth-child(6) { grid-area: bottom-c; }
+
+#listing-home-featured .home-feature-media {
+  position: relative;
+  overflow: hidden;
+  background: var(--bs-tertiary-bg);
+  aspect-ratio: 16 / 9;
+}
+#listing-home-featured .home-feature-card:nth-child(1) .home-feature-media {
+  flex: 1 1 auto;
+  min-height: 260px;
+  aspect-ratio: auto;
+}
+#listing-home-featured .home-feature-media a,
+#listing-home-featured .home-feature-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#listing-home-featured .home-feature-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+#listing-home-featured .home-feature-card:hover .home-feature-image {
+  transform: scale(1.035);
+}
+#listing-home-featured .home-feature-placeholder {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 145px;
+  place-items: center;
+  padding: 1rem;
+  color: var(--bs-secondary-color);
+  background: linear-gradient(135deg, var(--bs-tertiary-bg), var(--bs-secondary-bg));
+  text-align: center;
+  text-decoration: none;
+}
+#listing-home-featured .home-feature-body {
+  padding: clamp(0.8rem, 1.3vw, 1.15rem);
+}
+#listing-home-featured .home-feature-body h3 {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1rem, 1.35vw, 1.3rem);
+  line-height: 1.25;
+}
+#listing-home-featured .home-feature-body h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+#listing-home-featured .home-feature-body h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+#listing-home-featured .home-feature-body p {
+  margin: 0;
+  color: var(--bs-secondary-color);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+/* La scheda centrale ha più respiro; quelle di contorno restano compatte. */
+#listing-home-featured .home-feature-card:nth-child(1) .home-feature-body h3 {
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+}
+#listing-home-featured .home-feature-card:nth-child(1) .home-feature-body p {
+  font-size: 1rem;
+}
+
+@media (max-width: 900px) {
+  #listing-home-featured .home-feature-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "main main"
+      "left right"
+      "bottom-a bottom-b"
+      "bottom-c bottom-c";
+  }
+  #listing-home-featured .home-feature-card:nth-child(1) .home-feature-media {
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 560px) {
+  #listing-home-featured .home-feature-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "main"
+      "left"
+      "right"
+      "bottom-a"
+      "bottom-b"
+      "bottom-c";
+    gap: 1rem;
+  }
+  #listing-home-featured .home-feature-card:nth-child(1) .home-feature-media {
+    min-height: 190px;
+    aspect-ratio: 16 / 9;
+  }
+  #listing-home-featured .home-feature-media { aspect-ratio: 16 / 9; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #listing-home-featured .home-feature-image { transition: none; }
+}

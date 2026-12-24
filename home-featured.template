@@ -1,0 +1,19 @@
+::: {.home-feature-grid}
+$for(items)$
+::: {.home-feature-card}
+::: {.home-feature-media}
+$if(it.image)$
+[![$it.title$]($it.image$)]($it.path$)
+$else$
+[$it.title$]($it.path$){.home-feature-placeholder}
+$endif$
+:::
+::: {.home-feature-body}
+### [$it.title$]($it.path$)
+$if(it.description)$
+$it.description$
+$endif$
+:::
+:::
+$endfor$
+:::

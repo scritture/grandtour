@@ -1,0 +1,35 @@
+---
+page-layout: full
+
+listing:
+    contents: posts
+    sort: "date desc"
+    type: grid
+    template: card.template
+    max-items: 40
+    fields: [image, title, description, date]
+    categories: cloud
+
+title-block-banner: false
+
+format:
+  html:
+    toc: false
+---
+
+:::::: grid
+::: {.g-col-12 .g-col-md-2}
+![](/images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.jpg) [Libro in arrivo](/pagine/thestuartsapphire.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-8}
+![](/images/logo/logo_scritture/preparatori/esteso/scritture_logo.jpg){fig-align="center"}
+:::
+
+::: {.g-col-12 .g-col-md-2}
+![](/images/immagini_bookwinebar/libreria/angolodxbig.jpeg) [Raccolta fondi](/pagine/crowdfounding.qmd)
+:::
+::::::
+
+::: {#home}
+:::

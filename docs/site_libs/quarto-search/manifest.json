@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "quarto": "2.0.54",
+  "quarto": "2.0.53",
   "pagefind": "1.5.2",
   "title": "Grand Tour",
   "languages": [
     "it"
   ],
   "bundle": "pagefind/",
-  "pages": 24
+  "pages": 127
 }

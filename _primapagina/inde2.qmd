@@ -1,0 +1,26 @@
+---
+title: "Pedani film production"
+subtitle: "Uno scatto un filmato, una persona 100 persone 1000 persone. Il mondo."
+description: "Filmati, documentari e lavori audiovisivi di Matteo Pedani."
+page-layout: full
+listing:
+  id: home-featured
+  type: custom
+  template: home-featured.template
+  contents: "articles/*/index.qmd"
+  sort: "date desc"
+  max-items: 6
+  fields: [image, title, description]
+  max-description-length: 170
+format:
+  html:
+    css: home.css
+    toc: false
+---
+
+# Filmati
+
+Una selezione di documentari, cortometraggi e lavori audiovisivi. Gli articoli sono ordinati automaticamente dal più recente.
+
+::: {#home-featured}
+:::

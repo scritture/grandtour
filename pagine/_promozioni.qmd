@@ -3,7 +3,7 @@
 :::
 
 ::: {.g-col-12 .g-col-md-2}
-[Libro in arrivo](/pagine/thestuartsapphire.qmd)
+[Libro in arrivo](/pagine/thestuartsapphire.jpg)
 
 ![](/images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.png)
 :::
