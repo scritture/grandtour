@@ -18,6 +18,8 @@ format:
     toc: false
 ---
 
+
+
 :::::: grid
 ::: {.g-col-12 .g-col-md-2}
 ![](/images/stuartsapphire/THE_STUART_SAPPHIRE_prima_v7.jpg) [Libro in arrivo](/pagine/thestuartsapphire.qmd)
@@ -31,6 +33,8 @@ format:
 ![](/images/immagini_bookwinebar/libreria/angolodxbig.jpeg) [Raccolta fondi](/pagine/crowdfounding.qmd)
 :::
 ::::::
+
+[Leggi tutti gli articoli](scritture2.qmd)
 
 ::: {#home-featured}
 :::

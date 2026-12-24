@@ -59,7 +59,7 @@ format:
     toc: true
     bootstrap: 5
     
-date-format: "D MMMM YYYY"
+date-format: "DD MMMM YYYY"
 
 editor: source
 lang: it
