@@ -4,13 +4,14 @@ author: Claudio Comandini
 date: 2015-11-25                                   
 categories:
   - poesia
-  - filosofia                                       
-  - geopolitica                                     
+  - filosofia
+  - geopolitica                                 
   - Islam
   - Francia
   - Claudio Comandini    
 ---
 
+![](images/stradabloccata-02.jpg){fig-align="center"}
 
 *Dopo Parigi: ritrovare il verso.*
 

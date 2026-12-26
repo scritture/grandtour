@@ -225,7 +225,7 @@ for source, target in rename_map.items():
 print(f"File .md in posts/ da convertire in .qmd: {sum(p.suffix.lower() == '.md' for p in post_files)}")
 print(f"File di testo con collegamenti o enfasi da aggiornare: {len(text_changes)}")
 print(f"Collegamenti testuali da aggiornare: {link_change_count}")
-print(f"Tag <em> da convertire in Markdown: {em_change_count}")
+print(f"Tag * da convertire in Markdown: {em_change_count}")
 
 if not args.apply:
     print("Anteprima soltanto: riesegui con --apply per applicare le modifiche.")
