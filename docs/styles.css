@@ -1,2 +1,9 @@
 /* css styles */
 
+.quarto-listing .listing-title,
+.quarto-listing .listing-title:hover,
+.quarto-listing .listing-title:focus {
+  font-weight: 700;
+  text-decoration: none;
+}
+
