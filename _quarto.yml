@@ -5,14 +5,14 @@ project:
   output-dir: docs
   render:
     - "*.qmd"
-    - "*.md"
     - "posts/*.qmd"
-    - "posts/*.md"
     - "pagine/*.qmd"
-    - "pagine/*.md"
   
+
 execute:
-  freeze: auto
+#  freeze: auto  # re-render only when source changes
+  freeze: true  # never re-render during project render
+  
 
 website:
   title: "Grand Tour"

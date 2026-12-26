@@ -2,23 +2,18 @@
 page-layout: full
 
 listing:
-  - id: home-featured
     contents: posts
     sort: "date desc"
-    type: custom
-    template: home-featured.template
-    max-items: 6
-    fields: [image, title, description, date]
+    type: grid
+    fields: [image, title]
+    categories: cloud
 
 title-block-banner: false
 
 format:
   html:
-    css: home.css
     toc: false
 ---
-
-
 
 :::::: grid
 ::: {.g-col-12 .g-col-md-2}
@@ -34,13 +29,5 @@ format:
 :::
 ::::::
 
-[Leggi tutti gli articoli](scritture2.qmd)
-
-::: {#home-featured}
+::: {#home}
 :::
-
-------------------------------------------------------------------------
-
-[Leggi tutti gli articoli](scritture2.qmd)
-
-

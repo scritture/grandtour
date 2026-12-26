@@ -1,7 +1,7 @@
 ---
 title: "Scrittori che non scrivono"
 author: "Oltreuomo"
-date: '2022.04.03'
+date: '2022-04-03'
 categories:
   - letteratura
   - filosofia
